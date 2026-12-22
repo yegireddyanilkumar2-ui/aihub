@@ -36,7 +36,7 @@ export default function AboutPage() {
 
             <h2 className="text-xl font-bold text-gray-900 pt-2">What We Offer</h2>
             <ul className="list-disc pl-6 space-y-2">
-              <li><strong>110+ AI tools</strong> across 11 industries</li>
+              <li><strong>140+ AI tools</strong> across 15 industries</li>
               <li><strong>Real Estate</strong> — listings, client emails, investment analysis</li>
               <li><strong>Education</strong> — note summaries, quiz makers, essay outlines</li>
               <li><strong>Restaurant & Food</strong> — menu writing, cost estimation, staff training</li>
@@ -52,7 +52,7 @@ export default function AboutPage() {
 
             <h2 className="text-xl font-bold text-gray-900 pt-2">Powered by Open-Source AI</h2>
             <p>
-              AIHub runs on open-source AI models via the HuggingFace ecosystem — the same technology that powers cutting-edge research labs, made available to everyone for free.
+              AIHub runs on open-weight AI models served through Groq — the same class of model used in current research, made available here for free.
             </p>
 
             <h2 className="text-xl font-bold text-gray-900 pt-2">Important Disclaimer</h2>

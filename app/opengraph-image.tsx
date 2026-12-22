@@ -64,7 +64,7 @@ export default function OgImage() {
             maxWidth: 700,
           }}
         >
-          110+ Free AI Tools for Every Industry
+          140+ Free AI Tools for Every Industry
         </div>
 
         {/* Industry pills */}

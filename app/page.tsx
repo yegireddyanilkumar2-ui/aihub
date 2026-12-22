@@ -90,7 +90,7 @@ export default function HomePage() {
               Find the right <span className="text-indigo-600">AI tool</span><br />for every task
             </h1>
             <p className="text-gray-500 text-base mb-8 leading-relaxed">
-              Purpose-built AI tools for real estate, healthcare, marketing, legal, and 11 more industries. 150+ tools, no login, forever free.
+              Purpose-built AI tools for real estate, healthcare, marketing, legal, and 11 more industries. 140+ tools, no login, forever free.
             </p>
 
             {/* Search */}
@@ -314,7 +314,7 @@ export default function HomePage() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10">
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
                 {[
-                  { value: "150+", label: "AI Tools", icon: "Bot" },
+                  { value: "140+", label: "AI Tools", icon: "Bot" },
                   { value: "15", label: "Industries", icon: "Building2" },
                   { value: "$0", label: "Cost Forever", icon: "Heart" },
                   { value: "100%", label: "Free to Use", icon: "Unlock" },

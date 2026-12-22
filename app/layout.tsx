@@ -8,11 +8,11 @@ export const metadata: Metadata = {
   // ── Core ──────────────────────────────────────────────────────────────────
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "AIHub — 110+ Free AI Tools for Every Industry",
+    default: "AIHub — 140+ Free AI Tools for Every Industry",
     template: "%s | AIHub — Free AI Tools",
   },
   description:
-    "AIHub offers 110+ free AI tools organized by industry — Real Estate, Education, Restaurant, Marketing, Healthcare, Legal, Finance, HR, E-commerce, Content Creation & Productivity. No login, no credit card. Powered by open-source AI.",
+    "AIHub offers 140+ free AI tools organized by industry — Real Estate, Education, Restaurant, Marketing, Healthcare, Legal, Finance, HR, E-commerce, Content Creation & Productivity. No login, no credit card. Powered by open-source AI.",
   keywords: [
     "free AI tools",
     "AI tools for business",
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: "AIHub",
-    title: "AIHub — 110+ Free AI Tools for Every Industry",
+    title: "AIHub — 140+ Free AI Tools for Every Industry",
     description:
       "Free AI tools for Real Estate, Education, Restaurants, Marketing, Healthcare, Legal, Finance, HR, E-commerce, Content Creators & Productivity. No login, no credit card required.",
     images: [
@@ -79,7 +79,7 @@ export const metadata: Metadata = {
   // ── Twitter / X Card ─────────────────────────────────────────────────────
   twitter: {
     card: "summary_large_image",
-    title: "AIHub — 110+ Free AI Tools for Every Industry",
+    title: "AIHub — 140+ Free AI Tools for Every Industry",
     description:
       "Purpose-built AI tools for Real Estate, Education, Restaurants, Marketing, Healthcare & more. Free, no login required.",
     images: [`${SITE_URL}/og-image.png`],
@@ -172,11 +172,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   "@type": "WebPage",
                   "@id": `${SITE_URL}/#webpage`,
                   url: SITE_URL,
-                  name: "AIHub — 110+ Free AI Tools for Every Industry",
+                  name: "AIHub — 140+ Free AI Tools for Every Industry",
                   isPartOf: { "@id": `${SITE_URL}/#website` },
                   about: { "@id": `${SITE_URL}/#organization` },
                   description:
-                    "AIHub offers 110+ free AI tools for Real Estate, Education, Restaurants, Marketing, Healthcare, Legal, Finance, HR, E-commerce, Content Creators & Productivity.",
+                    "AIHub offers 140+ free AI tools for Real Estate, Education, Restaurants, Marketing, Healthcare, Legal, Finance, HR, E-commerce, Content Creators & Productivity.",
                 },
                 {
                   "@type": "SoftwareApplication",

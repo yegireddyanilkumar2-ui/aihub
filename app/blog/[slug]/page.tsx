@@ -918,7 +918,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
         {/* CTA */}
         <div className="mt-10 p-6 bg-gradient-to-r from-violet-50 to-blue-50 rounded-2xl border border-violet-100">
           <p className="font-bold text-gray-900 mb-1">Try Free AI Tools Now</p>
-          <p className="text-gray-600 text-sm mb-4">No login, no credit card. 110+ tools for every industry.</p>
+          <p className="text-gray-600 text-sm mb-4">No login, no credit card. 140+ tools for every industry.</p>
           <Link
             href="/"
             className="inline-flex items-center gap-2 bg-gradient-to-r from-violet-600 to-blue-600 text-white font-bold px-5 py-2.5 rounded-xl text-sm hover:opacity-90 transition-opacity"
