@@ -359,4 +359,461 @@ export const industryContent: Record<string, IndustryContent> = {
       },
     ],
   },
+
+  finance: {
+    intro:
+      "Bookkeeping and personal finance share a problem: the maths is rarely the hard part. The hard part is turning a pile of transactions into a sentence you can act on, and writing the invoice, the summary or the explanation that has to go with it. That is the gap these tools sit in.",
+    sections: [
+      {
+        heading: "What these tools are good at",
+        body: [
+          "Explaining. An investment term, a line on a tax form, the difference between two account types — these are well-documented concepts with settled definitions, and getting a plain-English version in ten seconds beats reading four pages of a glossary. The Investment Term Explainer is the clearest example of a task where an AI is genuinely better than a search engine.",
+          "Formatting and drafting. An invoice, a profit and loss summary, a client-facing expense breakdown: the figures are yours, and the tool handles the presentation. You are not asking it to calculate anything you cannot check — you are asking it to lay out numbers you already have in a form someone else can read.",
+          "Structuring a decision. The Debt Payoff Planner and Emergency Fund Calculator do arithmetic you could do yourself, but the value is the ordering and the reasoning: which debt first, how many months of cover, what the trade-off is. Seeing the logic written out is often what makes a plan stick.",
+        ],
+      },
+      {
+        heading: "Where it falls down, and this one matters",
+        body: [
+          "This is not financial advice, and the distinction is not a disclaimer — it is a real limit. A tool that has never seen your tax jurisdiction, your filing status, your other income or your actual risk tolerance cannot tell you what to do with your money. It can tell you how something generally works. Those are different things.",
+          "Tax deductions are the sharpest edge. Deduction rules vary by country, by state or province, by business structure and by year, and they change. A suggestion from the Tax Deduction Finder is a prompt to investigate, not a claim you can file. Treat every output as a list of things to ask a qualified accountant about.",
+          "Check the arithmetic. Language models are not calculators. They are reliable at structure and unreliable at long chains of multiplication, especially with percentages compounding over time. If a number matters, recompute it in a spreadsheet. Use these tools for the writing and the framing, and own the maths yourself.",
+        ],
+      },
+      {
+        heading: "Getting better output",
+        body: [
+          "Give real figures rather than round ones. Tell it the currency, and say which country you are in — tax and savings conventions differ enough that the answer changes.",
+        ],
+        bullets: [
+          "State your jurisdiction up front; it changes most tax and account-type answers",
+          "Paste actual transaction lines into the categorizer instead of describing them",
+          "For the rate calculator, include your unbillable hours and overheads or the number comes out low",
+          "Ask it to show its working so you can check the figures",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Can I use the Profit & Loss Summary for my tax return?",
+        a: "No. Use it to understand your position or to brief an accountant. A filed return needs figures reconciled against your actual books, which is a job for accounting software or an accountant.",
+      },
+      {
+        q: "Is it safe to paste my bank transactions?",
+        a: "Nothing is stored and there is no account. Even so, strip account numbers and names before pasting. The categorizer only needs the description and the amount.",
+      },
+      {
+        q: "Why did it get a calculation wrong?",
+        a: "Language models predict text, they do not compute. They are dependable for structure and shaky on long arithmetic. Always verify a figure you intend to rely on.",
+      },
+    ],
+  },
+
+  "hr-recruitment": {
+    intro:
+      "Hiring runs on documents: the job description, the screening questions, the offer, the onboarding plan, the review. Most of them follow a known shape, and most of them get written in a hurry by someone whose actual job is something else. These tools are for that writing — on both sides of the table, since the resume and cover letter tools serve the candidate, not the employer.",
+    sections: [
+      {
+        heading: "What these tools are good at",
+        body: [
+          "Job descriptions. Most JDs fail the same way: a wish list of twenty requirements that screens out good candidates and says nothing about the work. Asking for a draft and then cutting it is faster than starting from a blank page, and the draft usually separates must-haves from nice-to-haves more honestly than a hiring manager will.",
+          "Interview questions. The Interview Question Generator is most useful when you push it past the obvious — ask for questions that probe a specific skill, or for follow-ups that catch a rehearsed answer. Behavioural questions are a solved format, and you do not need to reinvent them each time.",
+          "The candidate side. Resume feedback and cover letters are genuinely helped here, because the common failures are structural: no measurable outcomes, duties listed instead of achievements, a letter that restates the resume. A tool that flags those is doing real work.",
+          "Performance reviews and reference letters. The difficulty in both is tone — saying something critical without being brutal, or something positive without being hollow. A draft gives you a tone to adjust rather than a blank box to agonise over.",
+        ],
+      },
+      {
+        heading: "Where it falls down",
+        body: [
+          "Employment law is local and these tools do not know where you are. What you may legally ask a candidate, what you must include in a job advert, what notice and documentation a dismissal requires — all of it varies by country and often by state. Never use a generated interview question without checking it is lawful to ask where you are hiring.",
+          "Bias does not get filtered out. A model trained on decades of job adverts has absorbed the patterns in them, including the gendered language and the inflated requirements that depress applications from under-represented candidates. Read every draft with that in mind, and strip the coded words it reaches for by default.",
+          "A performance review written mostly by a tool is worse than a short one written by you. The employee can tell. Use it to find the words for feedback you have already decided to give — never to decide what the feedback should be.",
+          "Do not paste a candidate's resume into any third-party tool without thinking about it. That is someone else's personal data, and in most jurisdictions you are the one responsible for how it is handled.",
+        ],
+      },
+      {
+        heading: "Getting better output",
+        body: [
+          "The weakest inputs are the ones that describe a role by its title. Describe the work instead.",
+        ],
+        bullets: [
+          "Say what the person will actually do in their first three months",
+          "Give the salary band — it changes the tone of the whole advert",
+          "For resume feedback, paste the job advert alongside the resume",
+          "Ask it to cut requirements rather than add them",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Will a recruiter know my cover letter was AI-assisted?",
+        a: "If you send the first draft unedited, very possibly — the rhythm is recognisable and the specifics are generic. Use it for structure, then put your own examples and your own voice in. That is the difference between a letter that reads as assisted and one that reads as automated.",
+      },
+      {
+        q: "Can I use the Job Description Writer for a legally binding advert?",
+        a: "Use it for the draft. Required statements, equal-opportunity wording and pay-transparency rules differ by jurisdiction and have to be checked by someone who knows yours.",
+      },
+      {
+        q: "Should I paste a candidate's resume in?",
+        a: "Prefer not to. If you do, remove name and contact details first. It is personal data and you are accountable for it.",
+      },
+    ],
+  },
+
+  ecommerce: {
+    intro:
+      "An online store is mostly text. Product descriptions, policies, the reply to a two-star review, the email that chases an abandoned cart — all of it has to be written, all of it affects conversion, and most of it gets written once and never revisited. These tools are aimed at that backlog.",
+    sections: [
+      {
+        heading: "What these tools are good at",
+        body: [
+          "Product descriptions at volume. One description is easy. Four hundred is the actual problem, and it is where stores give up and paste the manufacturer's copy — which is the same text every other retailer is using, and which search engines treat accordingly. Generating a distinct description from your own specifics is a real advantage here.",
+          "Review responses. There is a known shape to a good reply to a bad review: acknowledge the specific problem, do not argue, say what you will do, move it off the public thread. Under pressure, people write defensive replies instead. A draft keeps you on the right side of that.",
+          "Policy pages. Returns, shipping, FAQ — these are mostly boilerplate, customers genuinely read them, and vague wording generates support tickets. Getting a clear, complete version quickly is worth more than the writing time it saves.",
+          "Cart recovery and promotions. Abandoned cart emails and flash sale copy follow well-understood persuasion patterns, and testing variants matters more than perfecting the first one. Generating five to test beats agonising over one.",
+        ],
+      },
+      {
+        heading: "Where it falls down",
+        body: [
+          "It will invent product attributes. Asked to make a description compelling, a model will happily add a material, a dimension or a certification you never mentioned. On a product page that is not a stylistic problem — in many jurisdictions it is a misleading claim, and it drives returns. Check every factual statement against the actual product.",
+          "Your return and shipping policies are contractual. A generated policy is a starting draft, not a document to publish unread. Consumer law sets minimum return rights in most countries, and the generated version will not know which apply to you.",
+          "Descriptions written from the same prompt converge. If you generate four hundred of them with one instruction, you get four hundred variations on one voice, which solves the duplicate-content problem but not the sameness problem. Vary the prompt by category, and edit the top sellers by hand.",
+          "Never let a generated reply go out to a customer who is angry about something real. Read it. The failure mode is a reply that sounds polished and slightly evasive, which is worse than a short human apology.",
+        ],
+      },
+      {
+        heading: "Getting better output",
+        body: [
+          "The quality of a product description is almost entirely determined by how much true detail you feed in.",
+        ],
+        bullets: [
+          "Paste the full spec sheet rather than the product name",
+          "Name the customer you are writing for — a gift buyer and a replacement buyer need different copy",
+          "Tell it explicitly not to add features you have not listed",
+          "For review replies, include the actual review text, not a summary of it",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Will AI-written product descriptions hurt my search rankings?",
+        a: "Google judges the page, not the author. Unique, accurate, genuinely useful descriptions rank; thin or duplicated ones do not, whoever wrote them. The real risk is publishing hundreds unedited, which tends to produce thin pages.",
+      },
+      {
+        q: "Can I publish the generated return policy as-is?",
+        a: "No. Consumer protection law sets mandatory return rights that differ by country, and your policy cannot offer less than the statutory minimum. Use the draft, then have it checked.",
+      },
+      {
+        q: "How do I stop every description sounding the same?",
+        a: "Change the prompt per category rather than running one prompt across the catalogue, and rewrite your best sellers yourself. Those pages earn the attention.",
+      },
+    ],
+  },
+
+  "content-creators": {
+    intro:
+      "The constraint on a creator is almost never the editing or the camera. It is the blank page every few days, forever, while also doing the thumbnails, the newsletter, the pitch emails and the planning. These tools are for the written scaffolding around the thing you actually make.",
+    sections: [
+      {
+        heading: "What these tools are good at",
+        body: [
+          "Beating the blank page. The Video and Content Idea Generator is best used as a volume exercise — ask for thirty angles on a topic, discard twenty-eight, and find that two of them are things you would not have reached on your own. The hit rate is low by design and that is fine.",
+          "Structure. A YouTube script that holds attention has a shape: a hook that states the payoff, a reason to stay, delivery, a close. A blog outline that ranks has a shape too. Getting that skeleton fast means you spend your time on the parts only you can do.",
+          "The admin layer. Collaboration pitches, newsletter drafts, a month of content calendar — these are the tasks that quietly consume a creator's week and that nobody watches you do. Automating the first draft here costs you nothing in authenticity.",
+          "Thinking through monetisation. The Monetization Strategy Advisor is useful less as an answer and more as a checklist of options you had not considered for your size and niche.",
+        ],
+      },
+      {
+        heading: "Where it falls down, and it matters more here than anywhere",
+        body: [
+          "Your voice is the product. For a retailer, generic copy is a minor cost. For a creator it is fatal — the reason an audience follows you rather than the next person is that you sound like yourself. A script you read verbatim from a generator will land flat, and regular viewers notice before you do.",
+          "It cannot be current. Trends, platform changes, what happened this week — the model does not know, and will confidently fill the gap with something plausible and stale. Never take a trend recommendation at face value.",
+          "Thumbnail concepts are descriptions, not designs. The tool suggests a composition; the execution, and whether it actually earns a click, is still yours.",
+          "Platform rules shift constantly and the model does not track them. Monetisation thresholds, what gets demonetised, what the algorithm currently rewards — check the platform's own documentation rather than trusting a generated summary.",
+        ],
+      },
+      {
+        heading: "Getting better output",
+        body: [
+          "The most useful habit is giving it your own material to imitate.",
+        ],
+        bullets: [
+          "Paste a transcript of a video that did well and ask for the same voice",
+          "Say who your audience is in specific terms, not demographics",
+          "Ask for many options and pick, rather than one option and polish",
+          "Rewrite every hook yourself — it is the highest-leverage line you have",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Will YouTube penalise an AI-assisted script?",
+        a: "Assistance is not the issue; mass-produced, low-effort content is. A script you have shaped and perform yourself is ordinary creative work. Platforms do require disclosure for synthetic or altered media that could mislead, which is a separate matter from writing help.",
+      },
+      {
+        q: "How do I keep it sounding like me?",
+        a: "Give it samples of your own writing and ask it to match, then rewrite the opening and closing by hand. Those are the parts an audience recognises.",
+      },
+      {
+        q: "Are the trend suggestions current?",
+        a: "No. Treat anything time-sensitive as unverified and check it on the platform itself before you build a video around it.",
+      },
+    ],
+  },
+
+  productivity: {
+    intro:
+      "Most productivity advice fails for a boring reason: the system does not survive contact with a real week. These tools are small and practical — turning a messy list into an ordered day, getting an awkward email written, breaking a goal into steps you will actually take.",
+    sections: [
+      {
+        heading: "What these tools are good at",
+        body: [
+          "Prioritising when you cannot. The AI Daily Planner is most useful on the days you are too scattered to think — dump everything in, let something else impose an order, and start. The order does not need to be optimal; it needs to exist so you stop deliberating.",
+          "Email you are avoiding. Chasing an invoice, declining an invitation, replying to something that annoyed you. The Professional Email Drafter is for the messages that sit unanswered for three days because the first sentence is hard.",
+          "Turning a vague goal into steps. A goal like get fit or learn Spanish fails because it has no next action. The SMART Goal Action Planner is a forcing function for specificity, which is the part people skip.",
+          "Reflection with a structure. A weekly review works when there are prompts. Having the questions ready removes the excuse.",
+        ],
+      },
+      {
+        heading: "Where it falls down",
+        body: [
+          "It does not know your constraints. It does not know you have childcare at four, that your focus collapses after lunch, or that the task you listed as one line is actually three days of work. A generated schedule is a suggestion from something with no knowledge of your life — rearrange it freely.",
+          "It will underestimate everything. Ask for a plan and you will get optimistic durations, because the training data is full of optimistic plans. Assume most estimates are low and build in slack.",
+          "A habit system is not a habit. The Habit Tracker produces a sensible design; whether you do it on day eleven is a separate problem that no tool solves. Beware the trap of planning as a substitute for doing.",
+          "Nothing persists between sessions. There is no account and no memory, so it cannot track your streak or remember last week's review. Keep the output somewhere of your own if you want continuity.",
+        ],
+      },
+      {
+        heading: "Getting better output",
+        body: [
+          "The difference between a useless plan and a usable one is how much reality you put in.",
+        ],
+        bullets: [
+          "Give your fixed commitments and your actual energy pattern through the day",
+          "Say how many hours you genuinely have, not how many you wish you had",
+          "Ask for a plan with fewer items than you think you can do",
+          "For emails, say what outcome you want and how direct you are willing to be",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Does it remember my tasks between visits?",
+        a: "No. There is no account and nothing is stored, so each session starts fresh. Copy anything you want to keep into your own notes or calendar.",
+      },
+      {
+        q: "Why is the schedule always too ambitious?",
+        a: "Models are trained on plans as written, which are consistently optimistic. Tell it to assume tasks take fifty percent longer, or simply cut the list.",
+      },
+      {
+        q: "Is it safe to paste work details into the email drafter?",
+        a: "Nothing is stored, but avoid confidential or client-identifying material as a matter of habit. Describe the situation rather than pasting the thread.",
+      },
+    ],
+  },
+
+  travel: {
+    intro:
+      "Travel businesses sell an experience nobody can touch before they buy, which makes the writing unusually load-bearing. The itinerary, the property description, the reply to a bad review and the answer to a visa question all do real commercial work. These tools are aimed at that copy, and at the planning behind it.",
+    sections: [
+      {
+        heading: "What these tools are good at",
+        body: [
+          "Itineraries as a first draft. Asking for a day-by-day plan for a destination gets you a sensible skeleton — the obvious sights in a workable order with realistic pacing. For a traveller that is a useful starting point. For an agent it is a frame to replace with the operators you actually use.",
+          "Property and tour descriptions. Hotel and tour copy has a known job: convey the feel of a place and answer the practical question underneath. Generating variants for different audiences — families, couples, business travellers — from the same facts is quick and genuinely useful.",
+          "Review responses. Hospitality lives on public ratings, and the reply matters as much as the review because future guests read both. A measured draft is a good defence against replying while annoyed.",
+          "Destination guides and seasonal campaigns. Long-form guides are a real acquisition channel for booking sites, and they are slow to write. The structure is the part that is safely automated.",
+        ],
+      },
+      {
+        heading: "Where it falls down, and some of this is serious",
+        body: [
+          "Visa and entry requirements are the dangerous one. Rules change constantly, depend on the traveller's nationality as much as the destination, and getting them wrong means someone is turned away at a border. Treat the Visa and Travel FAQ output as a list of topics to verify, never as an answer. Point travellers at the official government source every time.",
+          "Everything factual may be out of date. Opening hours, ticket prices, whether a restaurant still exists, whether a route still runs — the model is working from training data of uncertain vintage and will state closures and prices with total confidence. Verify anything a customer will act on.",
+          "It invents plausible places. Ask for hidden gems and you will sometimes get a restaurant or viewpoint that does not exist, described convincingly. This is the single most common failure in travel content, and it is embarrassing in a published guide.",
+          "Safety, health and insurance guidance should not come from here. Vaccination requirements and travel advisories are official-source material.",
+        ],
+      },
+      {
+        heading: "Getting better output",
+        body: [
+          "Specificity in, specificity out — and then check the specifics.",
+        ],
+        bullets: [
+          "Give the traveller's nationality, budget, pace and dates, not just the destination",
+          "Ask for the type of place rather than named venues, then fill in real ones yourself",
+          "For property copy, paste the amenity list instead of describing it",
+          "Verify every opening time, price and entry rule before it reaches a customer",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Can I rely on the visa answers?",
+        a: "No. Entry rules depend on nationality, purpose and date, and they change without much warning. Use the output to know what to ask, then confirm with the destination's official immigration source.",
+      },
+      {
+        q: "Why did it recommend a restaurant that has closed?",
+        a: "The model has no live data and no way to know what has shut. Check every named venue before publishing or sending an itinerary.",
+      },
+      {
+        q: "Are the itineraries good enough to sell?",
+        a: "As a frame, yes. As a product, not without your own operators, timings and local knowledge — which is the part a customer is actually paying you for.",
+      },
+    ],
+  },
+
+  fitness: {
+    intro:
+      "Coaching is mostly communication. The programme matters, but so do the check-in message, the class description that fills a slot, and the intake form that surfaces an injury before it becomes a problem. These tools handle the writing around the training.",
+    sections: [
+      {
+        heading: "What these tools are good at",
+        body: [
+          "Client-facing writing at volume. A coach with thirty clients owes thirty progress summaries and thirty check-in messages. The thinking is yours; the drafting is repetitive, and that is the part worth speeding up.",
+          "Programme scaffolding. The Workout Plan Builder produces a sensible structure — split, progression, volume — for a stated goal and experience level. For a qualified coach that is a starting template to adjust. The structure is rarely the hard part of your job anyway.",
+          "Intake and assessment forms. Good onboarding asks about injury history, medication, previous training and actual availability. Getting a thorough questionnaire quickly means you ask the questions you would otherwise forget.",
+          "Marketing copy. Class descriptions, challenge campaigns, promotional emails and social posts are high-volume, low-stakes writing where speed matters more than polish.",
+        ],
+      },
+      {
+        heading: "Where it falls down, and the limit is a hard one",
+        body: [
+          "This is not medical advice and it has no idea who is reading. It does not know about the client's disc injury, their blood pressure, their pregnancy or the medication they are on. A generated plan assumes a healthy adult with no contraindications, and that assumption is wrong often enough to matter. Any plan must be screened by a qualified professional against the individual in front of you.",
+          "Nutrition is the sharper edge of the same problem. Macro targets and meal plans intersect with allergies, eating disorder history, diabetes and medication interactions. In many jurisdictions prescribing individualised nutrition is a regulated activity that personal trainers are not licensed to perform. Know where your scope ends.",
+          "Calorie and macro arithmetic should be checked. These are multi-step calculations, which is where language models are least reliable.",
+          "Motivational copy generated at scale starts to sound identical, and clients who get the same cadence of encouragement every week stop reading it.",
+        ],
+      },
+      {
+        heading: "Getting better output",
+        body: [
+          "Treat it as a drafting assistant working from information you have already gathered properly.",
+        ],
+        bullets: [
+          "State equipment available, training age, session length and frequency",
+          "Name limitations explicitly — it will not ask about them",
+          "Give real numbers for progress reports rather than a summary",
+          "Screen every plan yourself before it reaches a client",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Can I give a client the generated workout plan directly?",
+        a: "Not unscreened. It assumes a healthy adult with no contraindications and knows nothing about the person's injuries, conditions or medication. Review and adapt it, as you would any template.",
+      },
+      {
+        q: "Is the nutrition guidance safe?",
+        a: "It is general information. It cannot account for allergies, medical conditions or eating disorder history, and individualised nutrition advice is regulated in many places. Refer out when it is beyond your scope.",
+      },
+      {
+        q: "Are the calorie numbers accurate?",
+        a: "Treat them as rough. Multi-step arithmetic is a known weakness — recalculate anything a client will follow.",
+      },
+    ],
+  },
+
+  event: {
+    intro:
+      "Events are a logistics problem wrapped in a communication problem. The run-of-show, the vendor emails, the sponsorship pitch and the thank-you notes all have to be written, usually at once, usually while something else is on fire. These tools take the first pass at the paperwork.",
+    sections: [
+      {
+        heading: "What these tools are good at",
+        body: [
+          "Checklists and run-of-show. The real value of a minute-by-minute schedule is that writing it forces you to notice the gaps — who is setting up at six, how long the changeover actually takes. A generated version surfaces the standard items so you can concentrate on the ones specific to your event.",
+          "Vendor and supplier emails. Briefing a caterer or chasing a venue is routine correspondence with a clear structure, and there is a lot of it. This is straightforwardly time saved.",
+          "Proposals and sponsorship pitches. Both follow a recognisable shape — the offer, the audience, the deliverables, the price. Getting the skeleton quickly means your effort goes into the numbers and the specifics that win the work.",
+          "Invitations, promotion and thank-you notes. High volume, formulaic, and genuinely tedious to write individually.",
+        ],
+      },
+      {
+        heading: "Where it falls down",
+        body: [
+          "Timings will be optimistic. Generated schedules consistently underestimate turnaround, queueing and the fact that people do not move between rooms promptly. Add buffer everywhere, especially around catering and anything involving a stage change.",
+          "It does not know your venue. Load-in restrictions, lift capacity, noise curfews, where the power is — all of this decides whether a plan is possible, and none of it is in the model. The run-of-show is a template until someone who has seen the room has gone through it.",
+          "Permits, licences and insurance are jurisdiction-specific. Alcohol licensing, capacity limits, temporary event notices, public liability requirements — a checklist that mentions them is a prompt to investigate, not confirmation you have complied.",
+          "A sponsorship pitch is only as good as its numbers. If you let it fill in attendance figures or audience demographics, it will invent credible-looking ones. Supply your real data.",
+        ],
+      },
+      {
+        heading: "Getting better output",
+        body: [
+          "The more constraints you give, the less of the plan you have to throw away.",
+        ],
+        bullets: [
+          "State guest count, venue type, start and end times, and your hard curfew",
+          "Say which elements are fixed and which are flexible",
+          "Ask for a schedule with built-in buffer rather than a tight one",
+          "Give real attendance and audience data for any sponsorship document",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Can I use the Event Day Checklist as my only checklist?",
+        a: "Use it as a base and add everything specific to your venue, your suppliers and your event. The generic items are the easy ones; the ones that catch people out are local.",
+      },
+      {
+        q: "Does it cover permits and licensing?",
+        a: "Only in general terms. Requirements depend entirely on where you are and what you are running. Confirm with your local authority and your venue.",
+      },
+      {
+        q: "Why is the schedule always too tight?",
+        a: "Generated timings assume everything runs to plan and people move promptly. Neither is true at events. Add buffer, particularly around food and stage changes.",
+      },
+    ],
+  },
+
+  construction: {
+    intro:
+      "Construction runs on documents that have to be exact: bids, change orders, safety plans, progress reports, closeout paperwork. Most of it gets written in the evening by someone who spent the day on site. These tools take the first draft of the paperwork so the writing stops being the bottleneck.",
+    sections: [
+      {
+        heading: "What these tools are good at",
+        body: [
+          "Bid proposals. A bid is largely structure — scope, exclusions, assumptions, schedule, terms — and the exclusions are where contractors lose money by forgetting to write something down. A thorough template prompts you to state what is not included, which is the clause that protects you later.",
+          "Change orders. The commercial damage from a change order usually comes from it being verbal or vague, not from the change itself. Getting formal documentation written quickly makes it far likelier it actually gets written.",
+          "Progress reports and client updates. Clients who get a clear weekly update make fewer anxious phone calls. The content is yours; the formatting is repetitive.",
+          "Subcontractor scope emails. Ambiguity about who is doing what is a recurring source of dispute, and a clear scope email is cheap insurance.",
+        ],
+      },
+      {
+        heading: "Where it falls down, and the safety point is not negotiable",
+        body: [
+          "A generated safety plan is a template, not a compliant document. Site safety is governed by specific regulations that vary by country, state and sometimes municipality, and a real plan has to reflect the actual hazards of the actual site. Describing output as OSHA-compliant is a claim no generator can make for you. Have a competent person — in the regulatory sense — review and complete it, and never substitute a generated plan for a site-specific risk assessment.",
+          "Contract language carries liability. Bids, change orders and warranty letters are legal instruments. Payment terms, retention, limitation of liability and dispute clauses are jurisdiction-specific and have a real cost when they are wrong. Have your standard terms drafted by a construction lawyer once, then reuse them.",
+          "Cost estimates are yours. The model has no current material or labour prices and no knowledge of your local market. It can format and explain a breakdown; it cannot price work, and any figure it offers unprompted is invented.",
+          "Building codes and permit requirements are local and change. Treat any mention of them as a reminder to check with your local authority.",
+        ],
+      },
+      {
+        heading: "Getting better output",
+        body: [
+          "Give it your numbers and your scope. Its job is presentation, not pricing.",
+        ],
+        bullets: [
+          "Paste your actual line items and let it format the breakdown",
+          "Be explicit about exclusions — ask it to list what is not covered",
+          "State the project type, site conditions and jurisdiction for anything safety-related",
+          "Have a lawyer settle your standard contract wording once, then reuse it",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Is the generated safety plan OSHA-compliant?",
+        a: "No tool can make that guarantee. It produces a template covering common requirements. Compliance depends on your jurisdiction and the specific hazards of your site, and the plan must be reviewed and completed by a competent person.",
+      },
+      {
+        q: "Can I send the bid proposal to a client as-is?",
+        a: "Review the commercial terms first. Scope and exclusions need your judgement, and payment, retention and liability clauses should be based on wording a construction lawyer has approved for your jurisdiction.",
+      },
+      {
+        q: "Will it estimate costs for me?",
+        a: "No. It has no current pricing and no knowledge of your local market. Supply your own figures — it formats and explains the breakdown.",
+      },
+    ],
+  },
 };
