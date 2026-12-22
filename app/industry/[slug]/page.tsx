@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { industries, type Tool, type Industry } from "@/lib/tools";
+import { industryContent } from "@/lib/industry-content";
 import AdSenseSlot from "@/components/AdSenseSlot";
 import { use } from "react";
 
@@ -159,6 +160,11 @@ export default function IndustryPage({ params }: PageProps) {
         />
       </div>
 
+      {/* ── Editorial content ── */}
+      {/* The tool grid above is interface, not content — roughly 150 words of
+          button labels. This is what makes the page worth landing on. */}
+      <IndustryArticle slug={slug} industryName={industry.name} />
+
       {/* ── Footer ── */}
       <footer className="border-t border-gray-200/80 bg-white/50 py-6 text-center">
         <p className="text-gray-400 text-xs">
@@ -167,6 +173,54 @@ export default function IndustryPage({ params }: PageProps) {
       </footer>
 
     </div>
+  );
+}
+
+// ─── Editorial content ───────────────────────────────────────────
+
+/**
+ * Renders the written part of an industry page. Returns nothing for an
+ * industry that has not been written yet, so pages can be filled in one at a
+ * time without shipping an empty heading in the meantime.
+ */
+function IndustryArticle({ slug, industryName }: { slug: string; industryName: string }) {
+  const content = industryContent[slug];
+  if (!content) return null;
+
+  return (
+    <article className="max-w-3xl mx-auto px-4 sm:px-6 pb-14">
+      <p className="text-gray-700 leading-relaxed mb-10">{content.intro}</p>
+
+      {content.sections.map((section) => (
+        <section key={section.heading} className="mb-10">
+          <h2 className="text-xl font-bold text-gray-900 mb-3">{section.heading}</h2>
+          {section.body.map((para, i) => (
+            <p key={i} className="text-gray-700 leading-relaxed mb-4">
+              {para}
+            </p>
+          ))}
+          {section.bullets && (
+            <ul className="list-disc pl-5 space-y-1.5 text-gray-700">
+              {section.bullets.map((b) => (
+                <li key={b}>{b}</li>
+              ))}
+            </ul>
+          )}
+        </section>
+      ))}
+
+      <section>
+        <h2 className="text-xl font-bold text-gray-900 mb-4">
+          {industryName}: common questions
+        </h2>
+        {content.faq.map((item) => (
+          <div key={item.q} className="mb-5">
+            <h3 className="font-semibold text-gray-900 mb-1.5">{item.q}</h3>
+            <p className="text-gray-700 leading-relaxed">{item.a}</p>
+          </div>
+        ))}
+      </section>
+    </article>
   );
 }
 
