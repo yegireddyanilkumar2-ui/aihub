@@ -7,6 +7,7 @@ import { industryContent } from "@/lib/industry-content";
 import AdSenseSlot from "@/components/AdSenseSlot";
 import Icon from "@/components/Icon";
 import { use } from "react";
+import { notFound } from "next/navigation";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -18,12 +19,13 @@ export default function IndustryPage({ params }: PageProps) {
   const [activeTool, setActiveTool] = useState<Tool | null>(null);
 
   if (!industry) {
-    return (
-      <div className="page-bg min-h-screen flex items-center justify-center text-gray-500">
-        Industry not found.{" "}
-        <Link href="/" className="ml-2 text-violet-600 underline">Go home</Link>
-      </div>
-    );
+    // A real 404, not a 200 with "not found" on it. This route is dynamic, so
+    // any slug renders — /industry/hr and /industry/content-creator were in an
+    // old sitemap and Google still asks for them. Returning 200 on a near-empty
+    // page is precisely the thin content that got the site turned down for ads,
+    // and it invites every mistyped URL to be indexed. notFound() sends a 404
+    // and a noindex tag, so those drop out of the index instead.
+    notFound();
   }
 
   return (
