@@ -3,25 +3,27 @@
 import Link from "next/link";
 import { useState } from "react";
 import { industries } from "@/lib/tools";
+import Icon from "@/components/Icon";
+import SocialIcon, { SOCIALS } from "@/components/SocialIcon";
 
 const QUICK_CATS = [
-  { icon: "✍️", label: "Writing", id: "content-creators" },
-  { icon: "🏥", label: "Healthcare", id: "healthcare" },
-  { icon: "💰", label: "Finance", id: "finance" },
-  { icon: "⚖️", label: "Legal", id: "legal" },
-  { icon: "🏡", label: "Real Estate", id: "real-estate" },
-  { icon: "📣", label: "Marketing", id: "marketing" },
-  { icon: "📚", label: "Education", id: "education" },
-  { icon: "🛒", label: "E-Commerce", id: "ecommerce" },
+  { icon: "PenTool", label: "Writing", id: "content-creators" },
+  { icon: "Hospital", label: "Healthcare", id: "healthcare" },
+  { icon: "Wallet", label: "Finance", id: "finance" },
+  { icon: "Scale", label: "Legal", id: "legal" },
+  { icon: "Home", label: "Real Estate", id: "real-estate" },
+  { icon: "Megaphone", label: "Marketing", id: "marketing" },
+  { icon: "BookOpen", label: "Education", id: "education" },
+  { icon: "ShoppingCart", label: "E-Commerce", id: "ecommerce" },
 ];
 
 const FEATURED = ["real-estate", "marketing", "healthcare", "legal", "finance", "hr-recruitment", "education", "ecommerce"];
 
 const BLOG_POSTS = [
-  { slug: "ai-tools-for-real-estate-agents", title: "AI Tools for Real Estate Agents", desc: "Close more deals with AI-powered listings, emails & market analysis.", icon: "🏡", cat: "Real Estate", catColor: "bg-blue-100 text-blue-700" },
-  { slug: "free-ai-tools-for-restaurants", title: "Free AI Tools for Restaurants", desc: "Menus, social posts, staff schedules — automate it all for free.", icon: "🍽️", cat: "Restaurant", catColor: "bg-amber-100 text-amber-700" },
-  { slug: "ai-marketing-tools-small-business", title: "AI Marketing for Small Business", desc: "Compete with big brands using free AI marketing tools.", icon: "📣", cat: "Marketing", catColor: "bg-pink-100 text-pink-700" },
-  { slug: "ai-tools-for-hr-teams", title: "How HR Teams Save 10 Hours a Week", desc: "From job descriptions to onboarding — AI handles the paperwork.", icon: "👥", cat: "HR", catColor: "bg-teal-100 text-teal-700" },
+  { slug: "ai-tools-for-real-estate-agents", title: "AI Tools for Real Estate Agents", desc: "Close more deals with AI-powered listings, emails & market analysis.", icon: "Home", cat: "Real Estate", catColor: "bg-blue-100 text-blue-700" },
+  { slug: "free-ai-tools-for-restaurants", title: "Free AI Tools for Restaurants", desc: "Menus, social posts, staff schedules — automate it all for free.", icon: "UtensilsCrossed", cat: "Restaurant", catColor: "bg-amber-100 text-amber-700" },
+  { slug: "ai-marketing-tools-small-business", title: "AI Marketing for Small Business", desc: "Compete with big brands using free AI marketing tools.", icon: "Megaphone", cat: "Marketing", catColor: "bg-pink-100 text-pink-700" },
+  { slug: "ai-tools-for-hr-teams", title: "How HR Teams Save 10 Hours a Week", desc: "From job descriptions to onboarding — AI handles the paperwork.", icon: "Users", cat: "HR", catColor: "bg-teal-100 text-teal-700" },
 ];
 
 export default function HomePage() {
@@ -123,20 +125,20 @@ export default function HomePage() {
           <div className="flex-shrink-0 w-64 lg:w-80">
             <div className="relative bg-gradient-to-br from-indigo-50 to-blue-50 rounded-2xl p-8 border border-indigo-100 shadow-lg">
               <div className="text-center mb-4">
-                <div className="text-5xl mb-2">🤖</div>
+                <div className="mb-2 flex justify-center text-indigo-600"><Icon name="Bot" size={48} strokeWidth={1.5} /></div>
                 <div className="text-sm font-bold text-gray-800">Better Tools</div>
                 <div className="text-xs text-gray-500">Bigger Possibilities</div>
               </div>
               <div className="grid grid-cols-3 gap-3">
                 {[
-                  { icon: "📝", color: "bg-violet-100" },
-                  { icon: "🖼️", color: "bg-pink-100" },
-                  { icon: "🎬", color: "bg-orange-100" },
-                  { icon: "💻", color: "bg-blue-100" },
-                  { icon: "⚡", color: "bg-yellow-100" },
-                  { icon: "🔍", color: "bg-green-100" },
+                  { icon: "PenLine", color: "bg-violet-100" },
+                  { icon: "Image", color: "bg-pink-100" },
+                  { icon: "Clapperboard", color: "bg-orange-100" },
+                  { icon: "Laptop", color: "bg-blue-100" },
+                  { icon: "Zap", color: "bg-yellow-100" },
+                  { icon: "Search", color: "bg-green-100" },
                 ].map((it, i) => (
-                  <div key={i} className={`${it.color} rounded-xl w-full aspect-square flex items-center justify-center text-2xl`}>{it.icon}</div>
+                  <div key={i} className={`${it.color} rounded-xl w-full aspect-square flex items-center justify-center text-gray-700`}><Icon name={it.icon} size={24} /></div>
                 ))}
               </div>
               <div className="absolute -top-3 -right-3 bg-indigo-600 text-white text-[10px] font-bold px-2 py-1 rounded-full shadow">
@@ -167,8 +169,8 @@ export default function HomePage() {
               <div className="flex gap-6 overflow-x-auto scrollbar-hide justify-center flex-wrap">
                 {QUICK_CATS.map(cat => (
                   <Link key={cat.id} href={`/industry/${cat.id}`} className="flex flex-col items-center gap-2 group cursor-pointer min-w-[64px]">
-                    <div className="w-14 h-14 rounded-2xl bg-indigo-50 group-hover:bg-indigo-100 flex items-center justify-center text-2xl transition-colors border border-indigo-100">
-                      {cat.icon}
+                    <div className="w-14 h-14 rounded-2xl bg-indigo-50 group-hover:bg-indigo-100 text-indigo-600 flex items-center justify-center transition-colors border border-indigo-100">
+                      <Icon name={cat.icon} size={24} />
                     </div>
                     <span className="text-xs font-semibold text-gray-600 group-hover:text-indigo-600 transition-colors whitespace-nowrap">{cat.label}</span>
                   </Link>
@@ -210,8 +212,8 @@ export default function HomePage() {
               <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-4">
                 {industries.map(industry => (
                   <Link key={industry.id} href={`/industry/${industry.id}`} className="flex items-center gap-3 p-4 rounded-xl border border-gray-100 bg-white hover:border-indigo-200 hover:bg-indigo-50 transition-all group shadow-sm">
-                    <div className={`w-10 h-10 rounded-xl ${industry.bgLight} flex items-center justify-center text-xl flex-shrink-0`}>
-                      {industry.icon}
+                    <div className={`w-10 h-10 rounded-xl ${industry.bgLight} ${industry.textColor} flex items-center justify-center flex-shrink-0`}>
+                      <Icon name={industry.icon} size={20} />
                     </div>
                     <div className="min-w-0">
                       <div className="text-sm font-bold text-gray-800 group-hover:text-indigo-700 transition-colors truncate">{industry.name}</div>
@@ -237,12 +239,12 @@ export default function HomePage() {
                 </div>
                 <div className="flex gap-4 flex-shrink-0">
                   {[
-                    { icon: "🏡", label: "Tools for Real Estate", count: "10 tools" },
-                    { icon: "💰", label: "Best AI for Finance", count: "10 tools" },
-                    { icon: "⚖️", label: "Top Legal Assistants", count: "10 tools" },
+                    { icon: "Home", label: "Tools for Real Estate", count: "10 tools" },
+                    { icon: "Wallet", label: "Best AI for Finance", count: "10 tools" },
+                    { icon: "Scale", label: "Top Legal Assistants", count: "10 tools" },
                   ].map((col, i) => (
                     <div key={i} className="bg-white/10 backdrop-blur rounded-xl p-4 w-36 text-center hover:bg-white/20 transition-colors cursor-pointer">
-                      <div className="text-4xl mb-2">{col.icon}</div>
+                      <div className="mb-2 flex justify-center text-white"><Icon name={col.icon} size={32} /></div>
                       <div className="text-white text-xs font-semibold mb-1">{col.label}</div>
                       <div className="text-indigo-300 text-xs">{col.count}</div>
                       <div className="mt-2 text-indigo-300 text-xs">→</div>
@@ -270,7 +272,7 @@ export default function HomePage() {
                 <div className="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
                   {BLOG_POSTS.map((post, i) => (
                     <Link key={post.slug} href={`/blog/${post.slug}`} className={`flex items-center gap-4 px-5 py-4 hover:bg-gray-50 transition-colors group ${i < BLOG_POSTS.length - 1 ? "border-b border-gray-100" : ""}`}>
-                      <div className="w-10 h-10 rounded-xl bg-indigo-50 flex items-center justify-center text-xl flex-shrink-0">{post.icon}</div>
+                      <div className="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center flex-shrink-0"><Icon name={post.icon} size={20} /></div>
                       <div className="flex-1 min-w-0">
                         <div className="flex items-center gap-2 mb-0.5">
                           <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${post.catColor}`}>{post.cat}</span>
@@ -288,7 +290,7 @@ export default function HomePage() {
                 <div className="bg-indigo-900 rounded-2xl p-6 text-center h-full flex flex-col justify-between min-h-[260px]">
                   <div>
                     <span className="inline-block bg-indigo-700 text-indigo-200 text-xs font-bold px-3 py-1 rounded-full mb-4">Stay Updated</span>
-                    <div className="text-4xl mb-3">✉️</div>
+                    <div className="mb-3 text-indigo-300"><Icon name="Mail" size={36} strokeWidth={1.5} /></div>
                     <h3 className="text-white font-extrabold text-lg mb-2">Get the best AI tools, straight to your inbox</h3>
                     <p className="text-indigo-300 text-xs mb-5">Join our newsletter and never miss the latest tools, updates and guides.</p>
                   </div>
@@ -308,13 +310,13 @@ export default function HomePage() {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10">
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
                 {[
-                  { value: "150+", label: "AI Tools", icon: "🤖" },
-                  { value: "15", label: "Industries", icon: "🏢" },
-                  { value: "$0", label: "Cost Forever", icon: "💚" },
-                  { value: "100%", label: "Free to Use", icon: "🔓" },
+                  { value: "150+", label: "AI Tools", icon: "Bot" },
+                  { value: "15", label: "Industries", icon: "Building2" },
+                  { value: "$0", label: "Cost Forever", icon: "Heart" },
+                  { value: "100%", label: "Free to Use", icon: "Unlock" },
                 ].map(stat => (
                   <div key={stat.label} className="flex flex-col items-center gap-2">
-                    <span className="text-3xl">{stat.icon}</span>
+                    <span className="text-indigo-500"><Icon name={stat.icon} size={28} /></span>
                     <div className="text-2xl font-extrabold text-indigo-600">{stat.value}</div>
                     <div className="text-gray-500 text-xs font-semibold">{stat.label}</div>
                   </div>
@@ -337,8 +339,10 @@ export default function HomePage() {
               </div>
               <p className="text-gray-400 text-xs leading-relaxed mb-4">Your trusted source for AI tools across every industry. Free forever.</p>
               <div className="flex gap-2">
-                {["𝕏", "in", "▶", "📷"].map((s, i) => (
-                  <div key={i} className="w-7 h-7 rounded-full bg-gray-100 flex items-center justify-center text-xs text-gray-500 cursor-pointer hover:bg-indigo-100 hover:text-indigo-600 transition-colors">{s}</div>
+                {SOCIALS.map((s) => (
+                  <div key={s} className="w-7 h-7 rounded-full bg-gray-100 flex items-center justify-center text-gray-500 cursor-pointer hover:bg-indigo-100 hover:text-indigo-600 transition-colors">
+                    <SocialIcon name={s} size={14} />
+                  </div>
                 ))}
               </div>
             </div>
@@ -397,8 +401,8 @@ function IndustryCard({ industry }: { industry: typeof industries[0] }) {
       <div className="p-5 flex flex-col gap-3 flex-1">
         {/* Icon + count */}
         <div className="flex items-start justify-between">
-          <div className={`w-12 h-12 rounded-xl ${industry.bgLight} flex items-center justify-center text-2xl`}>
-            {industry.icon}
+          <div className={`w-12 h-12 rounded-xl ${industry.bgLight} ${industry.textColor} flex items-center justify-center`}>
+            <Icon name={industry.icon} size={24} />
           </div>
           <span className={`text-[10px] font-bold px-2 py-1 rounded-full ${industry.bgLight} ${industry.textColor}`}>
             {industry.tools.length} tools

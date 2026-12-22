@@ -1,0 +1,88 @@
+⭐	7	Customer Testimonial Request | Customer Review Responder
+📧	6	Client Email Templates | Email Campaign Writer
+📄	6	Offer Letter Draft | Resume Analyzer & Improver
+📊	6	Property Investment Analyzer | Budget Analyzer
+✅	5	Home Closing Checklist | Personal Productivity
+📚	5	Citation Formatter | Personalized Reading List
+🗺️	4	Neighborhood Summary | Google Business Post Writer
+📋	4	Note Summarizer | Terms of Service Generator
+💡	4	Concept Explainer | Intellectual Property Guide
+📝	3	Listing Description Writer | Blog Post Outline Builder
+⚖️	3	Rent vs Buy Advisor | Recipe Scaler
+✍️	3	Essay Outliner | Social Media Caption Generator
+💬	3	Customer Response Templates | Coaching Script
+💰	3	Food Cost Estimator | Finance & Accounting
+🎯	3	Ad Copy Writer | Decision Making Framework
+🤝	3	Influencer Outreach Email | Salary Negotiation Script
+🎉	3	Employee Onboarding Checklist | Seasonal Promo Copy
+📱	3	Social Travel Content | Fitness Social Content
+🔍	2	Tenant Screening Questions | Medical Term Decoder
+❓	2	Quiz Maker | FAQ Page Generator
+📦	2	Supplier & Vendor Email | Product Description Writer
+💪	2	Workout Planner | Workout Plan Builder
+🥗	2	Meal Nutrition Analyzer | Nutrition Guide Creator
+📈	2	Investment Term Explainer | Profit & Loss Summary
+🔄	2	Return Policy Generator | Weekly Review Template
+⚡	2	Flash Sale Announcement | Safety Plan Generator
+📨	2	Newsletter Content Writer | Professional Email Drafter
+📅	2	AI Daily Planner | Event Run-of-Show
+✈️	2	Travel Itinerary Planner | Travel & Tourism
+🏡	1	Real Estate
+🪧	1	Open House Flyer Copy
+🏷️	1	Price Reduction Announcement
+🎓	1	Education & Students
+🗓️	1	Study Schedule Maker
+🃏	1	Flashcard Generator
+🔬	1	Research Paper Introduction
+🔢	1	Math Problem Step-by-Step Solver
+📖	1	Book Report Helper
+🍽️	1	Restaurant & Food
+🍜	1	Menu Description Writer
+📢	1	Daily Special Announcement
+🍱	1	Catering Proposal Writer
+🌿	1	Seasonal Menu Planner
+🧼	1	Health Inspection Prep Checklist
+👨‍🍳	1	Staff Training Script
+📣	1	Marketing & Social Media
+#️⃣	1	Hashtag Strategy Builder
+🪪	1	Brand Bio Generator
+📰	1	Press Release Writer
+🏥	1	Healthcare & Wellness
+📓	1	Symptom Journal Helper
+🧠	1	Daily Mental Health Check-in
+💊	1	Medication Schedule Organizer
+🩺	1	Doctor Appointment Prep
+😴	1	Sleep Quality Advisor
+🧘	1	Stress Relief Activity Generator
+📑	1	Contract Simplifier
+🔒	1	Privacy Policy Generator
+🤫	1	NDA Generator
+✉️	1	Dispute Letter Writer
+🛑	1	Cease & Desist Letter
+🏠	1	Lease Agreement Summarizer
+👔	1	Employment Contract Checklist
+🧾	1	Invoice Generator
+🔎	1	Tax Deduction Finder
+💵	1	Freelance Rate Calculator
+💳	1	Debt Payoff Planner
+🛡️	1	Emergency Fund Calculator
+🗂️	1	Business Expense Categorizer
+👥	1	HR & Recruitment
+🎤	1	Interview Question Generator
+📜	1	Reference Letter Generator
+🛒	1	E-commerce & Retail
+🛍️	1	Abandoned Cart Email
+🚚	1	Shipping Policy Writer
+🌟	1	Loyalty Program Description
+🎬	1	Content Creators
+▶️	1	YouTube Script Writer
+🖼️	1	Thumbnail Concept Generator
+🎙️	1	Podcast Episode Planner
+📆	1	Content Calendar Builder
+🏆	1	SMART Goal Action Planner
+🔥	1	Habit Tracker & Streak Planner
+☀️	1	Morning Routine Designer
+🏨	1	Hotel Description Writer
+🏋️	1	Fitness & Wellness
+🎊	1	Event Planning
+🏗️	1	Construction

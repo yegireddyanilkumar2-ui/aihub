@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 
 const SITE_URL = "https://aiusagetools.com"; // ← update to your real domain once live
@@ -130,6 +131,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* ── Viewport ── */}
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
 
+      </head>
+      <body className="min-h-full flex flex-col antialiased">
+        {children}
+
         {/* ── Schema.org JSON-LD Structured Data ── */}
         <script
           type="application/ld+json"
@@ -196,21 +201,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
 
         {/* Google Analytics */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-H39F1038PS" />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-H39F1038PS');`,
-          }}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-H39F1038PS"
+          strategy="afterInteractive"
         />
+        <Script id="ga-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-H39F1038PS');`}
+        </Script>
 
-        <script
-          async
+        <Script
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7407560506101366"
+          strategy="afterInteractive"
           crossOrigin="anonymous"
         />
-      </head>
-      <body className="min-h-full flex flex-col antialiased">
-        {children}
       </body>
     </html>
   );

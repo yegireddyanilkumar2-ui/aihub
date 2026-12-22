@@ -5,6 +5,7 @@ import Link from "next/link";
 import { industries, type Tool, type Industry } from "@/lib/tools";
 import { industryContent } from "@/lib/industry-content";
 import AdSenseSlot from "@/components/AdSenseSlot";
+import Icon from "@/components/Icon";
 import { use } from "react";
 
 interface PageProps {
@@ -64,8 +65,8 @@ export default function IndustryPage({ params }: PageProps) {
         </Link>
 
         <div className="flex items-center gap-4">
-          <div className={`w-14 h-14 rounded-2xl ${industry.bgLight} flex items-center justify-center text-4xl shadow-sm`}>
-            {industry.icon}
+          <div className={`w-14 h-14 rounded-2xl ${industry.bgLight} ${industry.textColor} flex items-center justify-center shadow-sm`}>
+            <Icon name={industry.icon} size={28} />
           </div>
           <div>
             <h1 className="text-2xl font-extrabold text-gray-900 tracking-tight">{industry.name}</h1>
@@ -99,7 +100,9 @@ export default function IndustryPage({ params }: PageProps) {
                       }`}
                     >
                       <div className="flex items-start justify-between mb-2">
-                        <span className="text-2xl">{tool.icon}</span>
+                        <span className={activeTool?.id === tool.id ? industry.textColor : "text-gray-400 group-hover:text-gray-600 transition-colors"}>
+                          <Icon name={tool.icon} size={22} />
+                        </span>
                         {activeTool?.id === tool.id && (
                           <span className={`text-[10px] px-2 py-0.5 rounded-full bg-white/80 ${industry.textColor} font-bold border ${industry.borderColor}/40`}>
                             OPEN
@@ -297,8 +300,8 @@ function ToolWorkspace({
       {/* Workspace header */}
       <div className={`bg-gradient-to-r ${industry.gradient} rounded-t-2xl p-4 flex items-center justify-between`}>
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center text-2xl">
-            {tool.icon}
+          <div className="w-10 h-10 rounded-xl bg-white/20 text-white flex items-center justify-center">
+            <Icon name={tool.icon} size={20} />
           </div>
           <div>
             <h3 className="font-bold text-white text-sm">{tool.name}</h3>
@@ -390,8 +393,9 @@ function ToolWorkspace({
         {output && (
           <div className="mt-1">
             <div className="flex items-center justify-between mb-2">
-              <span className="text-xs font-bold text-gray-700 uppercase tracking-wide">
-                ✨ AI Output
+              <span className="text-xs font-bold text-gray-700 uppercase tracking-wide inline-flex items-center gap-1.5">
+                <Icon name="Sparkles" size={14} />
+                AI Output
               </span>
               <div className="flex gap-2">
                 <button

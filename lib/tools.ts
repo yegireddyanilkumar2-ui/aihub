@@ -37,7 +37,7 @@ export const industries: Industry[] = [
     id: "real-estate",
     name: "Real Estate",
     tagline: "Close deals faster with AI-powered property tools",
-    icon: "🏡",
+    icon: "Home",
     color: "blue",
     gradient: "from-blue-600 to-indigo-700",
     borderColor: "border-blue-500",
@@ -48,7 +48,7 @@ export const industries: Industry[] = [
         id: "listing-description",
         name: "Listing Description Writer",
         description: "Generate compelling property listings that sell",
-        icon: "📝",
+        icon: "PenLine",
         fields: [
           { id: "type", label: "Property Type", type: "select", options: ["House", "Apartment", "Condo", "Townhouse", "Villa", "Commercial"], required: true },
           { id: "bedrooms", label: "Bedrooms", type: "number", placeholder: "3", required: true },
@@ -64,7 +64,7 @@ export const industries: Industry[] = [
         id: "client-email",
         name: "Client Email Templates",
         description: "Professional emails for every client situation",
-        icon: "📧",
+        icon: "Mail",
         fields: [
           { id: "scenario", label: "Email Scenario", type: "select", options: ["Follow-up after showing", "Offer submitted", "Offer accepted", "Market update", "Price reduction suggestion", "Closing congratulations"], required: true },
           { id: "clientName", label: "Client Name", type: "text", placeholder: "John & Sarah", required: true },
@@ -78,7 +78,7 @@ export const industries: Industry[] = [
         id: "neighborhood-summary",
         name: "Neighborhood Summary",
         description: "Describe any area to attract the right buyers",
-        icon: "🗺️",
+        icon: "Map",
         fields: [
           { id: "neighborhood", label: "Neighborhood / Area Name", type: "text", placeholder: "Brickell, Miami", required: true },
           { id: "city", label: "City & State", type: "text", placeholder: "Miami, Florida", required: true },
@@ -91,7 +91,7 @@ export const industries: Industry[] = [
         id: "offer-letter",
         name: "Offer Letter Draft",
         description: "Draft formal purchase offer letters instantly",
-        icon: "📄",
+        icon: "FileText",
         fields: [
           { id: "propertyAddress", label: "Property Address", type: "text", placeholder: "456 Oak Avenue, Houston TX 77001", required: true },
           { id: "offerPrice", label: "Offer Price ($)", type: "text", placeholder: "425,000", required: true },
@@ -106,7 +106,7 @@ export const industries: Industry[] = [
         id: "rent-vs-buy",
         name: "Rent vs Buy Advisor",
         description: "Help clients decide with a clear financial breakdown",
-        icon: "⚖️",
+        icon: "Scale",
         fields: [
           { id: "rentAmount", label: "Monthly Rent ($)", type: "number", placeholder: "2200", required: true },
           { id: "homePrice", label: "Home Purchase Price ($)", type: "number", placeholder: "380000", required: true },
@@ -121,7 +121,7 @@ export const industries: Industry[] = [
         id: "open-house-flyer",
         name: "Open House Flyer Copy",
         description: "Generate eye-catching flyer text for open houses",
-        icon: "🪧",
+        icon: "Signpost",
         fields: [
           { id: "address", label: "Property Address", type: "text", placeholder: "e.g. 22 Elm Street, Dallas TX", required: true },
           { id: "date", label: "Open House Date & Time", type: "text", placeholder: "e.g. Saturday, June 15 · 1pm – 4pm", required: true },
@@ -136,7 +136,7 @@ export const industries: Industry[] = [
         id: "price-reduction",
         name: "Price Reduction Announcement",
         description: "Announce price drops to buyers and on social media",
-        icon: "🏷️",
+        icon: "Tag",
         fields: [
           { id: "address", label: "Property Address", type: "text", placeholder: "e.g. 101 Maple Ave, Austin TX", required: true },
           { id: "oldPrice", label: "Previous Price ($)", type: "text", placeholder: "e.g. 425,000", required: true },
@@ -151,7 +151,7 @@ export const industries: Industry[] = [
         id: "tenant-screening",
         name: "Tenant Screening Questions",
         description: "Screen rental applicants with the right questions",
-        icon: "🔍",
+        icon: "Search",
         fields: [
           { id: "propertyType", label: "Rental Property Type", type: "select", options: ["Apartment", "House", "Condo", "Room / shared housing", "Commercial space"] },
           { id: "rent", label: "Monthly Rent ($)", type: "number", placeholder: "1800" },
@@ -164,7 +164,7 @@ export const industries: Industry[] = [
         id: "investment-roi",
         name: "Property Investment Analyzer",
         description: "Calculate rental ROI and investment potential",
-        icon: "📊",
+        icon: "BarChart3",
         fields: [
           { id: "purchasePrice", label: "Purchase Price ($)", type: "number", placeholder: "300000", required: true },
           { id: "monthlyRent", label: "Expected Monthly Rent ($)", type: "number", placeholder: "2200", required: true },
@@ -179,7 +179,7 @@ export const industries: Industry[] = [
         id: "closing-checklist",
         name: "Home Closing Checklist",
         description: "Never miss a step when closing a real estate deal",
-        icon: "✅",
+        icon: "CheckCircle2",
         fields: [
           { id: "role", label: "Your Role", type: "select", options: ["Buyer", "Seller", "Real estate agent (representing buyer)", "Real estate agent (representing seller)"], required: true },
           { id: "propertyType", label: "Property Type", type: "select", options: ["Residential", "Commercial", "New construction", "Foreclosure / Short sale"] },
@@ -197,7 +197,7 @@ export const industries: Industry[] = [
     id: "education",
     name: "Education & Students",
     tagline: "Study smarter, learn faster, achieve more",
-    icon: "🎓",
+    icon: "GraduationCap",
     color: "purple",
     gradient: "from-purple-600 to-violet-700",
     borderColor: "border-purple-500",
@@ -208,7 +208,7 @@ export const industries: Industry[] = [
         id: "note-summarizer",
         name: "Note Summarizer",
         description: "Turn long notes into clear bullet-point summaries",
-        icon: "📋",
+        icon: "ClipboardList",
         fields: [
           { id: "notes", label: "Paste Your Notes", type: "textarea", placeholder: "Paste your lecture notes, reading material, or any text here...", required: true },
           { id: "style", label: "Summary Style", type: "select", options: ["Bullet points", "Short paragraphs", "Key terms + definitions", "Mind map outline"] },
@@ -221,7 +221,7 @@ export const industries: Industry[] = [
         id: "essay-outliner",
         name: "Essay Outliner",
         description: "Get a complete essay structure in seconds",
-        icon: "✍️",
+        icon: "PenTool",
         fields: [
           { id: "topic", label: "Essay Topic", type: "text", placeholder: "e.g. The impact of social media on mental health", required: true },
           { id: "type", label: "Essay Type", type: "select", options: ["Argumentative", "Expository", "Analytical", "Persuasive", "Compare & Contrast", "Narrative"] },
@@ -235,7 +235,7 @@ export const industries: Industry[] = [
         id: "concept-explainer",
         name: "Concept Explainer",
         description: "Understand any topic at your level",
-        icon: "💡",
+        icon: "Lightbulb",
         fields: [
           { id: "concept", label: "Concept or Topic", type: "text", placeholder: "e.g. Quantum entanglement, Supply and demand", required: true },
           { id: "level", label: "Explanation Level", type: "select", options: ["Explain like I'm 10", "High school level", "College level", "Expert level"] },
@@ -248,7 +248,7 @@ export const industries: Industry[] = [
         id: "quiz-maker",
         name: "Quiz Maker",
         description: "Auto-generate quiz questions from any content",
-        icon: "❓",
+        icon: "HelpCircle",
         fields: [
           { id: "content", label: "Topic or Paste Content", type: "textarea", placeholder: "Enter a topic name OR paste your study material here...", required: true },
           { id: "count", label: "Number of Questions", type: "select", options: ["5 questions", "10 questions", "15 questions"] },
@@ -262,7 +262,7 @@ export const industries: Industry[] = [
         id: "citation-formatter",
         name: "Citation Formatter",
         description: "Format references in any academic style",
-        icon: "📚",
+        icon: "BookOpen",
         fields: [
           { id: "sourceType", label: "Source Type", type: "select", options: ["Book", "Journal Article", "Website", "Newspaper", "YouTube Video", "Podcast"], required: true },
           { id: "format", label: "Citation Format", type: "select", options: ["APA 7th Edition", "MLA 9th Edition", "Chicago", "Harvard", "IEEE"] },
@@ -275,7 +275,7 @@ export const industries: Industry[] = [
         id: "study-schedule",
         name: "Study Schedule Maker",
         description: "Build a realistic study timetable for any exam",
-        icon: "🗓️",
+        icon: "CalendarDays",
         fields: [
           { id: "subjects", label: "Subjects / Topics to Cover", type: "textarea", placeholder: "e.g. Math (algebra, calculus), History (WW2, Cold War), Biology (cells, genetics)", required: true },
           { id: "examDate", label: "Exam / Deadline Date", type: "text", placeholder: "e.g. June 20, 2025", required: true },
@@ -289,7 +289,7 @@ export const industries: Industry[] = [
         id: "flashcard-generator",
         name: "Flashcard Generator",
         description: "Turn any content into ready-to-study flashcards",
-        icon: "🃏",
+        icon: "Layers",
         fields: [
           { id: "content", label: "Topic or Paste Study Material", type: "textarea", placeholder: "Paste your notes or type a topic to generate flashcards from...", required: true },
           { id: "count", label: "Number of Flashcards", type: "select", options: ["10 cards", "20 cards", "30 cards"] },
@@ -302,7 +302,7 @@ export const industries: Industry[] = [
         id: "research-intro",
         name: "Research Paper Introduction",
         description: "Write a strong opening for any research paper",
-        icon: "🔬",
+        icon: "Microscope",
         fields: [
           { id: "topic", label: "Research Topic / Title", type: "text", placeholder: "e.g. The Effect of Sleep Deprivation on Academic Performance", required: true },
           { id: "thesis", label: "Your Thesis / Main Argument", type: "text", placeholder: "e.g. Sleep deprivation significantly reduces cognitive performance and GPA in college students", required: true },
@@ -316,7 +316,7 @@ export const industries: Industry[] = [
         id: "math-explainer",
         name: "Math Problem Step-by-Step Solver",
         description: "Get any math problem explained with clear steps",
-        icon: "🔢",
+        icon: "Calculator",
         fields: [
           { id: "problem", label: "Math Problem", type: "textarea", placeholder: "e.g. Solve for x: 3x² + 7x - 6 = 0\nor\nFind the derivative of f(x) = 3x³ - 5x + 2", required: true },
           { id: "level", label: "Math Level", type: "select", options: ["Elementary (basic arithmetic)", "Middle school (fractions, ratios)", "High school (algebra, geometry)", "College (calculus, statistics)", "Advanced (linear algebra, differential equations)"] },
@@ -329,7 +329,7 @@ export const industries: Industry[] = [
         id: "book-report",
         name: "Book Report Helper",
         description: "Structure and write a solid book report or summary",
-        icon: "📖",
+        icon: "BookMarked",
         fields: [
           { id: "bookTitle", label: "Book Title", type: "text", placeholder: "e.g. To Kill a Mockingbird", required: true },
           { id: "author", label: "Author", type: "text", placeholder: "e.g. Harper Lee", required: true },
@@ -348,7 +348,7 @@ export const industries: Industry[] = [
     id: "restaurant",
     name: "Restaurant & Food",
     tagline: "Delight customers and grow your food business with AI",
-    icon: "🍽️",
+    icon: "UtensilsCrossed",
     color: "amber",
     gradient: "from-orange-500 to-amber-600",
     borderColor: "border-amber-500",
@@ -359,7 +359,7 @@ export const industries: Industry[] = [
         id: "menu-description",
         name: "Menu Description Writer",
         description: "Make every dish sound irresistible",
-        icon: "🍜",
+        icon: "Soup",
         fields: [
           { id: "dishName", label: "Dish Name", type: "text", placeholder: "e.g. Grilled Salmon with Lemon Butter", required: true },
           { id: "ingredients", label: "Main Ingredients", type: "textarea", placeholder: "e.g. Atlantic salmon, capers, fresh dill, lemon butter sauce, roasted asparagus", required: true },
@@ -373,7 +373,7 @@ export const industries: Industry[] = [
         id: "recipe-scaler",
         name: "Recipe Scaler",
         description: "Scale any recipe up or down instantly",
-        icon: "⚖️",
+        icon: "Scale",
         fields: [
           { id: "recipe", label: "Original Recipe", type: "textarea", placeholder: "Paste your full recipe with ingredients and quantities...", required: true },
           { id: "originalServings", label: "Original Servings", type: "number", placeholder: "4", required: true },
@@ -386,7 +386,7 @@ export const industries: Industry[] = [
         id: "customer-response",
         name: "Customer Response Templates",
         description: "Handle reviews and complaints professionally",
-        icon: "💬",
+        icon: "MessageSquare",
         fields: [
           { id: "reviewType", label: "Review / Situation Type", type: "select", options: ["Negative review (food quality)", "Negative review (service)", "Positive review to thank", "Complaint about wait time", "Complaint about order error", "Food allergy concern"], required: true },
           { id: "platform", label: "Platform", type: "select", options: ["Google Reviews", "Yelp", "TripAdvisor", "Facebook", "Instagram comment"] },
@@ -400,7 +400,7 @@ export const industries: Industry[] = [
         id: "daily-special",
         name: "Daily Special Announcement",
         description: "Create scroll-stopping social posts for your specials",
-        icon: "📢",
+        icon: "Speaker",
         fields: [
           { id: "dishName", label: "Today's Special Dish", type: "text", placeholder: "e.g. Truffle Mushroom Risotto", required: true },
           { id: "price", label: "Price", type: "text", placeholder: "e.g. $18.99" },
@@ -414,7 +414,7 @@ export const industries: Industry[] = [
         id: "food-cost-estimator",
         name: "Food Cost Estimator",
         description: "Calculate dish costs and profit margins",
-        icon: "💰",
+        icon: "Wallet",
         fields: [
           { id: "dishName", label: "Dish Name", type: "text", placeholder: "Chicken Alfredo Pasta", required: true },
           { id: "ingredients", label: "Ingredients with Quantities & Costs", type: "textarea", placeholder: "- Chicken breast 200g - $1.80\n- Pasta 150g - $0.45\n- Heavy cream 100ml - $0.60", required: true },
@@ -428,7 +428,7 @@ export const industries: Industry[] = [
         id: "catering-proposal",
         name: "Catering Proposal Writer",
         description: "Write professional catering proposals that win events",
-        icon: "🍱",
+        icon: "ConciergeBell",
         fields: [
           { id: "eventType", label: "Event Type", type: "select", options: ["Wedding", "Corporate event", "Birthday party", "Graduation", "Conference", "Private dinner"], required: true },
           { id: "guestCount", label: "Number of Guests", type: "number", placeholder: "150", required: true },
@@ -443,7 +443,7 @@ export const industries: Industry[] = [
         id: "supplier-email",
         name: "Supplier & Vendor Email",
         description: "Negotiate and communicate with food suppliers professionally",
-        icon: "📦",
+        icon: "Package",
         fields: [
           { id: "emailType", label: "Email Purpose", type: "select", options: ["Request a quote", "Negotiate better pricing", "Complain about delivery/quality", "Place a new order", "Cancel or pause order", "Ask about new products"], required: true },
           { id: "supplierName", label: "Supplier / Vendor Name", type: "text", placeholder: "e.g. FreshFarm Distributors" },
@@ -457,7 +457,7 @@ export const industries: Industry[] = [
         id: "seasonal-menu",
         name: "Seasonal Menu Planner",
         description: "Plan a full seasonal menu with dish ideas and descriptions",
-        icon: "🌿",
+        icon: "Leaf",
         fields: [
           { id: "season", label: "Season", type: "select", options: ["Spring", "Summer", "Autumn / Fall", "Winter", "Holiday season"], required: true },
           { id: "cuisine", label: "Cuisine Style", type: "text", placeholder: "e.g. Italian, Farm-to-table, Asian fusion", required: true },
@@ -471,7 +471,7 @@ export const industries: Industry[] = [
         id: "health-inspection-checklist",
         name: "Health Inspection Prep Checklist",
         description: "Prepare your kitchen to pass any health inspection",
-        icon: "🧼",
+        icon: "SprayCan",
         fields: [
           { id: "establishmentType", label: "Establishment Type", type: "select", options: ["Full-service restaurant", "Fast food / Quick service", "Cafe / Bakery", "Food truck", "Catering kitchen", "Bar with food"] },
           { id: "inspectionDate", label: "Inspection Date (optional)", type: "text", placeholder: "e.g. Next week, June 15" },
@@ -484,7 +484,7 @@ export const industries: Industry[] = [
         id: "staff-training",
         name: "Staff Training Script",
         description: "Create onboarding and training scripts for restaurant staff",
-        icon: "👨‍🍳",
+        icon: "ChefHat",
         fields: [
           { id: "role", label: "Staff Role", type: "select", options: ["Server / Waiter", "Host / Hostess", "Bartender", "Kitchen staff", "Delivery driver", "Cashier"], required: true },
           { id: "topic", label: "Training Topic", type: "select", options: ["First day orientation", "Customer service standards", "Food safety & hygiene", "Upselling techniques", "Handling complaints", "POS system basics"] },
@@ -502,7 +502,7 @@ export const industries: Industry[] = [
     id: "marketing",
     name: "Marketing & Social Media",
     tagline: "Grow your brand and engage your audience with AI",
-    icon: "📣",
+    icon: "Megaphone",
     color: "pink",
     gradient: "from-pink-500 to-rose-600",
     borderColor: "border-pink-500",
@@ -513,7 +513,7 @@ export const industries: Industry[] = [
         id: "social-caption",
         name: "Social Media Caption Generator",
         description: "Scroll-stopping captions for any platform",
-        icon: "✍️",
+        icon: "PenTool",
         fields: [
           { id: "topic", label: "Post Topic / Product", type: "text", placeholder: "e.g. New summer collection launch", required: true },
           { id: "platform", label: "Platform", type: "select", options: ["Instagram", "Facebook", "LinkedIn", "Twitter/X", "TikTok", "Pinterest"] },
@@ -527,7 +527,7 @@ export const industries: Industry[] = [
         id: "ad-copy",
         name: "Ad Copy Writer",
         description: "High-converting ads for Facebook, Google & more",
-        icon: "🎯",
+        icon: "Target",
         fields: [
           { id: "product", label: "Product / Service", type: "text", placeholder: "e.g. Online fitness coaching program", required: true },
           { id: "platform", label: "Ad Platform", type: "select", options: ["Facebook / Instagram", "Google Search", "YouTube", "LinkedIn", "TikTok"] },
@@ -542,7 +542,7 @@ export const industries: Industry[] = [
         id: "email-campaign",
         name: "Email Campaign Writer",
         description: "Write email sequences that convert subscribers",
-        icon: "📧",
+        icon: "Mail",
         fields: [
           { id: "subject", label: "Campaign Subject / Goal", type: "text", placeholder: "e.g. Black Friday sale, Product launch, Re-engagement", required: true },
           { id: "product", label: "Product / Service", type: "text", placeholder: "e.g. Skincare subscription box", required: true },
@@ -556,7 +556,7 @@ export const industries: Industry[] = [
         id: "hashtag-strategy",
         name: "Hashtag Strategy Builder",
         description: "Find the best hashtags to maximize your reach",
-        icon: "#️⃣",
+        icon: "Hash",
         fields: [
           { id: "niche", label: "Your Niche / Industry", type: "text", placeholder: "e.g. Vegan food blogger, fitness coach, travel photographer", required: true },
           { id: "platform", label: "Platform", type: "select", options: ["Instagram", "TikTok", "LinkedIn", "Pinterest", "Twitter/X"] },
@@ -570,7 +570,7 @@ export const industries: Industry[] = [
         id: "brand-bio",
         name: "Brand Bio Generator",
         description: "Craft the perfect bio for any social platform",
-        icon: "🪪",
+        icon: "Contact",
         fields: [
           { id: "brandName", label: "Brand / Business Name", type: "text", placeholder: "e.g. Glow Beauty Co.", required: true },
           { id: "what", label: "What You Do", type: "text", placeholder: "e.g. Organic skincare for sensitive skin", required: true },
@@ -585,7 +585,7 @@ export const industries: Industry[] = [
         id: "press-release",
         name: "Press Release Writer",
         description: "Write newsworthy press releases for media coverage",
-        icon: "📰",
+        icon: "Newspaper",
         fields: [
           { id: "newsType", label: "Type of News", type: "select", options: ["Product launch", "Business opening", "Partnership announcement", "Award / Achievement", "Event announcement", "Rebrand / New service"], required: true },
           { id: "businessName", label: "Business / Brand Name", type: "text", placeholder: "e.g. Nova Tech Inc.", required: true },
@@ -599,7 +599,7 @@ export const industries: Industry[] = [
         id: "influencer-outreach",
         name: "Influencer Outreach Email",
         description: "Write pitch emails that influencers actually reply to",
-        icon: "🤝",
+        icon: "Handshake",
         fields: [
           { id: "brandName", label: "Your Brand Name", type: "text", placeholder: "e.g. GlowSkin Co.", required: true },
           { id: "product", label: "Product / Service to Promote", type: "text", placeholder: "e.g. Natural face serum", required: true },
@@ -614,7 +614,7 @@ export const industries: Industry[] = [
         id: "google-business-post",
         name: "Google Business Post Writer",
         description: "Write posts to boost your Google Business profile",
-        icon: "🗺️",
+        icon: "Map",
         fields: [
           { id: "postType", label: "Post Type", type: "select", options: ["What's new", "Offer / Deal", "Event", "Product highlight", "COVID / Hours update"] },
           { id: "businessName", label: "Business Name", type: "text", placeholder: "e.g. City Dental Clinic" },
@@ -627,7 +627,7 @@ export const industries: Industry[] = [
         id: "campaign-planner",
         name: "Marketing Campaign Planner",
         description: "Build a full marketing campaign strategy in minutes",
-        icon: "🗺️",
+        icon: "Map",
         fields: [
           { id: "goal", label: "Campaign Goal", type: "select", options: ["Product launch", "Brand awareness", "Lead generation", "Sales promotion", "Event promotion", "Customer retention"], required: true },
           { id: "product", label: "Product / Service", type: "text", placeholder: "e.g. Online yoga classes", required: true },
@@ -642,7 +642,7 @@ export const industries: Industry[] = [
         id: "testimonial-request",
         name: "Customer Testimonial Request",
         description: "Ask happy customers for reviews and testimonials",
-        icon: "⭐",
+        icon: "Star",
         fields: [
           { id: "businessName", label: "Business Name", type: "text", placeholder: "e.g. Bloom Photography", required: true },
           { id: "customerName", label: "Customer Name (optional)", type: "text", placeholder: "e.g. Sarah" },
@@ -661,7 +661,7 @@ export const industries: Industry[] = [
     id: "healthcare",
     name: "Healthcare & Wellness",
     tagline: "Make informed health decisions with AI guidance",
-    icon: "🏥",
+    icon: "Hospital",
     color: "rose",
     gradient: "from-rose-500 to-red-600",
     borderColor: "border-rose-500",
@@ -672,7 +672,7 @@ export const industries: Industry[] = [
         id: "medical-term-decoder",
         name: "Medical Term Decoder",
         description: "Understand diagnoses and medical reports in plain English",
-        icon: "🔍",
+        icon: "Search",
         fields: [
           { id: "term", label: "Medical Term / Diagnosis / Report Text", type: "textarea", placeholder: "e.g. 'Type 2 Diabetes Mellitus with peripheral neuropathy' or paste a section of your medical report", required: true },
           { id: "level", label: "Explanation Level", type: "select", options: ["Simple (no medical background)", "Moderate (some medical knowledge)", "Detailed (healthcare professional)"] },
@@ -684,7 +684,7 @@ export const industries: Industry[] = [
         id: "symptom-journal",
         name: "Symptom Journal Helper",
         description: "Organize your symptoms for a clearer doctor visit",
-        icon: "📓",
+        icon: "NotebookPen",
         fields: [
           { id: "symptoms", label: "Your Symptoms", type: "textarea", placeholder: "e.g. Headache, fatigue, mild fever 99.2F, sore throat for 3 days", required: true },
           { id: "duration", label: "How Long", type: "text", placeholder: "e.g. Started 3 days ago, worse in mornings" },
@@ -698,7 +698,7 @@ export const industries: Industry[] = [
         id: "workout-planner",
         name: "Workout Planner",
         description: "Get a personalized weekly workout plan",
-        icon: "💪",
+        icon: "Dumbbell",
         fields: [
           { id: "goal", label: "Fitness Goal", type: "select", options: ["Lose weight", "Build muscle", "Improve endurance", "Stay active / general health", "Increase flexibility", "Sports performance"], required: true },
           { id: "level", label: "Fitness Level", type: "select", options: ["Beginner (no regular exercise)", "Intermediate (exercises 1-3x/week)", "Advanced (exercises 4+x/week)"] },
@@ -713,7 +713,7 @@ export const industries: Industry[] = [
         id: "nutrition-analyzer",
         name: "Meal Nutrition Analyzer",
         description: "Understand the nutritional value of any meal",
-        icon: "🥗",
+        icon: "Salad",
         fields: [
           { id: "meal", label: "Describe Your Meal", type: "textarea", placeholder: "e.g. 2 scrambled eggs, 2 slices whole wheat toast, 1 cup orange juice, 1 banana", required: true },
           { id: "goal", label: "Your Health Goal", type: "select", options: ["Weight loss", "Muscle gain", "Maintain weight", "Diabetes management", "Heart health", "General health"] },
@@ -726,7 +726,7 @@ export const industries: Industry[] = [
         id: "mental-health-checkin",
         name: "Daily Mental Health Check-in",
         description: "Reflect on your mood and get actionable wellness tips",
-        icon: "🧠",
+        icon: "Brain",
         fields: [
           { id: "mood", label: "How Are You Feeling Today?", type: "select", options: ["😊 Happy / Good", "😐 Neutral / Okay", "😔 Sad / Low", "😰 Anxious / Stressed", "😤 Frustrated / Angry", "😴 Exhausted / Burned out"], required: true },
           { id: "reason", label: "What's on Your Mind? (optional)", type: "textarea", placeholder: "Share what's contributing to how you feel today..." },
@@ -740,7 +740,7 @@ export const industries: Industry[] = [
         id: "medication-schedule",
         name: "Medication Schedule Organizer",
         description: "Create a clear daily medication reminder schedule",
-        icon: "💊",
+        icon: "Pill",
         fields: [
           { id: "medications", label: "Your Medications & Dosages", type: "textarea", placeholder: "e.g.\nMetformin 500mg - twice daily\nLisinopril 10mg - once daily morning\nVitamin D 1000IU - once daily", required: true },
           { id: "wakeTime", label: "Wake Up Time", type: "text", placeholder: "e.g. 7:00 AM" },
@@ -754,7 +754,7 @@ export const industries: Industry[] = [
         id: "doctor-prep",
         name: "Doctor Appointment Prep",
         description: "Prepare the right questions before any medical appointment",
-        icon: "🩺",
+        icon: "Stethoscope",
         fields: [
           { id: "appointmentType", label: "Appointment Type", type: "select", options: ["General check-up", "Specialist visit", "Follow-up appointment", "Mental health session", "Dental visit", "Emergency / urgent care"], required: true },
           { id: "concerns", label: "Your Main Health Concerns", type: "textarea", placeholder: "e.g. I've been having chest tightness for 2 weeks, fatigue, and occasional dizziness", required: true },
@@ -768,7 +768,7 @@ export const industries: Industry[] = [
         id: "sleep-advisor",
         name: "Sleep Quality Advisor",
         description: "Get personalized tips to sleep better tonight",
-        icon: "😴",
+        icon: "Moon",
         fields: [
           { id: "problems", label: "Your Sleep Problems", type: "select", options: ["Can't fall asleep", "Wake up during the night", "Wake up too early", "Never feel rested", "Sleep too much", "Irregular sleep schedule"], required: true },
           { id: "habits", label: "Current Bedtime Habits", type: "textarea", placeholder: "e.g. Scroll phone in bed, drink coffee after 5pm, irregular bedtime, room is bright" },
@@ -782,7 +782,7 @@ export const industries: Industry[] = [
         id: "stress-relief",
         name: "Stress Relief Activity Generator",
         description: "Get personalized stress relief activities for your situation",
-        icon: "🧘",
+        icon: "Flower2",
         fields: [
           { id: "stressLevel", label: "Stress Level Right Now", type: "select", options: ["Mild (slightly tense)", "Moderate (noticeably stressed)", "High (very anxious)", "Overwhelming (can't function)"], required: true },
           { id: "cause", label: "Main Stress Cause (optional)", type: "text", placeholder: "e.g. Work deadline, financial worries, relationship issues" },
@@ -800,7 +800,7 @@ export const industries: Industry[] = [
     id: "legal",
     name: "Legal & Compliance",
     tagline: "Understand legal documents and protect your business",
-    icon: "⚖️",
+    icon: "Scale",
     color: "slate",
     gradient: "from-slate-600 to-gray-700",
     borderColor: "border-slate-500",
@@ -811,7 +811,7 @@ export const industries: Industry[] = [
         id: "contract-simplifier",
         name: "Contract Simplifier",
         description: "Translate complex legal contracts into plain English",
-        icon: "📑",
+        icon: "FileStack",
         fields: [
           { id: "contractText", label: "Paste Contract Text", type: "textarea", placeholder: "Paste the contract section or full contract here...", required: true },
           { id: "focus", label: "Focus Area", type: "select", options: ["Full summary", "Key obligations", "Risks & red flags", "Termination clauses", "Payment terms", "Intellectual property"] },
@@ -823,7 +823,7 @@ export const industries: Industry[] = [
         id: "privacy-policy",
         name: "Privacy Policy Generator",
         description: "Generate a GDPR & CCPA compliant privacy policy",
-        icon: "🔒",
+        icon: "Lock",
         fields: [
           { id: "businessName", label: "Business / Website Name", type: "text", placeholder: "e.g. ShopEasy Ltd.", required: true },
           { id: "businessType", label: "Business Type", type: "select", options: ["E-commerce store", "SaaS / Web app", "Blog / Content site", "Mobile app", "Service business", "Healthcare"] },
@@ -837,7 +837,7 @@ export const industries: Industry[] = [
         id: "nda-generator",
         name: "NDA Generator",
         description: "Create a basic Non-Disclosure Agreement instantly",
-        icon: "🤫",
+        icon: "EyeOff",
         fields: [
           { id: "party1", label: "Disclosing Party (Your Name/Company)", type: "text", placeholder: "e.g. Tech Innovations LLC", required: true },
           { id: "party2", label: "Receiving Party", type: "text", placeholder: "e.g. John Smith / ABC Corp", required: true },
@@ -852,7 +852,7 @@ export const industries: Industry[] = [
         id: "dispute-letter",
         name: "Dispute Letter Writer",
         description: "Write formal complaint and dispute letters",
-        icon: "✉️",
+        icon: "MailOpen",
         fields: [
           { id: "disputeType", label: "Dispute Type", type: "select", options: ["Credit report error", "Billing dispute", "Landlord-tenant issue", "Product/service complaint", "Insurance claim denial", "Employment dispute", "Refund request"], required: true },
           { id: "yourName", label: "Your Full Name", type: "text", placeholder: "Jane Doe", required: true },
@@ -866,7 +866,7 @@ export const industries: Industry[] = [
         id: "terms-generator",
         name: "Terms of Service Generator",
         description: "Create clear terms of service for your website or app",
-        icon: "📋",
+        icon: "ClipboardList",
         fields: [
           { id: "businessName", label: "Business / App Name", type: "text", placeholder: "e.g. MyApp Inc.", required: true },
           { id: "serviceType", label: "Type of Service", type: "select", options: ["E-commerce", "SaaS platform", "Marketplace", "Blog / Content", "Mobile app", "Freelance services"] },
@@ -880,7 +880,7 @@ export const industries: Industry[] = [
         id: "cease-desist",
         name: "Cease & Desist Letter",
         description: "Draft a formal cease and desist letter",
-        icon: "🛑",
+        icon: "Ban",
         fields: [
           { id: "issueType", label: "Type of Violation", type: "select", options: ["Copyright infringement", "Trademark infringement", "Defamation / False statements", "Harassment", "Breach of contract", "Unauthorized use of image/content"], required: true },
           { id: "senderName", label: "Your Name / Business", type: "text", placeholder: "e.g. Creative Works LLC", required: true },
@@ -895,7 +895,7 @@ export const industries: Industry[] = [
         id: "lease-summary",
         name: "Lease Agreement Summarizer",
         description: "Understand your lease in plain English before signing",
-        icon: "🏠",
+        icon: "Building",
         fields: [
           { id: "leaseText", label: "Paste Lease Agreement Text", type: "textarea", placeholder: "Paste key sections of your lease agreement here...", required: true },
           { id: "focus", label: "Focus Area", type: "select", options: ["Full summary", "Early termination clauses", "Tenant responsibilities", "Landlord responsibilities", "Fee & penalty clauses", "Renewal terms"] },
@@ -907,7 +907,7 @@ export const industries: Industry[] = [
         id: "ip-basics",
         name: "Intellectual Property Guide",
         description: "Understand how to protect your ideas and creations",
-        icon: "💡",
+        icon: "Lightbulb",
         fields: [
           { id: "creationType", label: "What You Created", type: "select", options: ["Logo / Brand name", "Written content / Book", "Software / App", "Music / Art", "Product design / Invention", "Business process / Method"], required: true },
           { id: "goal", label: "Your Goal", type: "select", options: ["Understand my rights", "Prevent others from copying", "License my work", "Register/protect formally", "Identify if I'm infringing on others"] },
@@ -920,7 +920,7 @@ export const industries: Industry[] = [
         id: "employment-contract-review",
         name: "Employment Contract Checklist",
         description: "Know what to look for before signing any job contract",
-        icon: "👔",
+        icon: "Briefcase",
         fields: [
           { id: "contractText", label: "Paste Contract Sections", type: "textarea", placeholder: "Paste the employment contract or key sections here...", required: true },
           { id: "role", label: "Job Role", type: "text", placeholder: "e.g. Software Engineer, Sales Manager" },
@@ -937,7 +937,7 @@ export const industries: Industry[] = [
     id: "finance",
     name: "Finance & Accounting",
     tagline: "Make smarter financial decisions with AI clarity",
-    icon: "💰",
+    icon: "Wallet",
     color: "emerald",
     gradient: "from-emerald-500 to-green-600",
     borderColor: "border-emerald-500",
@@ -948,7 +948,7 @@ export const industries: Industry[] = [
         id: "budget-analyzer",
         name: "Budget Analyzer",
         description: "Get a full breakdown and savings plan from your expenses",
-        icon: "📊",
+        icon: "BarChart3",
         fields: [
           { id: "income", label: "Monthly Income (after tax)", type: "number", placeholder: "5000", required: true },
           { id: "expenses", label: "Monthly Expenses", type: "textarea", placeholder: "Rent: $1500\nGroceries: $400\nCar: $350\nSubscriptions: $80\nDining out: $300\nEntertainment: $150", required: true },
@@ -961,7 +961,7 @@ export const industries: Industry[] = [
         id: "invoice-generator",
         name: "Invoice Generator",
         description: "Create professional invoice content in seconds",
-        icon: "🧾",
+        icon: "Receipt",
         fields: [
           { id: "freelancerName", label: "Your Name / Business", type: "text", placeholder: "e.g. John Smith Design", required: true },
           { id: "clientName", label: "Client Name", type: "text", placeholder: "e.g. ABC Marketing Agency", required: true },
@@ -976,7 +976,7 @@ export const industries: Industry[] = [
         id: "tax-deductions",
         name: "Tax Deduction Finder",
         description: "Discover deductions you might be missing",
-        icon: "🔎",
+        icon: "FileSearch",
         fields: [
           { id: "occupation", label: "Your Occupation / Business Type", type: "text", placeholder: "e.g. Freelance graphic designer, E-commerce seller, Real estate agent", required: true },
           { id: "workStyle", label: "Work Style", type: "select", options: ["Self-employed / freelancer", "Small business owner", "Remote employee", "Sole proprietor", "LLC owner"] },
@@ -990,7 +990,7 @@ export const industries: Industry[] = [
         id: "investment-explainer",
         name: "Investment Term Explainer",
         description: "Understand any investment concept in simple terms",
-        icon: "📈",
+        icon: "TrendingUp",
         fields: [
           { id: "term", label: "Investment Term / Concept", type: "text", placeholder: "e.g. Dollar cost averaging, P/E ratio, ETF, Compound interest, REITs", required: true },
           { id: "level", label: "Your Experience Level", type: "select", options: ["Complete beginner", "Some knowledge", "Intermediate investor", "Experienced"] },
@@ -1003,7 +1003,7 @@ export const industries: Industry[] = [
         id: "freelance-rate-calculator",
         name: "Freelance Rate Calculator",
         description: "Figure out what to charge for your services",
-        icon: "💵",
+        icon: "Banknote",
         fields: [
           { id: "skill", label: "Your Skill / Service", type: "text", placeholder: "e.g. Web developer, Copywriter, Video editor", required: true },
           { id: "experience", label: "Years of Experience", type: "select", options: ["0-1 year", "1-3 years", "3-5 years", "5-10 years", "10+ years"] },
@@ -1018,7 +1018,7 @@ export const industries: Industry[] = [
         id: "debt-payoff-planner",
         name: "Debt Payoff Planner",
         description: "Build a strategy to become debt-free faster",
-        icon: "💳",
+        icon: "CreditCard",
         fields: [
           { id: "debts", label: "List Your Debts", type: "textarea", placeholder: "Credit card 1: $3,200 at 22% APR\nPersonal loan: $8,000 at 14% APR\nCar loan: $12,000 at 6% APR", required: true },
           { id: "monthlyPayment", label: "Total Monthly Payment You Can Afford ($)", type: "number", placeholder: "600", required: true },
@@ -1031,7 +1031,7 @@ export const industries: Industry[] = [
         id: "emergency-fund",
         name: "Emergency Fund Calculator",
         description: "Figure out how much to save and how to build it fast",
-        icon: "🛡️",
+        icon: "Shield",
         fields: [
           { id: "monthlyExpenses", label: "Monthly Essential Expenses ($)", type: "number", placeholder: "3200", required: true },
           { id: "currentSavings", label: "Current Emergency Savings ($)", type: "number", placeholder: "500" },
@@ -1045,7 +1045,7 @@ export const industries: Industry[] = [
         id: "expense-categorizer",
         name: "Business Expense Categorizer",
         description: "Categorize expenses properly for accounting and taxes",
-        icon: "🗂️",
+        icon: "FolderOpen",
         fields: [
           { id: "expenses", label: "List Your Business Expenses", type: "textarea", placeholder: "e.g.\nZoom subscription $15\nFlight to client meeting $340\nOffice desk $450\nLinkedIn ads $200\nCoffee with client $45", required: true },
           { id: "businessType", label: "Business Type", type: "select", options: ["Freelancer / Sole proprietor", "Small LLC", "S-Corp", "Partnership", "Startup"] },
@@ -1058,7 +1058,7 @@ export const industries: Industry[] = [
         id: "profit-loss",
         name: "Profit & Loss Summary",
         description: "Generate a simple P&L statement for your business",
-        icon: "📈",
+        icon: "TrendingUp",
         fields: [
           { id: "period", label: "Time Period", type: "select", options: ["Monthly", "Quarterly", "Annual"] },
           { id: "revenue", label: "Revenue / Income Sources", type: "textarea", placeholder: "e.g.\nProduct sales: $12,000\nConsulting: $5,000\nAffiliate income: $800", required: true },
@@ -1075,7 +1075,7 @@ export const industries: Industry[] = [
     id: "hr-recruitment",
     name: "HR & Recruitment",
     tagline: "Hire smarter and build stronger teams with AI",
-    icon: "👥",
+    icon: "Users",
     color: "cyan",
     gradient: "from-cyan-500 to-sky-600",
     borderColor: "border-cyan-500",
@@ -1086,7 +1086,7 @@ export const industries: Industry[] = [
         id: "resume-analyzer",
         name: "Resume Analyzer & Improver",
         description: "Get a score and specific improvements for your resume",
-        icon: "📄",
+        icon: "FileText",
         fields: [
           { id: "resume", label: "Paste Your Resume", type: "textarea", placeholder: "Paste your full resume text here...", required: true },
           { id: "jobTitle", label: "Target Job Title", type: "text", placeholder: "e.g. Senior Marketing Manager", required: true },
@@ -1099,7 +1099,7 @@ export const industries: Industry[] = [
         id: "job-description",
         name: "Job Description Writer",
         description: "Write compelling JDs that attract top talent",
-        icon: "📋",
+        icon: "ClipboardList",
         fields: [
           { id: "jobTitle", label: "Job Title", type: "text", placeholder: "e.g. Full Stack Developer", required: true },
           { id: "company", label: "Company Name & Type", type: "text", placeholder: "e.g. TechFlow - a B2B SaaS startup" },
@@ -1114,7 +1114,7 @@ export const industries: Industry[] = [
         id: "interview-questions",
         name: "Interview Question Generator",
         description: "Generate smart interview questions for any role",
-        icon: "🎤",
+        icon: "Mic",
         fields: [
           { id: "jobTitle", label: "Job Title / Role", type: "text", placeholder: "e.g. Product Manager", required: true },
           { id: "questionType", label: "Question Type", type: "select", options: ["Behavioral (STAR format)", "Technical / Skills-based", "Culture fit", "Situational", "Mixed (all types)"] },
@@ -1128,7 +1128,7 @@ export const industries: Industry[] = [
         id: "cover-letter",
         name: "Cover Letter Builder",
         description: "Write a tailored cover letter that stands out",
-        icon: "✍️",
+        icon: "PenTool",
         fields: [
           { id: "applicantName", label: "Your Name", type: "text", placeholder: "e.g. Sarah Williams", required: true },
           { id: "jobTitle", label: "Job Title Applying For", type: "text", placeholder: "e.g. UX Designer at Google", required: true },
@@ -1143,7 +1143,7 @@ export const industries: Industry[] = [
         id: "salary-negotiation",
         name: "Salary Negotiation Script",
         description: "Know exactly what to say when negotiating your salary",
-        icon: "🤝",
+        icon: "Handshake",
         fields: [
           { id: "jobTitle", label: "Job Title", type: "text", placeholder: "e.g. Data Analyst", required: true },
           { id: "currentOffer", label: "Offer Received ($)", type: "number", placeholder: "65000", required: true },
@@ -1158,7 +1158,7 @@ export const industries: Industry[] = [
         id: "onboarding-checklist",
         name: "Employee Onboarding Checklist",
         description: "Create a smooth onboarding experience for new hires",
-        icon: "🎉",
+        icon: "PartyPopper",
         fields: [
           { id: "role", label: "New Hire Role", type: "text", placeholder: "e.g. Marketing Coordinator", required: true },
           { id: "startDate", label: "Start Date", type: "text", placeholder: "e.g. July 1, 2025" },
@@ -1172,7 +1172,7 @@ export const industries: Industry[] = [
         id: "performance-review",
         name: "Performance Review Writer",
         description: "Write fair, constructive performance reviews",
-        icon: "📊",
+        icon: "BarChart3",
         fields: [
           { id: "employeeName", label: "Employee Name", type: "text", placeholder: "e.g. Alex Johnson" },
           { id: "role", label: "Their Role", type: "text", placeholder: "e.g. Customer Success Manager", required: true },
@@ -1187,7 +1187,7 @@ export const industries: Industry[] = [
         id: "meeting-agenda",
         name: "Team Meeting Agenda Builder",
         description: "Run productive meetings with clear agendas",
-        icon: "📋",
+        icon: "ClipboardList",
         fields: [
           { id: "meetingType", label: "Meeting Type", type: "select", options: ["Weekly team standup", "Project kickoff", "Brainstorming session", "Performance discussion", "Client presentation", "All-hands / Town hall", "Retrospective"] },
           { id: "duration", label: "Meeting Duration", type: "select", options: ["15 minutes", "30 minutes", "45 minutes", "1 hour", "2 hours"] },
@@ -1201,7 +1201,7 @@ export const industries: Industry[] = [
         id: "reference-letter",
         name: "Reference Letter Generator",
         description: "Write strong professional reference letters",
-        icon: "📜",
+        icon: "Scroll",
         fields: [
           { id: "candidateName", label: "Candidate Name", type: "text", placeholder: "e.g. Sarah Williams", required: true },
           { id: "relationship", label: "Your Relationship to Them", type: "text", placeholder: "e.g. Direct manager for 3 years, colleague, professor", required: true },
@@ -1220,7 +1220,7 @@ export const industries: Industry[] = [
     id: "ecommerce",
     name: "E-commerce & Retail",
     tagline: "Boost sales and delight customers with AI-powered content",
-    icon: "🛒",
+    icon: "ShoppingCart",
     color: "orange",
     gradient: "from-orange-500 to-red-500",
     borderColor: "border-orange-500",
@@ -1231,7 +1231,7 @@ export const industries: Industry[] = [
         id: "product-description",
         name: "Product Description Writer",
         description: "Write SEO-optimized descriptions that drive sales",
-        icon: "📦",
+        icon: "Package",
         fields: [
           { id: "productName", label: "Product Name", type: "text", placeholder: "e.g. Stainless Steel Water Bottle 32oz", required: true },
           { id: "features", label: "Key Features & Benefits", type: "textarea", placeholder: "e.g. BPA-free, keeps drinks cold 24hrs, leak-proof lid, wide mouth", required: true },
@@ -1246,7 +1246,7 @@ export const industries: Industry[] = [
         id: "review-response",
         name: "Customer Review Responder",
         description: "Respond to any review professionally and on-brand",
-        icon: "⭐",
+        icon: "Star",
         fields: [
           { id: "review", label: "Paste the Customer Review", type: "textarea", placeholder: "e.g. 'The product arrived damaged and customer support took 2 weeks to respond. Very disappointed.'", required: true },
           { id: "rating", label: "Star Rating Given", type: "select", options: ["5 stars ⭐⭐⭐⭐⭐", "4 stars ⭐⭐⭐⭐", "3 stars ⭐⭐⭐", "2 stars ⭐⭐", "1 star ⭐"] },
@@ -1260,7 +1260,7 @@ export const industries: Industry[] = [
         id: "return-policy",
         name: "Return Policy Generator",
         description: "Create a clear, customer-friendly return policy",
-        icon: "🔄",
+        icon: "RefreshCw",
         fields: [
           { id: "businessName", label: "Store / Business Name", type: "text", placeholder: "e.g. StyleHouse Fashion", required: true },
           { id: "productType", label: "What You Sell", type: "text", placeholder: "e.g. Clothing, electronics, handmade jewelry", required: true },
@@ -1275,7 +1275,7 @@ export const industries: Industry[] = [
         id: "upsell-script",
         name: "Upsell & Cross-sell Script",
         description: "Increase average order value with smart suggestions",
-        icon: "💡",
+        icon: "Lightbulb",
         fields: [
           { id: "mainProduct", label: "Main Product Being Purchased", type: "text", placeholder: "e.g. Yoga mat", required: true },
           { id: "upsellProduct", label: "Product You Want to Upsell", type: "text", placeholder: "e.g. Premium yoga mat bag, foam roller, yoga blocks set" },
@@ -1289,7 +1289,7 @@ export const industries: Industry[] = [
         id: "abandoned-cart-email",
         name: "Abandoned Cart Email",
         description: "Recover lost sales with persuasive cart recovery emails",
-        icon: "🛍️",
+        icon: "ShoppingBag",
         fields: [
           { id: "brandName", label: "Brand Name", type: "text", placeholder: "e.g. LuxeHome", required: true },
           { id: "productLeft", label: "Product Left in Cart", type: "text", placeholder: "e.g. Minimalist leather wallet", required: true },
@@ -1303,7 +1303,7 @@ export const industries: Industry[] = [
         id: "faq-generator",
         name: "FAQ Page Generator",
         description: "Create a complete FAQ page for your store or product",
-        icon: "❓",
+        icon: "HelpCircle",
         fields: [
           { id: "businessName", label: "Store / Brand Name", type: "text", placeholder: "e.g. EcoWear Apparel", required: true },
           { id: "productType", label: "What You Sell", type: "text", placeholder: "e.g. Sustainable clothing, handmade jewelry, digital downloads", required: true },
@@ -1316,7 +1316,7 @@ export const industries: Industry[] = [
         id: "flash-sale",
         name: "Flash Sale Announcement",
         description: "Create buzz and urgency for your sales events",
-        icon: "⚡",
+        icon: "Zap",
         fields: [
           { id: "brandName", label: "Brand Name", type: "text", placeholder: "e.g. StyleHouse", required: true },
           { id: "discount", label: "Sale Offer", type: "text", placeholder: "e.g. 40% off everything, Buy 2 Get 1 Free", required: true },
@@ -1331,7 +1331,7 @@ export const industries: Industry[] = [
         id: "shipping-policy",
         name: "Shipping Policy Writer",
         description: "Write a clear shipping policy that reduces customer queries",
-        icon: "🚚",
+        icon: "Truck",
         fields: [
           { id: "businessName", label: "Store Name", type: "text", placeholder: "e.g. TechGear Shop", required: true },
           { id: "origin", label: "Ships From (Country / City)", type: "text", placeholder: "e.g. Los Angeles, USA" },
@@ -1346,7 +1346,7 @@ export const industries: Industry[] = [
         id: "loyalty-program",
         name: "Loyalty Program Description",
         description: "Design and describe a customer loyalty program",
-        icon: "🌟",
+        icon: "Sparkles",
         fields: [
           { id: "brandName", label: "Brand Name", type: "text", placeholder: "e.g. Glow Beauty", required: true },
           { id: "programName", label: "Program Name (optional)", type: "text", placeholder: "e.g. Glow Rewards, Star Club" },
@@ -1364,7 +1364,7 @@ export const industries: Industry[] = [
     id: "content-creators",
     name: "Content Creators",
     tagline: "Create viral content faster and grow your audience",
-    icon: "🎬",
+    icon: "Clapperboard",
     color: "fuchsia",
     gradient: "from-fuchsia-500 to-purple-600",
     borderColor: "border-fuchsia-500",
@@ -1375,7 +1375,7 @@ export const industries: Industry[] = [
         id: "youtube-script",
         name: "YouTube Script Writer",
         description: "Write engaging scripts with hooks that keep viewers watching",
-        icon: "▶️",
+        icon: "Play",
         fields: [
           { id: "topic", label: "Video Topic", type: "text", placeholder: "e.g. How I made $5000 in my first month of freelancing", required: true },
           { id: "duration", label: "Target Video Length", type: "select", options: ["2-3 minutes (short)", "5-8 minutes (medium)", "10-15 minutes (long)", "20+ minutes (deep dive)"] },
@@ -1389,7 +1389,7 @@ export const industries: Industry[] = [
         id: "blog-outline",
         name: "Blog Post Outline Builder",
         description: "Get a full SEO blog structure ready to write",
-        icon: "📝",
+        icon: "PenLine",
         fields: [
           { id: "keyword", label: "Target Keyword / Topic", type: "text", placeholder: "e.g. best free project management tools 2024", required: true },
           { id: "wordCount", label: "Target Word Count", type: "select", options: ["500-800 words", "1000-1500 words", "2000-2500 words", "3000+ words (pillar post)"] },
@@ -1403,7 +1403,7 @@ export const industries: Industry[] = [
         id: "video-ideas",
         name: "Video / Content Idea Generator",
         description: "Never run out of content ideas for your niche",
-        icon: "💡",
+        icon: "Lightbulb",
         fields: [
           { id: "niche", label: "Your Niche / Content Type", type: "text", placeholder: "e.g. Personal finance, beauty, travel vlogging, coding tutorials", required: true },
           { id: "platform", label: "Platform", type: "select", options: ["YouTube (long-form)", "YouTube Shorts", "TikTok", "Instagram Reels", "Podcast", "Blog"] },
@@ -1417,7 +1417,7 @@ export const industries: Industry[] = [
         id: "thumbnail-concept",
         name: "Thumbnail Concept Generator",
         description: "Get visual thumbnail ideas that get more clicks",
-        icon: "🖼️",
+        icon: "Image",
         fields: [
           { id: "videoTitle", label: "Video Title / Topic", type: "text", placeholder: "e.g. I tried waking up at 5am for 30 days", required: true },
           { id: "niche", label: "Channel Niche & Style", type: "text", placeholder: "e.g. Self-improvement, minimalist aesthetic" },
@@ -1430,7 +1430,7 @@ export const industries: Industry[] = [
         id: "podcast-outline",
         name: "Podcast Episode Planner",
         description: "Structure engaging podcast episodes from topic to outro",
-        icon: "🎙️",
+        icon: "AudioLines",
         fields: [
           { id: "topic", label: "Episode Topic", type: "text", placeholder: "e.g. How to build a morning routine that sticks", required: true },
           { id: "duration", label: "Episode Length", type: "select", options: ["15-20 minutes", "30-40 minutes", "45-60 minutes", "60-90 minutes"] },
@@ -1444,7 +1444,7 @@ export const industries: Industry[] = [
         id: "newsletter-writer",
         name: "Newsletter Content Writer",
         description: "Write engaging email newsletters your subscribers love",
-        icon: "📨",
+        icon: "Send",
         fields: [
           { id: "niche", label: "Newsletter Niche / Topic", type: "text", placeholder: "e.g. Productivity tips, investing, cooking, tech news", required: true },
           { id: "mainStory", label: "Main Story or Topic This Issue", type: "text", placeholder: "e.g. Why morning routines are overrated", required: true },
@@ -1459,7 +1459,7 @@ export const industries: Industry[] = [
         id: "collab-pitch",
         name: "Creator Collaboration Pitch",
         description: "Pitch collaborations to other creators professionally",
-        icon: "🤝",
+        icon: "Handshake",
         fields: [
           { id: "yourChannel", label: "Your Channel / Platform & Niche", type: "text", placeholder: "e.g. YouTube cooking channel, 45K subscribers", required: true },
           { id: "theirChannel", label: "Their Channel / Platform", type: "text", placeholder: "e.g. Instagram food blogger, 120K followers", required: true },
@@ -1473,7 +1473,7 @@ export const industries: Industry[] = [
         id: "content-calendar",
         name: "Content Calendar Builder",
         description: "Plan a month of content across all your platforms",
-        icon: "📆",
+        icon: "CalendarRange",
         fields: [
           { id: "platforms", label: "Your Platforms", type: "text", placeholder: "e.g. Instagram, YouTube, TikTok, blog", required: true },
           { id: "niche", label: "Content Niche", type: "text", placeholder: "e.g. Personal finance, fitness, travel", required: true },
@@ -1488,7 +1488,7 @@ export const industries: Industry[] = [
         id: "monetization-strategy",
         name: "Monetization Strategy Advisor",
         description: "Find the best ways to make money from your content",
-        icon: "💰",
+        icon: "Wallet",
         fields: [
           { id: "platform", label: "Your Main Platform", type: "select", options: ["YouTube", "Instagram", "TikTok", "Blog / Website", "Podcast", "Newsletter", "Multiple platforms"] },
           { id: "niche", label: "Content Niche", type: "text", placeholder: "e.g. Finance, fitness, cooking, gaming", required: true },
@@ -1507,7 +1507,7 @@ export const industries: Industry[] = [
     id: "productivity",
     name: "Personal Productivity",
     tagline: "Organize your life, crush your goals, and save time daily",
-    icon: "✅",
+    icon: "CheckCircle2",
     color: "teal",
     gradient: "from-teal-500 to-cyan-600",
     borderColor: "border-teal-500",
@@ -1518,7 +1518,7 @@ export const industries: Industry[] = [
         id: "daily-planner",
         name: "AI Daily Planner",
         description: "Turn your task list into a prioritized daily schedule",
-        icon: "📅",
+        icon: "Calendar",
         fields: [
           { id: "tasks", label: "Your Tasks for Today", type: "textarea", placeholder: "e.g.\nFinish project report\nCall dentist\nGym\nGrocery shopping\nReview emails\nPrepare presentation", required: true },
           { id: "workHours", label: "Available Hours", type: "text", placeholder: "e.g. 9am to 6pm, with 1hr lunch" },
@@ -1532,7 +1532,7 @@ export const industries: Industry[] = [
         id: "email-drafter",
         name: "Professional Email Drafter",
         description: "Write any email perfectly in seconds",
-        icon: "📨",
+        icon: "Send",
         fields: [
           { id: "emailType", label: "Type of Email", type: "select", options: ["Request / Ask for something", "Follow-up", "Apology", "Introduction", "Declining / Saying no", "Complaint", "Thank you", "Cold outreach"], required: true },
           { id: "recipient", label: "Who It's To", type: "text", placeholder: "e.g. My boss, a client, a professor, a stranger", required: true },
@@ -1546,7 +1546,7 @@ export const industries: Industry[] = [
         id: "decision-maker",
         name: "Decision Making Framework",
         description: "Get a structured analysis to make better decisions",
-        icon: "🎯",
+        icon: "Target",
         fields: [
           { id: "decision", label: "What Decision Are You Facing?", type: "text", placeholder: "e.g. Should I quit my job and start a business?", required: true },
           { id: "options", label: "Your Options", type: "textarea", placeholder: "Option A: Stay at current job\nOption B: Go full-time freelance\nOption C: Start a business part-time first", required: true },
@@ -1560,7 +1560,7 @@ export const industries: Industry[] = [
         id: "travel-itinerary",
         name: "Travel Itinerary Planner",
         description: "Get a day-by-day travel plan for any destination",
-        icon: "✈️",
+        icon: "Plane",
         fields: [
           { id: "destination", label: "Destination", type: "text", placeholder: "e.g. Tokyo, Japan", required: true },
           { id: "days", label: "Number of Days", type: "number", placeholder: "7", required: true },
@@ -1575,7 +1575,7 @@ export const industries: Industry[] = [
         id: "goal-planner",
         name: "SMART Goal Action Planner",
         description: "Break down any goal into clear, actionable steps",
-        icon: "🏆",
+        icon: "Trophy",
         fields: [
           { id: "goal", label: "Your Goal", type: "text", placeholder: "e.g. Learn Spanish, lose 20 pounds, write a book, save $10,000", required: true },
           { id: "deadline", label: "Target Deadline", type: "text", placeholder: "e.g. 6 months, by December 2025" },
@@ -1589,7 +1589,7 @@ export const industries: Industry[] = [
         id: "weekly-review",
         name: "Weekly Review Template",
         description: "Reflect on your week and plan the next one powerfully",
-        icon: "🔄",
+        icon: "RefreshCw",
         fields: [
           { id: "wins", label: "This Week's Wins", type: "textarea", placeholder: "e.g. Finished the project report, went to gym 3 times, had a great client call" },
           { id: "challenges", label: "Challenges or Setbacks", type: "textarea", placeholder: "e.g. Missed my reading goal, procrastinated on emails, felt overwhelmed on Thursday" },
@@ -1603,7 +1603,7 @@ export const industries: Industry[] = [
         id: "habit-tracker-setup",
         name: "Habit Tracker & Streak Planner",
         description: "Design a habit system that actually sticks",
-        icon: "🔥",
+        icon: "Flame",
         fields: [
           { id: "habitsToAdd", label: "Habits You Want to Build", type: "textarea", placeholder: "e.g. Exercise daily, drink 8 glasses of water, read 20 pages, meditate, no social media before 9am", required: true },
           { id: "habitsToDrop", label: "Habits You Want to Break (optional)", type: "text", placeholder: "e.g. Late night snacking, doom scrolling, sleeping in" },
@@ -1617,7 +1617,7 @@ export const industries: Industry[] = [
         id: "morning-routine",
         name: "Morning Routine Designer",
         description: "Build an energizing morning routine around your real life",
-        icon: "☀️",
+        icon: "Sun",
         fields: [
           { id: "wakeTime", label: "Wake Up Time", type: "text", placeholder: "e.g. 6:30 AM", required: true },
           { id: "mustLeaveBy", label: "Must Leave / Start Work By", type: "text", placeholder: "e.g. 8:00 AM, 9:00 AM" },
@@ -1632,7 +1632,7 @@ export const industries: Industry[] = [
         id: "reading-list",
         name: "Personalized Reading List",
         description: "Get book recommendations matched to your goals and interests",
-        icon: "📚",
+        icon: "BookOpen",
         fields: [
           { id: "interests", label: "Topics You're Interested In", type: "text", placeholder: "e.g. Entrepreneurship, psychology, sci-fi, history, self-improvement", required: true },
           { id: "goal", label: "Reading Goal", type: "select", options: ["Personal growth", "Professional development", "Entertainment / fun", "Learn a specific skill", "Broaden worldview", "Mix of everything"] },
@@ -1650,7 +1650,7 @@ export const industries: Industry[] = [
     id: "travel",
     name: "Travel & Tourism",
     tagline: "Plan unforgettable trips and grow your travel business with AI",
-    icon: "✈️",
+    icon: "Plane",
     color: "sky",
     gradient: "from-sky-500 to-cyan-600",
     borderColor: "border-sky-400",
@@ -1661,7 +1661,7 @@ export const industries: Industry[] = [
         id: "itinerary-planner",
         name: "Itinerary Planner",
         description: "Day-by-day travel itineraries for any destination",
-        icon: "🗺️",
+        icon: "Map",
         fields: [
           { id: "destination", label: "Destination", type: "text", placeholder: "e.g. Kyoto, Japan", required: true },
           { id: "duration", label: "Trip Duration", type: "select", options: ["Weekend (2-3 days)", "Short trip (4-5 days)", "1 week", "2 weeks", "3+ weeks"] },
@@ -1675,7 +1675,7 @@ export const industries: Industry[] = [
         id: "hotel-description",
         name: "Hotel Description Writer",
         description: "Compelling property descriptions that drive bookings",
-        icon: "🏨",
+        icon: "BedDouble",
         fields: [
           { id: "hotelName", label: "Hotel / Property Name", type: "text", placeholder: "e.g. The Grand Palms Resort", required: true },
           { id: "location", label: "Location", type: "text", placeholder: "e.g. Seminyak, Bali", required: true },
@@ -1689,7 +1689,7 @@ export const industries: Industry[] = [
         id: "tour-package-copy",
         name: "Tour Package Copy",
         description: "Sell tour packages with vivid, enticing descriptions",
-        icon: "📄",
+        icon: "FileText",
         fields: [
           { id: "tourName", label: "Tour Name", type: "text", placeholder: "e.g. 7-Day Highlights of Peru", required: true },
           { id: "duration", label: "Duration", type: "text", placeholder: "e.g. 7 days / 6 nights", required: true },
@@ -1704,7 +1704,7 @@ export const industries: Industry[] = [
         id: "travel-newsletter",
         name: "Travel Newsletter",
         description: "Destination inspiration emails that get clicks",
-        icon: "📧",
+        icon: "Mail",
         fields: [
           { id: "destination", label: "Featured Destination", type: "text", placeholder: "e.g. Santorini, Greece", required: true },
           { id: "season", label: "Season / Time of Year", type: "select", options: ["Spring", "Summer", "Autumn", "Winter", "Year-round"] },
@@ -1718,7 +1718,7 @@ export const industries: Industry[] = [
         id: "social-travel-content",
         name: "Social Travel Content",
         description: "Instagram and TikTok captions for travel brands",
-        icon: "📱",
+        icon: "Smartphone",
         fields: [
           { id: "destination", label: "Destination / Photo Location", type: "text", placeholder: "e.g. Amalfi Coast, Italy", required: true },
           { id: "platform", label: "Platform", type: "select", options: ["Instagram", "TikTok", "Facebook", "Pinterest"] },
@@ -1732,7 +1732,7 @@ export const industries: Industry[] = [
         id: "guest-review-response",
         name: "Guest Review Response",
         description: "Professional replies to hotel and tour reviews",
-        icon: "⭐",
+        icon: "Star",
         fields: [
           { id: "reviewType", label: "Review Type", type: "select", options: ["5-star positive", "4-star with minor concern", "3-star mixed", "1-2 star negative complaint"] },
           { id: "reviewContent", label: "What the Guest Said", type: "textarea", placeholder: "Paste or summarize the review...", required: true },
@@ -1746,7 +1746,7 @@ export const industries: Industry[] = [
         id: "destination-guide",
         name: "Destination Guide",
         description: "Long-form guides for blogs and booking sites",
-        icon: "📚",
+        icon: "BookOpen",
         fields: [
           { id: "destination", label: "Destination", type: "text", placeholder: "e.g. Chiang Mai, Thailand", required: true },
           { id: "guideType", label: "Guide Type", type: "select", options: ["Complete first-timers guide", "Weekend city break guide", "Off-the-beaten-path guide", "Family travel guide", "Budget travel guide", "Luxury guide"] },
@@ -1759,7 +1759,7 @@ export const industries: Industry[] = [
         id: "visa-faq",
         name: "Visa & Travel FAQ",
         description: "Clear answers to common traveler questions",
-        icon: "🎯",
+        icon: "Target",
         fields: [
           { id: "destination", label: "Destination Country", type: "text", placeholder: "e.g. Japan, Schengen Area", required: true },
           { id: "travelerNationality", label: "Traveler's Nationality / Region", type: "text", placeholder: "e.g. US citizens, Indian passport holders" },
@@ -1772,7 +1772,7 @@ export const industries: Industry[] = [
         id: "seasonal-promo-copy",
         name: "Seasonal Promo Copy",
         description: "Holiday travel deals and seasonal campaign copy",
-        icon: "🎉",
+        icon: "PartyPopper",
         fields: [
           { id: "season", label: "Season / Holiday", type: "select", options: ["Summer holiday", "Christmas & New Year", "Spring break", "Thanksgiving", "Valentine's Day", "Eid / Diwali", "Black Friday / Cyber Monday"] },
           { id: "offer", label: "The Deal / Offer", type: "text", placeholder: "e.g. 20% off all Bali packages, free breakfast upgrade", required: true },
@@ -1790,7 +1790,7 @@ export const industries: Industry[] = [
     id: "fitness",
     name: "Fitness & Wellness",
     tagline: "Transform clients and grow your fitness business with AI",
-    icon: "🏋️",
+    icon: "Activity",
     color: "green",
     gradient: "from-green-500 to-emerald-600",
     borderColor: "border-green-400",
@@ -1801,7 +1801,7 @@ export const industries: Industry[] = [
         id: "workout-plan",
         name: "Workout Plan Builder",
         description: "Personalized programs for any fitness goal",
-        icon: "💪",
+        icon: "Dumbbell",
         fields: [
           { id: "goal", label: "Fitness Goal", type: "select", options: ["Lose weight / fat loss", "Build muscle / bulk", "Improve endurance", "Tone & define", "Increase strength", "General fitness & health", "Sports performance"], required: true },
           { id: "level", label: "Fitness Level", type: "select", options: ["Complete beginner", "Intermediate", "Advanced"] },
@@ -1816,7 +1816,7 @@ export const industries: Industry[] = [
         id: "nutrition-guide",
         name: "Nutrition Guide Creator",
         description: "Meal plans and macro breakdowns for clients",
-        icon: "🥗",
+        icon: "Salad",
         fields: [
           { id: "goal", label: "Nutrition Goal", type: "select", options: ["Weight loss", "Muscle gain", "Maintain weight / recomp", "Improve energy", "Athletic performance", "General health"] },
           { id: "calories", label: "Daily Calorie Target (approx)", type: "text", placeholder: "e.g. 1800, or leave blank to calculate" },
@@ -1831,7 +1831,7 @@ export const industries: Industry[] = [
         id: "client-progress-report",
         name: "Client Progress Report",
         description: "Motivating progress summaries for check-ins",
-        icon: "📊",
+        icon: "BarChart3",
         fields: [
           { id: "clientName", label: "Client Name", type: "text", placeholder: "e.g. Sarah", required: true },
           { id: "period", label: "Reporting Period", type: "select", options: ["Weekly check-in", "2-week check-in", "Monthly review", "3-month milestone"] },
@@ -1846,7 +1846,7 @@ export const industries: Industry[] = [
         id: "gym-promotion-email",
         name: "Gym Promotion Email",
         description: "Membership drive and class promotion emails",
-        icon: "📧",
+        icon: "Mail",
         fields: [
           { id: "gymName", label: "Gym / Studio Name", type: "text", placeholder: "e.g. Iron Forge Fitness", required: true },
           { id: "promotionType", label: "Promotion Type", type: "select", options: ["New member offer", "Class launch", "Seasonal sale", "Referral program", "Re-engagement campaign", "Personal training special"] },
@@ -1860,7 +1860,7 @@ export const industries: Industry[] = [
         id: "fitness-social-content",
         name: "Fitness Social Content",
         description: "Motivational posts and workout tips for Instagram",
-        icon: "📱",
+        icon: "Smartphone",
         fields: [
           { id: "platform", label: "Platform", type: "select", options: ["Instagram", "TikTok", "Facebook", "YouTube community"] },
           { id: "contentType", label: "Content Type", type: "select", options: ["Motivational quote post", "Workout tip", "Nutrition fact", "Transformation story", "Exercise tutorial hook", "Q&A / myth bust", "Behind the scenes"] },
@@ -1874,7 +1874,7 @@ export const industries: Industry[] = [
         id: "class-description",
         name: "Class Description Writer",
         description: "Exciting class descriptions for your schedule",
-        icon: "⭐",
+        icon: "Star",
         fields: [
           { id: "className", label: "Class Name", type: "text", placeholder: "e.g. Power HIIT, Sunrise Yoga, Spin & Burn", required: true },
           { id: "duration", label: "Class Duration", type: "select", options: ["30 minutes", "45 minutes", "60 minutes", "75 minutes", "90 minutes"] },
@@ -1888,7 +1888,7 @@ export const industries: Industry[] = [
         id: "wellness-blog-post",
         name: "Wellness Blog Post",
         description: "SEO health and fitness articles for your audience",
-        icon: "📚",
+        icon: "BookOpen",
         fields: [
           { id: "topic", label: "Blog Topic", type: "text", placeholder: "e.g. 5 signs you're overtraining, best foods for muscle recovery", required: true },
           { id: "targetAudience", label: "Target Reader", type: "select", options: ["General fitness enthusiasts", "Weight loss seekers", "Bodybuilders", "Beginners", "Women 30+", "Busy professionals", "Senior adults"] },
@@ -1902,7 +1902,7 @@ export const industries: Industry[] = [
         id: "coaching-script",
         name: "Coaching Script",
         description: "Session scripts and motivational talking points",
-        icon: "💬",
+        icon: "MessageSquare",
         fields: [
           { id: "sessionType", label: "Session Type", type: "select", options: ["Initial consultation", "Goal-setting session", "Mid-program check-in", "Plateau breakthrough session", "Final review / graduation", "Nutrition coaching session"] },
           { id: "clientSituation", label: "Client Situation", type: "textarea", placeholder: "e.g. 35yo female, lost motivation after plateau, been training 3 months, goal is to lose 10kg", required: true },
@@ -1915,7 +1915,7 @@ export const industries: Industry[] = [
         id: "onboarding-assessment",
         name: "Onboarding Assessment",
         description: "New client intake forms and goal-setting questionnaires",
-        icon: "✅",
+        icon: "CheckCircle2",
         fields: [
           { id: "businessType", label: "Business Type", type: "select", options: ["Personal trainer (1-on-1)", "Online coaching", "Group fitness studio", "Gym membership", "Nutrition coaching", "Wellness clinic"] },
           { id: "assessmentGoal", label: "What to Assess", type: "select", options: ["Fitness level & history", "Nutrition habits", "Lifestyle & stress", "Injury & medical history", "Goals & motivation", "Complete full intake"] },
@@ -1928,7 +1928,7 @@ export const industries: Industry[] = [
         id: "challenge-campaign",
         name: "Challenge Campaign Copy",
         description: "30-day challenge and transformation content",
-        icon: "🎉",
+        icon: "PartyPopper",
         fields: [
           { id: "challengeName", label: "Challenge Name", type: "text", placeholder: "e.g. 30-Day Fat Loss Challenge, 21-Day Yoga Flow", required: true },
           { id: "duration", label: "Duration", type: "select", options: ["7 days", "14 days", "21 days", "30 days"] },
@@ -1946,7 +1946,7 @@ export const industries: Industry[] = [
     id: "event",
     name: "Event Planning",
     tagline: "Plan flawless events and grow your event business with AI",
-    icon: "🎊",
+    icon: "Ticket",
     color: "purple",
     gradient: "from-purple-600 to-violet-700",
     borderColor: "border-purple-400",
@@ -1957,7 +1957,7 @@ export const industries: Industry[] = [
         id: "run-of-show",
         name: "Event Run-of-Show",
         description: "Minute-by-minute event schedules that run smoothly",
-        icon: "📅",
+        icon: "Calendar",
         fields: [
           { id: "eventName", label: "Event Name", type: "text", placeholder: "e.g. Smith Wedding Reception, TechCon 2025 Awards", required: true },
           { id: "eventType", label: "Event Type", type: "select", options: ["Wedding / reception", "Corporate conference", "Award ceremony", "Birthday celebration", "Product launch", "Gala dinner", "Fundraiser"] },
@@ -1972,7 +1972,7 @@ export const industries: Industry[] = [
         id: "invitation-copy",
         name: "Invitation Copy Writer",
         description: "Save-the-dates and formal invitations for any event",
-        icon: "📝",
+        icon: "PenLine",
         fields: [
           { id: "eventType", label: "Event Type", type: "select", options: ["Wedding", "Corporate dinner", "Birthday party", "Baby shower", "Graduation", "Gala / fundraiser", "Product launch", "Holiday party"] },
           { id: "eventName", label: "Event / Host Name", type: "text", placeholder: "e.g. John & Emma's Wedding, Acme Corp Annual Gala", required: true },
@@ -1987,7 +1987,7 @@ export const industries: Industry[] = [
         id: "vendor-outreach",
         name: "Vendor Outreach Email",
         description: "Professional emails to caterers, venues, and suppliers",
-        icon: "📧",
+        icon: "Mail",
         fields: [
           { id: "vendorType", label: "Vendor Type", type: "select", options: ["Venue", "Caterer", "Photographer", "DJ / band", "Florist", "AV / lighting", "Transportation", "Event decorator"] },
           { id: "eventType", label: "Your Event", type: "text", placeholder: "e.g. 200-person corporate gala in March", required: true },
@@ -2001,7 +2001,7 @@ export const industries: Industry[] = [
         id: "event-proposal",
         name: "Event Proposal",
         description: "Full event proposals for corporate and private clients",
-        icon: "📄",
+        icon: "FileText",
         fields: [
           { id: "clientName", label: "Client / Company Name", type: "text", placeholder: "e.g. Horizon Tech Ltd", required: true },
           { id: "eventType", label: "Event Type", type: "text", placeholder: "e.g. Annual Sales Conference, Product Launch", required: true },
@@ -2016,7 +2016,7 @@ export const industries: Industry[] = [
         id: "event-social-promo",
         name: "Event Social Promotion",
         description: "Countdown posts, stories, and event announcements",
-        icon: "📱",
+        icon: "Smartphone",
         fields: [
           { id: "eventName", label: "Event Name", type: "text", placeholder: "e.g. The Future of AI Conference 2025", required: true },
           { id: "eventDate", label: "Event Date & Location", type: "text", placeholder: "e.g. Oct 10, 2025 | Austin, TX", required: true },
@@ -2031,7 +2031,7 @@ export const industries: Industry[] = [
         id: "post-event-thankyou",
         name: "Post-Event Thank You",
         description: "Personalized thank-you notes to guests and sponsors",
-        icon: "⭐",
+        icon: "Star",
         fields: [
           { id: "recipientType", label: "Recipient", type: "select", options: ["Event guests / attendees", "Corporate sponsors", "Speakers / presenters", "Vendors / suppliers", "Volunteers", "VIP guests"] },
           { id: "eventName", label: "Event Name", type: "text", placeholder: "e.g. Annual Charity Gala 2025", required: true },
@@ -2045,7 +2045,7 @@ export const industries: Industry[] = [
         id: "sponsorship-pitch",
         name: "Sponsorship Pitch Deck",
         description: "Compelling sponsorship packages for event funding",
-        icon: "⭐",
+        icon: "Star",
         fields: [
           { id: "eventName", label: "Event Name", type: "text", placeholder: "e.g. City Food & Wine Festival 2025", required: true },
           { id: "eventDetails", label: "Event Overview", type: "textarea", placeholder: "e.g. 3-day outdoor festival, 5000 attendees, Austin TX, June 2025", required: true },
@@ -2059,7 +2059,7 @@ export const industries: Industry[] = [
         id: "event-checklist",
         name: "Event Day Checklist",
         description: "Nothing-left-behind checklists for the big day",
-        icon: "✅",
+        icon: "CheckCircle2",
         fields: [
           { id: "eventType", label: "Event Type", type: "select", options: ["Wedding", "Corporate conference", "Birthday party", "Gala dinner", "Product launch", "Outdoor festival", "Virtual event"] },
           { id: "eventScale", label: "Event Scale", type: "select", options: ["Intimate (under 50 guests)", "Medium (50-200 guests)", "Large (200-500 guests)", "Major (500+ guests)"] },
@@ -2073,7 +2073,7 @@ export const industries: Industry[] = [
         id: "emcee-script",
         name: "Emcee Script Writer",
         description: "Engaging hosting scripts and audience warm-ups",
-        icon: "💬",
+        icon: "MessageSquare",
         fields: [
           { id: "eventName", label: "Event Name", type: "text", placeholder: "e.g. TechVision Awards Night 2025", required: true },
           { id: "eventType", label: "Event Type", type: "select", options: ["Award ceremony", "Corporate conference", "Gala dinner", "Wedding reception", "Product launch", "Charity fundraiser"] },
@@ -2092,7 +2092,7 @@ export const industries: Industry[] = [
     id: "construction",
     name: "Construction",
     tagline: "Win more bids and manage projects smarter with AI",
-    icon: "🏗️",
+    icon: "HardHat",
     color: "amber",
     gradient: "from-amber-500 to-orange-600",
     borderColor: "border-amber-400",
@@ -2103,7 +2103,7 @@ export const industries: Industry[] = [
         id: "bid-proposal",
         name: "Bid Proposal Writer",
         description: "Professional bids that win more contracts",
-        icon: "📄",
+        icon: "FileText",
         fields: [
           { id: "projectType", label: "Project Type", type: "select", options: ["Residential renovation", "New home build", "Commercial fit-out", "Road / civil works", "Roofing", "Plumbing / electrical", "Landscaping", "Industrial"] },
           { id: "clientName", label: "Client Name / Company", type: "text", placeholder: "e.g. The Johnson Family / Apex Holdings", required: true },
@@ -2118,7 +2118,7 @@ export const industries: Industry[] = [
         id: "safety-plan",
         name: "Safety Plan Generator",
         description: "OSHA-compliant site safety plans for any project",
-        icon: "⚡",
+        icon: "Zap",
         fields: [
           { id: "projectType", label: "Project Type", type: "select", options: ["Residential construction", "Commercial construction", "Demolition", "Excavation / earthworks", "Roofing", "Electrical work", "Plumbing", "Road construction"] },
           { id: "projectAddress", label: "Project Address / Site", type: "text", placeholder: "e.g. 45 Commerce Drive, Dallas TX", required: true },
@@ -2132,7 +2132,7 @@ export const industries: Industry[] = [
         id: "progress-report",
         name: "Project Progress Report",
         description: "Client-ready weekly progress updates",
-        icon: "📊",
+        icon: "BarChart3",
         fields: [
           { id: "projectName", label: "Project Name", type: "text", placeholder: "e.g. Johnson Kitchen Renovation", required: true },
           { id: "reportPeriod", label: "Report Period", type: "text", placeholder: "e.g. Week 3 (Jan 20-24, 2026)", required: true },
@@ -2147,7 +2147,7 @@ export const industries: Industry[] = [
         id: "subcontractor-email",
         name: "Subcontractor Email",
         description: "Clear scope-of-work emails to subs and suppliers",
-        icon: "📧",
+        icon: "Mail",
         fields: [
           { id: "subType", label: "Subcontractor / Supplier Type", type: "select", options: ["Electrician", "Plumber", "HVAC technician", "Tile / flooring installer", "Painter", "Roofer", "Concrete subcontractor", "Material supplier"] },
           { id: "projectName", label: "Project", type: "text", placeholder: "e.g. 12 Elm Street residential build", required: true },
@@ -2162,7 +2162,7 @@ export const industries: Industry[] = [
         id: "change-order",
         name: "Change Order Letter",
         description: "Formal change order documentation in minutes",
-        icon: "📄",
+        icon: "FileText",
         fields: [
           { id: "projectName", label: "Project Name", type: "text", placeholder: "e.g. Oak Street Commercial Fit-Out", required: true },
           { id: "clientName", label: "Client Name", type: "text", placeholder: "e.g. Apex Holdings LLC", required: true },
@@ -2177,7 +2177,7 @@ export const industries: Industry[] = [
         id: "pre-construction-checklist",
         name: "Pre-Construction Checklist",
         description: "Permit, site prep and kickoff checklists",
-        icon: "✅",
+        icon: "CheckCircle2",
         fields: [
           { id: "projectType", label: "Project Type", type: "select", options: ["Residential new build", "Home renovation / addition", "Commercial build-out", "Demolition", "Infrastructure / civil", "Landscaping / hardscaping"] },
           { id: "projectScope", label: "Brief Project Description", type: "text", placeholder: "e.g. 2-story home addition, 800 sq ft, kitchen & 2 bedrooms", required: true },
@@ -2191,7 +2191,7 @@ export const industries: Industry[] = [
         id: "closeout-report",
         name: "Project Closeout Report",
         description: "Final project summaries and punch list follow-ups",
-        icon: "⭐",
+        icon: "Star",
         fields: [
           { id: "projectName", label: "Project Name", type: "text", placeholder: "e.g. Riverside Condo Renovation", required: true },
           { id: "clientName", label: "Client Name", type: "text", placeholder: "e.g. The Martinez Family", required: true },
@@ -2206,7 +2206,7 @@ export const industries: Industry[] = [
         id: "cost-estimate",
         name: "Cost Estimate Summary",
         description: "Client-facing cost breakdowns and budget summaries",
-        icon: "📊",
+        icon: "BarChart3",
         fields: [
           { id: "projectType", label: "Project Type", type: "text", placeholder: "e.g. Master bathroom renovation", required: true },
           { id: "scope", label: "Full Scope of Work", type: "textarea", placeholder: "e.g. Demo existing bathroom, install new shower enclosure, freestanding tub, dual vanity, heated floors, recessed lighting, tile throughout", required: true },
@@ -2220,7 +2220,7 @@ export const industries: Industry[] = [
         id: "warranty-letter",
         name: "Warranty Letter Generator",
         description: "Professional warranty documentation for finished work",
-        icon: "📚",
+        icon: "BookOpen",
         fields: [
           { id: "companyName", label: "Your Company Name", type: "text", placeholder: "e.g. Titan Construction LLC", required: true },
           { id: "clientName", label: "Client Name", type: "text", placeholder: "e.g. Robert & Anne Walsh", required: true },

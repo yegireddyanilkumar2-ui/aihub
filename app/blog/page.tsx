@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Icon from "@/components/Icon";
 
 export const metadata: Metadata = {
   title: "Blog — AI Tips & Guides for Every Industry | AIHub",
@@ -13,7 +14,7 @@ const posts = [
     excerpt: "Discover how real estate professionals are using free AI tools to write better listings, respond to clients faster, and analyze neighborhoods in seconds.",
     category: "Real Estate",
     color: "bg-blue-100 text-blue-700",
-    icon: "🏡",
+    icon: "Home",
     date: "June 20, 2026",
     readTime: "5 min read",
   },
@@ -23,7 +24,7 @@ const posts = [
     excerpt: "From writing menus to responding to reviews, AI tools are transforming how small restaurant businesses operate — and it's completely free to start.",
     category: "Restaurant",
     color: "bg-amber-100 text-amber-700",
-    icon: "🍽️",
+    icon: "UtensilsCrossed",
     date: "June 19, 2026",
     readTime: "6 min read",
   },
@@ -33,7 +34,7 @@ const posts = [
     excerpt: "You don't need a big marketing budget to compete. These free AI tools help you write ads, social posts, email campaigns and SEO content in minutes.",
     category: "Marketing",
     color: "bg-pink-100 text-pink-700",
-    icon: "📣",
+    icon: "Megaphone",
     date: "June 18, 2026",
     readTime: "7 min read",
   },
@@ -43,7 +44,7 @@ const posts = [
     excerpt: "AI is helping doctors, nurses and clinic managers write patient notes, explain treatments, and handle administrative tasks — saving hours every week.",
     category: "Healthcare",
     color: "bg-rose-100 text-rose-700",
-    icon: "🏥",
+    icon: "Hospital",
     date: "June 17, 2026",
     readTime: "6 min read",
   },
@@ -53,7 +54,7 @@ const posts = [
     excerpt: "Never used AI tools before? This step-by-step guide shows you exactly how to get started with free AI tools — no technical knowledge required.",
     category: "Guide",
     color: "bg-violet-100 text-violet-700",
-    icon: "🚀",
+    icon: "Rocket",
     date: "June 16, 2026",
     readTime: "8 min read",
   },
@@ -63,7 +64,7 @@ const posts = [
     excerpt: "From writing job descriptions to onboarding checklists, discover how HR professionals use AI to handle hiring, compliance, and employee communications faster.",
     category: "HR",
     color: "bg-teal-100 text-teal-700",
-    icon: "👥",
+    icon: "Users",
     date: "July 1, 2026",
     readTime: "6 min read",
   },
@@ -73,7 +74,7 @@ const posts = [
     excerpt: "AI is transforming legal work — from drafting contracts and NDAs to client intake letters and legal summaries. Here's how lawyers use it without breaking compliance.",
     category: "Legal",
     color: "bg-slate-100 text-slate-700",
-    icon: "⚖️",
+    icon: "Scale",
     date: "July 2, 2026",
     readTime: "7 min read",
   },
@@ -83,7 +84,7 @@ const posts = [
     excerpt: "Finance professionals use AI to write investment summaries, financial reports, and client proposals in minutes. See exactly how — and start free today.",
     category: "Finance",
     color: "bg-emerald-100 text-emerald-700",
-    icon: "💰",
+    icon: "Wallet",
     date: "July 3, 2026",
     readTime: "6 min read",
   },
@@ -93,7 +94,7 @@ const posts = [
     excerpt: "Product descriptions, ad copy, abandoned cart emails, review responses — AI tools help e-commerce sellers produce more content faster and increase conversion rates.",
     category: "E-Commerce",
     color: "bg-orange-100 text-orange-700",
-    icon: "🛒",
+    icon: "ShoppingCart",
     date: "July 4, 2026",
     readTime: "6 min read",
   },
@@ -103,7 +104,7 @@ const posts = [
     excerpt: "YouTube scripts, Instagram captions, blog outlines, email newsletters — AI tools let content creators publish more, burn out less, and grow their audience faster.",
     category: "Content",
     color: "bg-fuchsia-100 text-fuchsia-700",
-    icon: "🎬",
+    icon: "Clapperboard",
     date: "July 5, 2026",
     readTime: "7 min read",
   },
@@ -113,7 +114,7 @@ const posts = [
     excerpt: "Lesson plans, quiz questions, parent communications, rubrics — AI is helping educators spend less time on paperwork and more time on what matters: teaching.",
     category: "Education",
     color: "bg-yellow-100 text-yellow-700",
-    icon: "📚",
+    icon: "BookOpen",
     date: "July 6, 2026",
     readTime: "6 min read",
   },
@@ -123,7 +124,7 @@ const posts = [
     excerpt: "Custom travel itineraries, destination guides, booking confirmation emails — AI tools help travel agents deliver a premium experience in a fraction of the time.",
     category: "Travel",
     color: "bg-sky-100 text-sky-700",
-    icon: "✈️",
+    icon: "Plane",
     date: "July 7, 2026",
     readTime: "5 min read",
   },
@@ -133,7 +134,7 @@ const posts = [
     excerpt: "Workout plans, nutrition guides, client progress reports, motivational messages — AI helps fitness trainers deliver more value to more clients without burning out.",
     category: "Fitness",
     color: "bg-green-100 text-green-700",
-    icon: "💪",
+    icon: "Dumbbell",
     date: "July 8, 2026",
     readTime: "5 min read",
   },
@@ -143,7 +144,7 @@ const posts = [
     excerpt: "From event proposals to vendor negotiation emails, AI tools help event planners manage more events with less stress — and impress clients with faster turnaround.",
     category: "Events",
     color: "bg-purple-100 text-purple-700",
-    icon: "🎉",
+    icon: "PartyPopper",
     date: "July 9, 2026",
     readTime: "6 min read",
   },
@@ -153,7 +154,7 @@ const posts = [
     excerpt: "Project proposals, safety checklists, subcontractor agreements, client updates — AI tools help construction businesses handle the paperwork so they can focus on building.",
     category: "Construction",
     color: "bg-amber-100 text-amber-700",
-    icon: "🏗️",
+    icon: "HardHat",
     date: "July 10, 2026",
     readTime: "6 min read",
   },
@@ -198,7 +199,7 @@ export default function BlogPage() {
             <Link key={post.slug} href={`/blog/${post.slug}`}>
               <article className="card rounded-2xl p-6 hover:shadow-lg transition-all group cursor-pointer border border-gray-100">
                 <div className="flex items-start gap-4">
-                  <div className="text-4xl flex-shrink-0">{post.icon}</div>
+                  <div className="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center flex-shrink-0"><Icon name={post.icon} size={24} /></div>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 mb-2">
                       <span className={`text-xs font-bold px-2 py-0.5 rounded-full ${post.color}`}>

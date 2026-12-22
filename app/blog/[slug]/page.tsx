@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import Icon from "@/components/Icon";
 
 const posts: Record<string, {
   title: string;
@@ -14,7 +15,7 @@ const posts: Record<string, {
   "ai-tools-for-real-estate-agents": {
     title: "10 Ways AI Tools Help Real Estate Agents Close More Deals",
     category: "Real Estate",
-    icon: "🏡",
+    icon: "Home",
     date: "June 20, 2026",
     readTime: "5 min read",
     color: "text-blue-700",
@@ -78,7 +79,7 @@ Real estate agents who adopt AI tools today are saving 2-3 hours every day — t
   "free-ai-tools-for-restaurants": {
     title: "How Restaurant Owners Use AI to Save Time and Boost Revenue",
     category: "Restaurant",
-    icon: "🍽️",
+    icon: "UtensilsCrossed",
     date: "June 19, 2026",
     readTime: "6 min read",
     color: "text-amber-700",
@@ -132,7 +133,7 @@ Restaurant owners who start using AI tools report saving 1-2 hours every day on 
   "ai-marketing-tools-small-business": {
     title: "Free AI Marketing Tools Every Small Business Should Be Using",
     category: "Marketing",
-    icon: "📣",
+    icon: "Megaphone",
     date: "June 18, 2026",
     readTime: "7 min read",
     color: "text-pink-700",
@@ -192,7 +193,7 @@ Start with one tool — social media captions or email campaigns — and you'll 
   "ai-tools-for-healthcare-professionals": {
     title: "How Healthcare Professionals Are Using AI to Improve Patient Care",
     category: "Healthcare",
-    icon: "🏥",
+    icon: "Hospital",
     date: "June 17, 2026",
     readTime: "6 min read",
     color: "text-rose-700",
@@ -250,7 +251,7 @@ Healthcare professionals who use AI for administrative tasks report saving 1-3 h
   "ai-tools-for-hr-teams": {
     title: "How HR Teams Save 10 Hours a Week with Free AI Tools",
     category: "HR",
-    icon: "👥",
+    icon: "Users",
     date: "July 1, 2026",
     readTime: "6 min read",
     color: "text-teal-700",
@@ -302,7 +303,7 @@ All HR AI tools are available free at **aiusagetools.com/industry/hr-recruitment
   "ai-tools-for-lawyers": {
     title: "Free AI Tools Every Law Firm and Solo Lawyer Should Try",
     category: "Legal",
-    icon: "⚖️",
+    icon: "Scale",
     date: "July 2, 2026",
     readTime: "7 min read",
     color: "text-slate-700",
@@ -352,7 +353,7 @@ Legal AI tools are available free at **aiusagetools.com/industry/legal**. Solo p
   "ai-tools-for-finance-professionals": {
     title: "AI Tools for Finance: Automate Reports, Proposals and Client Communication",
     category: "Finance",
-    icon: "💰",
+    icon: "Wallet",
     date: "July 3, 2026",
     readTime: "6 min read",
     color: "text-emerald-700",
@@ -400,7 +401,7 @@ Finance AI tools are available free at **aiusagetools.com/industry/finance**. Fi
   "ai-tools-for-ecommerce": {
     title: "How E-Commerce Sellers Use AI to Write Listings That Actually Sell",
     category: "E-Commerce",
-    icon: "🛒",
+    icon: "ShoppingCart",
     date: "July 4, 2026",
     readTime: "6 min read",
     color: "text-orange-700",
@@ -450,7 +451,7 @@ E-commerce AI tools are available free at **aiusagetools.com/industry/ecommerce*
   "ai-tools-for-content-creators": {
     title: "Content Creators Are Using These Free AI Tools to Grow Faster",
     category: "Content",
-    icon: "🎬",
+    icon: "Clapperboard",
     date: "July 5, 2026",
     readTime: "7 min read",
     color: "text-fuchsia-700",
@@ -502,7 +503,7 @@ Content creator AI tools are available free at **aiusagetools.com/industry/conte
   "ai-tools-for-teachers-educators": {
     title: "How Teachers Use Free AI Tools to Save Time and Teach Better",
     category: "Education",
-    icon: "📚",
+    icon: "BookOpen",
     date: "July 6, 2026",
     readTime: "6 min read",
     color: "text-yellow-700",
@@ -554,7 +555,7 @@ Education AI tools are available free at **aiusagetools.com/industry/education**
   "ai-tools-for-travel-agencies": {
     title: "How Travel Agencies Use AI to Create Itineraries and Win More Clients",
     category: "Travel",
-    icon: "✈️",
+    icon: "Plane",
     date: "July 7, 2026",
     readTime: "5 min read",
     color: "text-sky-700",
@@ -602,7 +603,7 @@ Travel AI tools are available free at **aiusagetools.com/industry/travel**. Agen
   "ai-tools-for-fitness-trainers": {
     title: "Personal Trainers Are Using AI to Build Better Workout Plans Faster",
     category: "Fitness",
-    icon: "💪",
+    icon: "Dumbbell",
     date: "July 8, 2026",
     readTime: "5 min read",
     color: "text-green-700",
@@ -650,7 +651,7 @@ Fitness AI tools are available free at **aiusagetools.com/industry/fitness**. Pe
   "ai-tools-for-event-planners": {
     title: "Event Planners Use AI to Handle Proposals, Timelines and Vendor Comms",
     category: "Events",
-    icon: "🎉",
+    icon: "PartyPopper",
     date: "July 9, 2026",
     readTime: "6 min read",
     color: "text-purple-700",
@@ -698,7 +699,7 @@ Event planning AI tools are available free at **aiusagetools.com/industry/event*
   "ai-tools-for-construction-companies": {
     title: "Construction Companies Are Cutting Admin Time with Free AI Tools",
     category: "Construction",
-    icon: "🏗️",
+    icon: "HardHat",
     date: "July 10, 2026",
     readTime: "6 min read",
     color: "text-amber-700",
@@ -746,7 +747,7 @@ Construction AI tools are available free at **aiusagetools.com/industry/construc
   "getting-started-with-free-ai-tools": {
     title: "Complete Beginner's Guide to Free AI Tools in 2026",
     category: "Guide",
-    icon: "🚀",
+    icon: "Rocket",
     date: "June 16, 2026",
     readTime: "8 min read",
     color: "text-violet-700",
@@ -894,8 +895,11 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
         </div>
 
         {/* Title */}
-        <h1 className="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-6 leading-tight">
-          {post.icon} {post.title}
+        <h1 className="text-2xl sm:text-3xl font-extrabold text-gray-900 mb-6 leading-tight flex items-start gap-3">
+          <span className="text-indigo-600 mt-1 flex-shrink-0">
+            <Icon name={post.icon} size={28} />
+          </span>
+          <span>{post.title}</span>
         </h1>
 
         {/* Content */}
