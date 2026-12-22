@@ -57,7 +57,7 @@ export default function HomePage() {
           {/* Links */}
           <div className="hidden md:flex items-center gap-1">
             {["Home", "Tools", "Industries", "Blog", "About"].map((item, i) => {
-              const hrefs: Record<string, string> = { Home: "/", Tools: "/", Industries: "/", Blog: "/blog", About: "/about" };
+              const hrefs: Record<string, string> = { Home: "/", Tools: "/tools", Industries: "/industries", Blog: "/blog", About: "/about" };
               return (
                 <Link key={item} href={hrefs[item] ?? "/"} className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${i === 0 ? "text-indigo-600 bg-indigo-50" : "text-gray-600 hover:text-gray-900 hover:bg-gray-50"}`}>
                   {item}
@@ -71,7 +71,7 @@ export default function HomePage() {
             <button className="hidden sm:flex w-8 h-8 items-center justify-center text-gray-500 hover:text-gray-700 rounded-md hover:bg-gray-100 transition-colors">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
             </button>
-            <Link href="/" className="px-4 py-1.5 rounded-lg bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700 transition-colors shadow-sm">
+            <Link href="/tools" className="px-4 py-1.5 rounded-lg bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700 transition-colors shadow-sm">
               Try Free
             </Link>
           </div>
@@ -105,7 +105,11 @@ export default function HomePage() {
                 onChange={e => setSearch(e.target.value)}
                 className="w-full pl-10 pr-28 py-3.5 rounded-xl border border-gray-200 bg-white text-gray-900 text-sm shadow-sm focus:outline-none focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100"
               />
-              <button className="absolute right-2 top-1/2 -translate-y-1/2 px-4 py-2 bg-indigo-600 text-white text-sm font-semibold rounded-lg hover:bg-indigo-700 transition-colors">
+              <button
+                type="button"
+                onClick={() => document.getElementById("search-results")?.scrollIntoView({ behavior: "smooth", block: "start" })}
+                className="absolute right-2 top-1/2 -translate-y-1/2 px-4 py-2 bg-indigo-600 text-white text-sm font-semibold rounded-lg hover:bg-indigo-700 transition-colors"
+              >
                 Search
               </button>
             </div>
@@ -151,7 +155,7 @@ export default function HomePage() {
 
       {/* ── Search Results ── */}
       {searchResults && (
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+        <div id="search-results" className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
           <p className="text-sm font-semibold text-gray-600 mb-4">{searchResults.length} result{searchResults.length !== 1 ? "s" : ""} for &ldquo;{search}&rdquo;</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {searchResults.map(i => (
@@ -186,7 +190,7 @@ export default function HomePage() {
                 <h2 className="text-xl font-extrabold text-gray-900">Featured AI Tools</h2>
                 <p className="text-sm text-gray-500 mt-0.5">Handpicked industries you&apos;ll love. Explore our top tools.</p>
               </div>
-              <Link href="/" className="text-sm font-semibold text-indigo-600 hover:text-indigo-800 transition-colors flex items-center gap-1">
+              <Link href="/tools" className="text-sm font-semibold text-indigo-600 hover:text-indigo-800 transition-colors flex items-center gap-1">
                 View all tools <span>→</span>
               </Link>
             </div>
@@ -205,7 +209,7 @@ export default function HomePage() {
                   <h2 className="text-xl font-extrabold text-gray-900">Browse by Industry</h2>
                   <p className="text-sm text-gray-500 mt-0.5">Find tools based on your industry and explore new possibilities.</p>
                 </div>
-                <Link href="/" className="text-sm font-semibold text-indigo-600 hover:text-indigo-800 transition-colors flex items-center gap-1">
+                <Link href="/industries" className="text-sm font-semibold text-indigo-600 hover:text-indigo-800 transition-colors flex items-center gap-1">
                   View all industries <span>→</span>
                 </Link>
               </div>
@@ -351,7 +355,7 @@ export default function HomePage() {
             <div>
               <h4 className="font-bold text-gray-800 text-xs uppercase tracking-widest mb-3">Quick Links</h4>
               <ul className="space-y-2">
-                {[["Home", "/"], ["All Tools", "/"], ["Industries", "/"], ["Blog", "/blog"], ["About", "/about"]].map(([label, href]) => (
+                {[["Home", "/"], ["All Tools", "/tools"], ["Industries", "/industries"], ["Blog", "/blog"], ["About", "/about"]].map(([label, href]) => (
                   <li key={label}><Link href={href} className="text-gray-500 text-xs hover:text-indigo-600 transition-colors">{label}</Link></li>
                 ))}
               </ul>
