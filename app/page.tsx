@@ -56,8 +56,8 @@ export default function HomePage() {
 
           {/* Links */}
           <div className="hidden md:flex items-center gap-1">
-            {["Home", "Tools", "Industries", "Blog", "About"].map((item, i) => {
-              const hrefs: Record<string, string> = { Home: "/", Tools: "/tools", Industries: "/industries", Blog: "/blog", About: "/about" };
+            {["Home", "Tools", "Industries", "Blog", "About", "Contact"].map((item, i) => {
+              const hrefs: Record<string, string> = { Home: "/", Tools: "/tools", Industries: "/industries", Blog: "/blog", About: "/about", Contact: "/contact" };
               return (
                 <Link key={item} href={hrefs[item] ?? "/"} className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${i === 0 ? "text-indigo-600 bg-indigo-50" : "text-gray-600 hover:text-gray-900 hover:bg-gray-50"}`}>
                   {item}
@@ -355,7 +355,7 @@ export default function HomePage() {
             <div>
               <h4 className="font-bold text-gray-800 text-xs uppercase tracking-widest mb-3">Quick Links</h4>
               <ul className="space-y-2">
-                {[["Home", "/"], ["All Tools", "/tools"], ["Industries", "/industries"], ["Blog", "/blog"], ["About", "/about"]].map(([label, href]) => (
+                {[["Home", "/"], ["All Tools", "/tools"], ["Industries", "/industries"], ["Blog", "/blog"], ["About", "/about"], ["Contact", "/contact"]].map(([label, href]) => (
                   <li key={label}><Link href={href} className="text-gray-500 text-xs hover:text-indigo-600 transition-colors">{label}</Link></li>
                 ))}
               </ul>
