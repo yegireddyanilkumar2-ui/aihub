@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { industries } from "@/lib/tools";
+import { postSlugs } from "./blog/[slug]/page";
 
 const SITE_URL = "https://aiusagetools.com"; // ← update to your real domain
 
@@ -42,5 +43,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
-  return [...staticPages, ...industryPages];
+  // Blog index and posts. These are the longest-form pages on the site and
+  // were missing from the sitemap entirely.
+  const blogPages: MetadataRoute.Sitemap = [
+    {
+      url: `${SITE_URL}/blog`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
+    },
+    ...postSlugs.map((slug) => ({
+      url: `${SITE_URL}/blog/${slug}`,
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+  ];
+
+  return [...staticPages, ...industryPages, ...blogPages];
 }

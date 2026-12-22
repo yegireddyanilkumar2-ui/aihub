@@ -846,6 +846,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
+/**
+ * Every published post, for app/sitemap.ts. The posts object is local to this
+ * file, so without this the sitemap had no way to list them — and 15 posts,
+ * the strongest content on the site, were missing from it entirely.
+ */
+export const postSlugs = Object.keys(posts);
+
 export function generateStaticParams() {
   return Object.keys(posts).map((slug) => ({ slug }));
 }

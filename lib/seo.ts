@@ -111,4 +111,50 @@ export const industrySEO: Record<string, { title: string; description: string; k
       "weekly review template AI", "decision maker AI tool", "reading list generator AI",
     ],
   },
+  // These four industries shipped without SEO entries, so every one of them
+  // rendered the generic "Industry AI Tools | AIHub" fallback from the layout.
+  "travel": {
+    title: "Free AI Tools for Travel Agents & Tour Operators",
+    description:
+      "10 free AI tools for travel professionals. Build itineraries, write hotel and tour descriptions, draft destination guides, answer visa questions, and write seasonal promotions. No login required.",
+    keywords: [
+      "AI tools for travel agents", "itinerary generator AI", "tour package description writer",
+      "destination guide generator", "travel newsletter AI", "free AI for tour operators",
+      "hotel description generator", "travel social media content AI", "visa FAQ generator",
+      "seasonal travel promo copy",
+    ],
+  },
+  "fitness": {
+    title: "Free AI Tools for Personal Trainers & Gyms",
+    description:
+      "10 free AI tools for fitness professionals. Build workout plans, write nutrition guides, draft client progress reports, create class descriptions, and plan challenge campaigns. No signup needed.",
+    keywords: [
+      "AI tools for personal trainers", "workout plan generator", "nutrition guide AI",
+      "client progress report template", "gym promotion email AI", "fitness social media content",
+      "class description writer", "wellness blog post generator", "coaching script AI",
+      "fitness challenge campaign planner",
+    ],
+  },
+  "event": {
+    title: "Free AI Tools for Event Planners & Organisers",
+    description:
+      "10 free AI tools for event professionals. Draft run-of-show schedules, write invitations, pitch sponsors, approach vendors, build event checklists, and script your emcee. No account needed.",
+    keywords: [
+      "AI tools for event planners", "run of show generator", "event invitation copy AI",
+      "sponsorship pitch generator", "vendor outreach email AI", "event proposal template",
+      "emcee script generator", "event checklist AI", "post-event thank you letter",
+      "event social media promo",
+    ],
+  },
+  "construction": {
+    title: "Free AI Tools for Builders & Construction Firms",
+    description:
+      "10 free AI tools for construction professionals. Write bid proposals, draft safety plans, produce progress reports, issue change orders, and prepare closeout documents. No login required.",
+    keywords: [
+      "AI tools for construction", "bid proposal generator", "construction safety plan AI",
+      "progress report template", "subcontractor email generator", "change order writer",
+      "pre-construction checklist", "cost estimate generator", "construction closeout report",
+      "warranty letter template",
+    ],
+  },
 };
