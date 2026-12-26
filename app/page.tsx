@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { industries } from "@/lib/tools";
 import Icon from "@/components/Icon";
+import { cardColor } from "@/lib/palette";
 
 const ALL_TOOLS = industries.flatMap((industry) => industry.tools.map((tool) => ({ industry, tool })));
 const TOOL_COUNT = ALL_TOOLS.length;
@@ -32,13 +33,13 @@ export default function HomePage() {
 
   return (
     <main className="bg-gradient-to-b from-violet-100 via-pink-50 to-amber-50">
-      <section className="bg-gradient-to-br from-violet-700 via-fuchsia-600 to-orange-500">
+      <section className="bg-gradient-to-br from-violet-100 via-pink-50 to-amber-100">
         <div className="mx-auto grid max-w-6xl gap-12 px-4 py-12 sm:px-6 sm:py-20 lg:grid-cols-[1.15fr_1fr] lg:items-center">
           <div>
-            <h1 className="font-display text-4xl font-bold leading-[1.05] tracking-tight text-white sm:text-6xl">
-              Your work writing, done in <span className="text-yellow-300">under a minute</span>.
+            <h1 className="font-display text-4xl font-bold leading-[1.05] tracking-tight text-ink sm:text-6xl">
+              Your work writing, done in <span className="text-violet-700">under a minute</span>.
             </h1>
-            <p className="mt-5 max-w-lg text-lg leading-relaxed text-white">
+            <p className="mt-5 max-w-lg text-lg leading-relaxed text-slate-700">
               {TOOL_COUNT} free tools for listings, emails, job posts, lesson plans and more. No sign-up.
             </p>
 
@@ -48,7 +49,7 @@ export default function HomePage() {
               placeholder="What do you need to write?"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              className="mt-8 w-full max-w-lg !rounded-full !border-yellow-300 px-6 py-4 text-base shadow-xl shadow-violet-950/30"
+              className="mt-8 w-full max-w-lg !rounded-full !border-violet-200 px-6 py-4 text-base shadow-lg shadow-violet-900/10"
             />
 
             {query && (
@@ -89,14 +90,14 @@ export default function HomePage() {
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <h2 className="font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">Start with one of these</h2>
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {POPULAR.map(({ industry, tool }) => (
-            <Link key={industry.id} href={toolHref(industry.id, tool.id)} className={`flex gap-4 rounded-2xl bg-gradient-to-br ${industry.gradient} p-5 text-white shadow-lg transition hover:-translate-y-1 hover:shadow-2xl`}>
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/25">
+          {POPULAR.map(({ industry, tool }, index) => (
+            <Link key={industry.id} href={toolHref(industry.id, tool.id)} className={`flex gap-4 rounded-2xl bg-gradient-to-br ${cardColor(index)} p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-2xl`}>
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white">
                 <Icon name={tool.icon} size={20} />
               </span>
               <span>
-                <span className="block font-semibold">{tool.name}</span>
-                <span className="mt-1 block text-sm leading-relaxed text-white/90">{tool.description}</span>
+                <span className="block font-semibold text-ink">{tool.name}</span>
+                <span className="mt-1 block text-sm leading-relaxed text-slate-600">{tool.description}</span>
               </span>
             </Link>
           ))}
@@ -107,13 +108,13 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
           <h2 className="font-display text-2xl font-bold tracking-tight text-ink sm:text-3xl">Pick your line of work</h2>
           <div className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-5">
-            {industries.map((industry) => (
-              <Link key={industry.id} href={`/industry/${industry.id}`} className={`rounded-2xl ${industry.bgLight} p-4 transition hover:-translate-y-1 hover:shadow-lg`}>
-                <span className={`flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br ${industry.gradient} text-white`}>
+            {industries.map((industry, index) => (
+              <Link key={industry.id} href={`/industry/${industry.id}`} className={`rounded-2xl bg-gradient-to-br ${cardColor(index)} p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-xl`}>
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-white">
                   <Icon name={industry.icon} size={20} />
                 </span>
                 <span className="mt-3 block text-sm font-semibold text-ink">{industry.name}</span>
-                <span className={`block text-xs font-semibold ${industry.textColor}`}>{industry.tools.length} tools</span>
+                <span className="block text-xs font-semibold">{industry.tools.length} tools</span>
               </Link>
             ))}
           </div>

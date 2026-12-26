@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { industries } from "@/lib/tools";
 import Icon from "@/components/Icon";
+import { cardColor } from "@/lib/palette";
 import AdSenseSlot from "@/components/AdSenseSlot";
 
 export const metadata: Metadata = {
@@ -48,7 +49,7 @@ export default function ToolsPage() {
           {industries.map((industry) => (
             <section key={industry.id} id={industry.id} className="scroll-mt-20">
               <div className="flex items-center gap-3 mb-4">
-                <div className={`w-10 h-10 rounded-xl ${industry.bgLight} ${industry.textColor} flex items-center justify-center flex-shrink-0`}>
+                <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${industry.gradient} text-white flex items-center justify-center flex-shrink-0`}>
                   <Icon name={industry.icon} size={20} />
                 </div>
                 <div className="min-w-0">
@@ -62,21 +63,21 @@ export default function ToolsPage() {
               </div>
 
               <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
-                {industry.tools.map((tool) => (
+                {industry.tools.map((tool, index) => (
                   <Link
                     key={tool.id}
-                    href={`/industry/${industry.id}`}
-                    className="card rounded-xl p-4 border border-gray-100 hover:shadow-md hover:border-indigo-200 transition-all group"
+                    href={`/industry/${industry.id}?tool=${tool.id}`}
+                    className={`bg-gradient-to-br ${cardColor(index)} rounded-xl p-4 shadow-sm transition hover:-translate-y-1 hover:shadow-lg`}
                   >
                     <div className="flex items-start gap-3">
-                      <span className="text-gray-400 group-hover:text-indigo-600 transition-colors mt-0.5 flex-shrink-0">
+                      <span className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-lg bg-white">
                         <Icon name={tool.icon} size={20} />
                       </span>
                       <div className="min-w-0">
-                        <h3 className="font-bold text-sm text-gray-900 mb-0.5 group-hover:text-indigo-700 transition-colors">
+                        <h3 className="font-bold text-sm mb-0.5 text-ink">
                           {tool.name}
                         </h3>
-                        <p className="text-xs text-gray-500 leading-snug">{tool.description}</p>
+                        <p className="text-xs text-slate-600 leading-snug">{tool.description}</p>
                       </div>
                     </div>
                   </Link>

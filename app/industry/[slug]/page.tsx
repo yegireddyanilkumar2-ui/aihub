@@ -6,6 +6,7 @@ import { industries, type Tool, type Industry } from "@/lib/tools";
 import { industryContent } from "@/lib/industry-content";
 import AdSenseSlot from "@/components/AdSenseSlot";
 import Icon from "@/components/Icon";
+import { cardColor } from "@/lib/palette";
 import { use } from "react";
 import { notFound } from "next/navigation";
 
@@ -56,21 +57,23 @@ export default function IndustryPage({ params }: PageProps) {
       </div>
 
       {/* ── Industry Header ── */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-5">
-        <Link
-          href="/"
-          className="inline-flex items-center gap-1.5 text-gray-400 hover:text-violet-600 text-sm mb-4 transition-colors font-medium"
-        >
-          ← All Industries
-        </Link>
+      <div className={`${industry.bgLight} mb-6`}>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-8">
+          <Link
+            href="/"
+            className="inline-flex items-center gap-1.5 text-slate-600 hover:text-ink text-sm mb-4 transition-colors font-medium"
+          >
+            ← All Industries
+          </Link>
 
-        <div className="flex items-center gap-4">
-          <div className={`w-14 h-14 rounded-2xl ${industry.bgLight} ${industry.textColor} flex items-center justify-center shadow-sm`}>
-            <Icon name={industry.icon} size={28} />
-          </div>
-          <div>
-            <h1 className="text-2xl font-extrabold text-gray-900 tracking-tight">{industry.name}</h1>
-            <p className="text-gray-700 text-sm">{industry.tagline}</p>
+          <div className="flex items-center gap-4">
+            <div className={`w-14 h-14 rounded-2xl bg-white ${industry.textColor} flex items-center justify-center`}>
+              <Icon name={industry.icon} size={28} />
+            </div>
+            <div>
+              <h1 className="text-2xl font-extrabold text-ink tracking-tight">{industry.name}</h1>
+              <p className="text-slate-700 text-sm">{industry.tagline}</p>
+            </div>
           </div>
         </div>
       </div>
@@ -89,30 +92,28 @@ export default function IndustryPage({ params }: PageProps) {
                   {industry.tools.length} Tools Available — Click to Open
                 </p>
                 <div className={`grid gap-3 ${activeTool ? "grid-cols-1" : "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3"}`}>
-                  {industry.tools.map((tool) => (
+                  {industry.tools.map((tool, index) => (
                     <button
                       key={tool.id}
                       onClick={() => setActiveTool(activeTool?.id === tool.id ? null : tool)}
-                      className={`text-left rounded-xl p-4 transition-card group border ${
-                        activeTool?.id === tool.id
-                          ? `${industry.bgLight} ${industry.borderColor} border-2 shadow-md`
-                          : "card hover:shadow-md border-transparent"
+                      className={`text-left rounded-xl p-4 transition-card bg-gradient-to-br ${cardColor(index)} shadow-sm hover:-translate-y-1 hover:shadow-lg ${
+                        activeTool?.id === tool.id ? "ring-2 ring-violet-500" : ""
                       }`}
                     >
                       <div className="flex items-start justify-between mb-2">
-                        <span className={activeTool?.id === tool.id ? industry.textColor : "text-gray-400 group-hover:text-gray-600 transition-colors"}>
+                        <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-white">
                           <Icon name={tool.icon} size={22} />
                         </span>
                         {activeTool?.id === tool.id && (
-                          <span className={`text-[10px] px-2 py-0.5 rounded-full bg-white/80 ${industry.textColor} font-bold border ${industry.borderColor}/40`}>
+                          <span className="text-[10px] px-2 py-0.5 rounded-full bg-white font-bold">
                             OPEN
                           </span>
                         )}
                       </div>
-                      <h3 className={`font-bold text-sm mb-1 ${activeTool?.id === tool.id ? industry.textColor : "text-gray-900"}`}>
+                      <h3 className="font-bold text-sm mb-1 text-ink">
                         {tool.name}
                       </h3>
-                      <p className="text-gray-600 text-xs leading-relaxed">{tool.description}</p>
+                      <p className="text-slate-600 text-xs leading-relaxed">{tool.description}</p>
                     </button>
                   ))}
                 </div>

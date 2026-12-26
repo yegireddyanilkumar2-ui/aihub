@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { industries } from "@/lib/tools";
 import Icon from "@/components/Icon";
+import { cardColor } from "@/lib/palette";
 import AdSenseSlot from "@/components/AdSenseSlot";
 
 export const metadata: Metadata = {
@@ -32,27 +33,27 @@ export default function IndustriesPage() {
         <AdSenseSlot slotId="5678901234" format="leaderboard" label="Advertisement" className="h-[90px] w-full mb-8" />
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {industries.map((industry) => (
+          {industries.map((industry, index) => (
             <Link
               key={industry.id}
               href={`/industry/${industry.id}`}
-              className="card rounded-2xl p-5 border border-gray-100 hover:shadow-lg hover:border-indigo-200 transition-all group"
+              className={`bg-gradient-to-br ${cardColor(index)} rounded-2xl p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-lg`}
             >
               <div className="flex items-start justify-between mb-3">
-                <div className={`w-12 h-12 rounded-xl ${industry.bgLight} ${industry.textColor} flex items-center justify-center`}>
+                <div className="w-12 h-12 rounded-xl bg-white flex items-center justify-center">
                   <Icon name={industry.icon} size={24} />
                 </div>
-                <span className={`text-[10px] font-bold px-2 py-1 rounded-full ${industry.bgLight} ${industry.textColor}`}>
+                <span className={`text-[10px] font-bold px-2 py-1 rounded-full bg-white text-ink`}>
                   {industry.tools.length} tools
                 </span>
               </div>
-              <h2 className="font-bold text-gray-900 mb-1 group-hover:text-indigo-700 transition-colors">
+              <h2 className="font-bold mb-1 text-ink">
                 {industry.name}
               </h2>
-              <p className="text-sm text-gray-500 mb-3">{industry.tagline}</p>
+              <p className="text-sm text-slate-600 mb-3">{industry.tagline}</p>
               <div className="flex flex-wrap gap-1.5">
                 {industry.tools.slice(0, 3).map((t) => (
-                  <span key={t.id} className="text-[10px] px-2 py-0.5 rounded-full bg-gray-100 text-gray-600">
+                  <span key={t.id} className="text-[10px] px-2 py-0.5 rounded-full bg-white/70 text-slate-700">
                     {t.name}
                   </span>
                 ))}

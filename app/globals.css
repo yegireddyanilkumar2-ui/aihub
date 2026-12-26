@@ -94,7 +94,7 @@ h1, h2 {
 
 /* ── Subtle grid pattern ── */
 .grid-pattern {
-  background-image: none;
+  background-attachment: scroll;
 }
 
 /* ── AdSense placeholders ── */
