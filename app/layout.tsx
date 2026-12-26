@@ -1,6 +1,12 @@
 import type { Metadata } from "next";
 import Script from "next/script";
+import { Bricolage_Grotesque, Instrument_Sans } from "next/font/google";
+import SiteHeader from "@/components/SiteHeader";
+import SiteFooter from "@/components/SiteFooter";
 import "./globals.css";
+
+const display = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-bricolage" });
+const body = Instrument_Sans({ subsets: ["latin"], variable: "--font-instrument" });
 
 const SITE_URL = "https://aiusagetools.com"; // ← update to your real domain once live
 
@@ -8,11 +14,11 @@ export const metadata: Metadata = {
   // ── Core ──────────────────────────────────────────────────────────────────
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "AIHub — 140+ Free AI Tools for Every Industry",
-    template: "%s | AIHub — Free AI Tools",
+    default: "AIUsageTools — 140+ Free AI Tools for Every Industry",
+    template: "%s | AIUsageTools — Free AI Tools",
   },
   description:
-    "AIHub offers 140+ free AI tools organized by industry — Real Estate, Education, Restaurant, Marketing, Healthcare, Legal, Finance, HR, E-commerce, Content Creation & Productivity. No login, no credit card. Powered by open-source AI.",
+    "AIUsageTools offers 140+ free AI tools organized by industry — Real Estate, Education, Restaurant, Marketing, Healthcare, Legal, Finance, HR, E-commerce, Content Creation & Productivity. No login, no credit card. Powered by open-source AI.",
   keywords: [
     "free AI tools",
     "AI tools for business",
@@ -35,9 +41,9 @@ export const metadata: Metadata = {
     "AI tools no signup",
     "AI tools no credit card",
   ],
-  authors: [{ name: "AIHub", url: SITE_URL }],
-  creator: "AIHub",
-  publisher: "AIHub",
+  authors: [{ name: "AIUsageTools", url: SITE_URL }],
+  creator: "AIUsageTools",
+  publisher: "AIUsageTools",
   category: "Technology",
   classification: "AI Tools / Productivity",
 
@@ -61,8 +67,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: SITE_URL,
-    siteName: "AIHub",
-    title: "AIHub — 140+ Free AI Tools for Every Industry",
+    siteName: "AIUsageTools",
+    title: "AIUsageTools — 140+ Free AI Tools for Every Industry",
     description:
       "Free AI tools for Real Estate, Education, Restaurants, Marketing, Healthcare, Legal, Finance, HR, E-commerce, Content Creators & Productivity. No login, no credit card required.",
     images: [
@@ -70,7 +76,7 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/og-image.png`,
         width: 1200,
         height: 630,
-        alt: "AIHub — Free AI Tools for Every Industry",
+        alt: "AIUsageTools — Free AI Tools for Every Industry",
         type: "image/png",
       },
     ],
@@ -79,7 +85,7 @@ export const metadata: Metadata = {
   // ── Twitter / X Card ─────────────────────────────────────────────────────
   twitter: {
     card: "summary_large_image",
-    title: "AIHub — 140+ Free AI Tools for Every Industry",
+    title: "AIUsageTools — 140+ Free AI Tools for Every Industry",
     description:
       "Purpose-built AI tools for Real Estate, Education, Restaurants, Marketing, Healthcare & more. Free, no login required.",
     images: [`${SITE_URL}/og-image.png`],
@@ -103,18 +109,11 @@ export const metadata: Metadata = {
 
   // ── Web App Manifest ─────────────────────────────────────────────────────
   manifest: "/manifest.json",
-
-  // ── Verification (add your codes after registering) ──────────────────────
-  verification: {
-    google: "YOUR_GOOGLE_SEARCH_CONSOLE_CODE", // ← replace after registering
-    // yandex: "YOUR_YANDEX_CODE",
-    // bing: "YOUR_BING_CODE",
-  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="h-full">
+    <html lang="en" className={`h-full ${display.variable} ${body.variable}`}>
       <head>
         {/* ── Canonical ── */}
         <link rel="canonical" href={SITE_URL} />
@@ -125,7 +124,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
         {/* ── Color / Theme ── */}
-        <meta name="theme-color" content="#7c3aed" />
+        <meta name="theme-color" content="#2f3cdb" />
         <meta name="color-scheme" content="light" />
 
         {/* ── Viewport ── */}
@@ -133,7 +132,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
       </head>
       <body className="min-h-full flex flex-col antialiased">
+        <SiteHeader />
         {children}
+        <SiteFooter />
 
         {/* ── Schema.org JSON-LD Structured Data ── */}
         <script
@@ -146,7 +147,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   "@type": "WebSite",
                   "@id": `${SITE_URL}/#website`,
                   url: SITE_URL,
-                  name: "AIHub",
+                  name: "AIUsageTools",
                   description: "Free AI tools organized by industry — no login, no credit card required.",
                   publisher: { "@id": `${SITE_URL}/#organization` },
                   potentialAction: {
@@ -158,7 +159,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 {
                   "@type": "Organization",
                   "@id": `${SITE_URL}/#organization`,
-                  name: "AIHub",
+                  name: "AIUsageTools",
                   url: SITE_URL,
                   logo: {
                     "@type": "ImageObject",
@@ -172,27 +173,21 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   "@type": "WebPage",
                   "@id": `${SITE_URL}/#webpage`,
                   url: SITE_URL,
-                  name: "AIHub — 140+ Free AI Tools for Every Industry",
+                  name: "AIUsageTools — 140+ Free AI Tools for Every Industry",
                   isPartOf: { "@id": `${SITE_URL}/#website` },
                   about: { "@id": `${SITE_URL}/#organization` },
                   description:
-                    "AIHub offers 140+ free AI tools for Real Estate, Education, Restaurants, Marketing, Healthcare, Legal, Finance, HR, E-commerce, Content Creators & Productivity.",
+                    "AIUsageTools offers 140+ free AI tools for Real Estate, Education, Restaurants, Marketing, Healthcare, Legal, Finance, HR, E-commerce, Content Creators & Productivity.",
                 },
                 {
                   "@type": "SoftwareApplication",
-                  name: "AIHub",
+                  name: "AIUsageTools",
                   applicationCategory: "BusinessApplication",
                   operatingSystem: "Web Browser",
                   offers: {
                     "@type": "Offer",
                     price: "0",
                     priceCurrency: "USD",
-                  },
-                  aggregateRating: {
-                    "@type": "AggregateRating",
-                    ratingValue: "4.8",
-                    ratingCount: "120",
-                    bestRating: "5",
                   },
                 },
               ],

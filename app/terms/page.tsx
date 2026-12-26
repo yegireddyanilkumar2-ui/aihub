@@ -4,16 +4,6 @@ import Link from "next/link";
 export default function TermsPage() {
   return (
     <div className="page-bg grid-pattern min-h-screen">
-      <nav className="navbar sticky top-0 z-50">
-        <div className="max-w-4xl mx-auto px-6 h-14 flex items-center gap-3">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-white text-base font-bold">✦</div>
-            <span className="text-lg font-bold text-gray-900">AI<span className="gradient-text">Hub</span></span>
-          </Link>
-          <span className="text-gray-300">/</span>
-          <span className="text-sm text-gray-500">Terms of Use</span>
-        </div>
-      </nav>
 
       <div className="max-w-3xl mx-auto px-6 py-16">
         <div className="card rounded-2xl p-10">
@@ -24,17 +14,17 @@ export default function TermsPage() {
 
             <section>
               <h2 className="text-lg font-bold text-gray-900 mb-2">1. Acceptance of Terms</h2>
-              <p>By accessing and using AIHub ("the Service"), you agree to be bound by these Terms of Use. If you do not agree to these terms, please do not use our Service.</p>
+              <p>By accessing and using AIUsageTools ("the Service"), you agree to be bound by these Terms of Use. If you do not agree to these terms, please do not use our Service.</p>
             </section>
 
             <section>
               <h2 className="text-lg font-bold text-gray-900 mb-2">2. Description of Service</h2>
-              <p>AIHub provides free AI-powered tools organized by industry to help users generate content, analyze data, and assist with professional tasks. The Service uses open-source AI models to generate responses based on user inputs.</p>
+              <p>AIUsageTools provides free AI-powered tools organized by industry to help users generate content, analyze data, and assist with professional tasks. The Service uses open-source AI models to generate responses based on user inputs.</p>
             </section>
 
             <section>
               <h2 className="text-lg font-bold text-gray-900 mb-2">3. Use of the Service</h2>
-              <p className="mb-2">You agree to use AIHub only for lawful purposes and in accordance with these Terms. You agree NOT to:</p>
+              <p className="mb-2">You agree to use AIUsageTools only for lawful purposes and in accordance with these Terms. You agree NOT to:</p>
               <ul className="list-disc pl-5 space-y-1">
                 <li>Use the Service to generate illegal, harmful, or abusive content</li>
                 <li>Attempt to reverse engineer, scrape, or overload our systems</li>
@@ -62,23 +52,23 @@ export default function TermsPage() {
 
             <section>
               <h2 className="text-lg font-bold text-gray-900 mb-2">5. Intellectual Property</h2>
-              <p className="mb-2">The AIHub platform, design, and code are our intellectual property. Content you input remains yours. AI-generated outputs are provided to you for your use, but we make no warranty about their accuracy, originality, or fitness for purpose.</p>
+              <p className="mb-2">The AIUsageTools platform, design, and code are our intellectual property. Content you input remains yours. AI-generated outputs are provided to you for your use, but we make no warranty about their accuracy, originality, or fitness for purpose.</p>
               <p>You are responsible for reviewing and verifying all AI-generated content before using it professionally or commercially.</p>
             </section>
 
             <section>
               <h2 className="text-lg font-bold text-gray-900 mb-2">6. Advertisements</h2>
-              <p>AIHub displays advertisements through Google AdSense to support the free service. By using our Service, you consent to the display of these advertisements. We are not responsible for the content of third-party advertisements.</p>
+              <p>AIUsageTools displays advertisements through Google AdSense to support the free service. By using our Service, you consent to the display of these advertisements. We are not responsible for the content of third-party advertisements.</p>
             </section>
 
             <section>
               <h2 className="text-lg font-bold text-gray-900 mb-2">7. Limitation of Liability</h2>
-              <p>AIHub is provided "as is" without warranties of any kind. We are not liable for any damages arising from your use of AI-generated content, including but not limited to direct, indirect, incidental, or consequential damages. Our total liability to you shall not exceed $0 (as the service is provided free of charge).</p>
+              <p>AIUsageTools is provided "as is" without warranties of any kind. We are not liable for any damages arising from your use of AI-generated content, including but not limited to direct, indirect, incidental, or consequential damages. Our total liability to you shall not exceed $0 (as the service is provided free of charge).</p>
             </section>
 
             <section>
               <h2 className="text-lg font-bold text-gray-900 mb-2">8. Service Availability</h2>
-              <p>We strive to keep AIHub available at all times but do not guarantee uninterrupted access. AI generation depends on third-party services and may be subject to rate limits or downtime.</p>
+              <p>We strive to keep AIUsageTools available at all times but do not guarantee uninterrupted access. AI generation depends on third-party services and may be subject to rate limits or downtime.</p>
             </section>
 
             <section>

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { industries, type Tool, type Industry } from "@/lib/tools";
 import { industryContent } from "@/lib/industry-content";
@@ -18,6 +18,19 @@ export default function IndustryPage({ params }: PageProps) {
   const industry = industries.find((i) => i.id === slug);
   const [activeTool, setActiveTool] = useState<Tool | null>(null);
 
+  // Links from the homepage and search open a specific tool.
+  useEffect(() => {
+    const id = new URLSearchParams(window.location.search).get("tool");
+    const tool = industry?.tools.find((t) => t.id === id);
+    if (tool) setActiveTool(tool);
+  }, [industry]);
+
+  // On narrow screens the form sits far below the tool list, so bring it into view.
+  const workspaceRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (activeTool) workspaceRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [activeTool]);
+
   if (!industry) {
     // A real 404, not a 200 with "not found" on it. This route is dynamic, so
     // any slug renders — /industry/hr and /industry/content-creator were in an
@@ -31,21 +44,6 @@ export default function IndustryPage({ params }: PageProps) {
   return (
     <div className="page-bg grid-pattern min-h-screen">
 
-      {/* ── Navbar ── */}
-      <nav className="navbar sticky top-0 z-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-14 flex items-center gap-3">
-          <Link href="/" className="flex items-center gap-2.5 group">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-white text-base font-bold shadow-md">
-              ✦
-            </div>
-            <span className="text-lg font-bold text-gray-900 tracking-tight">
-              AI<span className="gradient-text">Hub</span>
-            </span>
-          </Link>
-          <span className="text-gray-300">/</span>
-          <span className={`text-sm font-semibold ${industry.textColor}`}>{industry.name}</span>
-        </div>
-      </nav>
 
       {/* ── Top Ad ── */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-4">
@@ -132,8 +130,9 @@ export default function IndustryPage({ params }: PageProps) {
 
               {/* Tool Workspace */}
               {activeTool && (
-                <div className="xl:w-[55%]">
+                <div ref={workspaceRef} className="scroll-mt-20 xl:w-[55%]">
                   <ToolWorkspace
+                    key={activeTool.id}
                     tool={activeTool}
                     industry={industry}
                     onClose={() => setActiveTool(null)}
@@ -170,12 +169,6 @@ export default function IndustryPage({ params }: PageProps) {
           button labels. This is what makes the page worth landing on. */}
       <IndustryArticle slug={slug} industryName={industry.name} />
 
-      {/* ── Footer ── */}
-      <footer className="border-t border-gray-200/80 bg-white/50 py-6 text-center">
-        <p className="text-gray-400 text-xs">
-          AIHub · Powered by open-source AI · Free forever
-        </p>
-      </footer>
 
     </div>
   );
@@ -245,6 +238,20 @@ function ToolWorkspace({
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [copied, setCopied] = useState(false);
+  const outputRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (output) outputRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }, [output]);
+
+  const fillExample = () => {
+    setError("");
+    setValues(
+      Object.fromEntries(
+        tool.fields.map((f) => [f.id, f.type === "select" ? f.options?.[0] ?? "" : (f.placeholder ?? "").replace(/^e\.g\.,?\s*/i, "")])
+      )
+    );
+  };
 
   const handleGenerate = async () => {
     const missing = tool.fields.filter((f) => f.required && !values[f.id]);
@@ -298,7 +305,7 @@ function ToolWorkspace({
   };
 
   return (
-    <div className="sticky top-20">
+    <div className="xl:sticky xl:top-20">
       {/* Workspace header */}
       <div className={`bg-gradient-to-r ${industry.gradient} rounded-t-2xl p-4 flex items-center justify-between`}>
         <div className="flex items-center gap-3">
@@ -319,7 +326,11 @@ function ToolWorkspace({
       </div>
 
       {/* Form + output */}
-      <div className="card rounded-b-2xl border-t-0 p-5 space-y-4 max-h-[70vh] overflow-y-auto">
+      <div className="card rounded-b-2xl border-t-0 p-5 space-y-4 xl:max-h-[70vh] xl:overflow-y-auto">
+        <button type="button" onClick={fillExample} className="text-sm font-semibold text-brand hover:underline">
+          Fill with an example
+        </button>
+
         {tool.fields.map((field) => (
           <div key={field.id}>
             <label className="block text-xs font-bold text-gray-700 mb-1.5 uppercase tracking-wide">
@@ -393,7 +404,7 @@ function ToolWorkspace({
 
         {/* Output */}
         {output && (
-          <div className="mt-1">
+          <div ref={outputRef} className="mt-1 scroll-mt-20">
             <div className="flex items-center justify-between mb-2">
               <span className="text-xs font-bold text-gray-700 uppercase tracking-wide inline-flex items-center gap-1.5">
                 <Icon name="Sparkles" size={14} />

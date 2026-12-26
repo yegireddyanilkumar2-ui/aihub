@@ -53,7 +53,7 @@ export default function AdSenseSlot({
   }
 
   return (
-    <div className={`overflow-hidden text-center ${className}`}>
+    <div className={`ad-wrap overflow-hidden text-center ${className}`}>
       <p className="text-[10px] text-gray-400 mb-1 tracking-widest uppercase">{label}</p>
       <ins
         ref={insRef}

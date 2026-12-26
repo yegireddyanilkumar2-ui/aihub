@@ -238,7 +238,7 @@ Regular patient newsletters keep your practice top of mind and provide genuine h
 
 ## Important Disclaimer
 
-AI tools assist with administrative and communication tasks only. All clinical decisions, diagnoses, and treatment plans must be made by qualified healthcare professionals. AI tools at AIHub are designed to save time on paperwork — never to replace clinical expertise.
+AI tools assist with administrative and communication tasks only. All clinical decisions, diagnoses, and treatment plans must be made by qualified healthcare professionals. AI tools at AIUsageTools are designed to save time on paperwork — never to replace clinical expertise.
 
 ## Getting Started
 
@@ -791,9 +791,9 @@ The more specific you are, the better the result. Include:
 - The key information to include
 - The tone (professional, friendly, urgent, etc.)
 
-## Getting Started at AIHub
+## Getting Started at AIUsageTools
 
-AIHub organizes AI tools by industry so you can find exactly what you need.
+AIUsageTools organizes AI tools by industry so you can find exactly what you need.
 
 **Step 1:** Go to **aiusagetools.com** and choose your industry
 
@@ -830,7 +830,7 @@ That's it. No account needed. No credit card. No technical setup.
 
 AI tools aren't replacing human expertise — they're eliminating the tedious, time-consuming parts of your job so you can focus on what actually matters.
 
-The learning curve is minimal. Most people are producing useful results within their first 5 minutes of using AIHub.
+The learning curve is minimal. Most people are producing useful results within their first 5 minutes of using AIUsageTools.
 
 Start today at **aiusagetools.com** — it's completely free, no signup required, and you'll wonder how you ever worked without it.
     `,
@@ -842,7 +842,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = posts[slug];
   if (!post) return {};
   return {
-    title: `${post.title} | AIHub Blog`,
+    title: `${post.title} | AIUsageTools Blog`,
     description: post.content.slice(0, 160).replace(/[#*\n]/g, " ").trim(),
   };
 }
@@ -867,21 +867,6 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
 
   return (
     <div className="page-bg grid-pattern min-h-screen">
-      {/* Navbar */}
-      <nav className="navbar sticky top-0 z-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-14 flex items-center gap-3">
-          <Link href="/" className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-white text-base font-bold shadow-md">
-              ✦
-            </div>
-            <span className="text-lg font-bold text-gray-900 tracking-tight">
-              AI<span className="gradient-text">Hub</span>
-            </span>
-          </Link>
-          <span className="text-gray-300">/</span>
-          <Link href="/blog" className="text-sm font-semibold text-violet-700 hover:underline">Blog</Link>
-        </div>
-      </nav>
 
       {/* Article */}
       <article className="max-w-2xl mx-auto px-4 sm:px-6 py-12">
@@ -933,10 +918,6 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
         </div>
       </article>
 
-      {/* Footer */}
-      <footer className="border-t border-gray-200/80 bg-white/50 py-6 text-center">
-        <p className="text-gray-400 text-xs">AIHub · Free AI Tools for Every Industry</p>
-      </footer>
     </div>
   );
 }

@@ -44,20 +44,6 @@ export default function ContactPage() {
 
   return (
     <div className="page-bg min-h-screen">
-      <nav className="navbar sticky top-0 z-50">
-        <div className="max-w-3xl mx-auto px-6 h-14 flex items-center gap-3">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-white text-base font-bold">
-              ✦
-            </div>
-            <span className="text-lg font-bold text-gray-900">
-              AI<span className="gradient-text">Hub</span>
-            </span>
-          </Link>
-          <span className="text-gray-300">/</span>
-          <span className="text-sm text-gray-500">Contact</span>
-        </div>
-      </nav>
 
       <main className="max-w-3xl mx-auto px-6 py-10">
         <h1 className="text-3xl font-extrabold text-gray-900 tracking-tight mb-2">Contact us</h1>

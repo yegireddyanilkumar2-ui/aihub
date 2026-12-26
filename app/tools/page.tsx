@@ -5,9 +5,9 @@ import Icon from "@/components/Icon";
 import AdSenseSlot from "@/components/AdSenseSlot";
 
 export const metadata: Metadata = {
-  title: "All Free AI Tools — Full List by Industry | AIHub",
+  title: "All Free AI Tools — Full List by Industry | AIUsageTools",
   description:
-    "The complete list of every free AI tool on AIHub, grouped by industry. Writing, email, planning, analysis and admin tools for 15 professions. No login, no credit card.",
+    "The complete list of every free AI tool on AIUsageTools, grouped by industry. Writing, email, planning, analysis and admin tools for 15 professions. No login, no credit card.",
   alternates: { canonical: "https://aiusagetools.com/tools" },
 };
 
@@ -16,20 +16,6 @@ export default function ToolsPage() {
 
   return (
     <div className="page-bg min-h-screen">
-      <nav className="navbar sticky top-0 z-50">
-        <div className="max-w-6xl mx-auto px-6 h-14 flex items-center gap-3">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-white text-base font-bold">
-              ✦
-            </div>
-            <span className="text-lg font-bold text-gray-900">
-              AI<span className="gradient-text">Hub</span>
-            </span>
-          </Link>
-          <span className="text-gray-300">/</span>
-          <span className="text-sm text-gray-500">All Tools</span>
-        </div>
-      </nav>
 
       <main className="max-w-6xl mx-auto px-6 py-10">
         <header className="mb-8">
@@ -101,14 +87,6 @@ export default function ToolsPage() {
         </div>
       </main>
 
-      <footer className="border-t border-gray-100 mt-12">
-        <div className="max-w-6xl mx-auto px-6 py-6 text-center text-xs text-gray-400">
-          AIHub ·{" "}
-          <Link href="/industries" className="hover:text-indigo-600">Industries</Link> ·{" "}
-          <Link href="/blog" className="hover:text-indigo-600">Blog</Link> ·{" "}
-          <Link href="/about" className="hover:text-indigo-600">About</Link>
-        </div>
-      </footer>
     </div>
   );
 }

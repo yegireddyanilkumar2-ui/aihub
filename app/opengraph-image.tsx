@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "AIHub — Free AI Tools for Every Industry";
+export const alt = "AIUsageTools — Free AI Tools for Every Industry";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -51,7 +51,7 @@ export default function OgImage() {
             marginBottom: 20,
           }}
         >
-          AI<span style={{ color: "#7c3aed" }}>Hub</span>
+          AI<span style={{ color: "#7c3aed" }}>UsageTools</span>
         </div>
 
         {/* Tagline */}

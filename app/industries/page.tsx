@@ -5,7 +5,7 @@ import Icon from "@/components/Icon";
 import AdSenseSlot from "@/components/AdSenseSlot";
 
 export const metadata: Metadata = {
-  title: "All Industries — Free AI Tools by Profession | AIHub",
+  title: "All Industries — Free AI Tools by Profession | AIUsageTools",
   description:
     "Browse free AI tools for all 15 industries: real estate, healthcare, legal, finance, marketing, education, restaurants, e-commerce, HR, construction and more. No login required.",
   alternates: { canonical: "https://aiusagetools.com/industries" },
@@ -16,20 +16,6 @@ export default function IndustriesPage() {
 
   return (
     <div className="page-bg min-h-screen">
-      <nav className="navbar sticky top-0 z-50">
-        <div className="max-w-6xl mx-auto px-6 h-14 flex items-center gap-3">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-white text-base font-bold">
-              ✦
-            </div>
-            <span className="text-lg font-bold text-gray-900">
-              AI<span className="gradient-text">Hub</span>
-            </span>
-          </Link>
-          <span className="text-gray-300">/</span>
-          <span className="text-sm text-gray-500">Industries</span>
-        </div>
-      </nav>
 
       <main className="max-w-6xl mx-auto px-6 py-10">
         <header className="mb-8">
@@ -76,14 +62,6 @@ export default function IndustriesPage() {
         </div>
       </main>
 
-      <footer className="border-t border-gray-100 mt-12">
-        <div className="max-w-6xl mx-auto px-6 py-6 text-center text-xs text-gray-400">
-          AIHub ·{" "}
-          <Link href="/tools" className="hover:text-indigo-600">All tools</Link> ·{" "}
-          <Link href="/blog" className="hover:text-indigo-600">Blog</Link> ·{" "}
-          <Link href="/about" className="hover:text-indigo-600">About</Link>
-        </div>
-      </footer>
     </div>
   );
 }

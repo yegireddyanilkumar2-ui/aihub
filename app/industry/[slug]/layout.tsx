@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!industry || !seo) {
     return {
-      title: "Industry AI Tools | AIHub",
-      description: "Free AI tools for your industry on AIHub.",
+      title: "Industry AI Tools | AIUsageTools",
+      description: "Free AI tools for your industry on AIUsageTools.",
     };
   }
 
@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: seo.title,
       description: seo.description,
       url: pageUrl,
-      siteName: "AIHub",
+      siteName: "AIUsageTools",
       type: "website",
       images: [{ url: `${SITE_URL}/og-image.png`, width: 1200, height: 630, alt: `${industry.name} AI Tools` }],
     },

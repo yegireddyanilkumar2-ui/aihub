@@ -1,19 +1,32 @@
 @import "tailwindcss";
 
+@theme inline {
+  --color-ink: #0d1226;
+  --color-brand: #2f3cdb;
+  --color-canvas: #f6f7fb;
+  --color-line: #e5e7f0;
+  --font-display: var(--font-bricolage), sans-serif;
+  --font-sans: var(--font-instrument), system-ui, sans-serif;
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
-  background: #f0f4ff;
-  color: #1a1a2e;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", sans-serif;
+  background: #f6f7fb;
+  color: #0d1226;
+  font-family: var(--font-instrument), system-ui, sans-serif;
   min-height: 100vh;
 }
 
 /* ── Background ── */
+h1, h2 {
+  font-family: var(--font-bricolage), sans-serif;
+}
+
 .page-bg {
-  background: #f8f9fc;
+  background: linear-gradient(180deg, #ede9fe 0%, #fdf2f8 50%, #fffbeb 100%);
   min-height: 100vh;
 }
 
@@ -48,10 +61,7 @@ body {
 
 /* ── Gradient text (dark enough to read on light bg) ── */
 .gradient-text {
-  background: linear-gradient(135deg, #1d4ed8 0%, #0284c7 60%, #0369a1 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: #2f3cdb;
 }
 
 /* ── Filter tabs ── */
@@ -84,10 +94,7 @@ body {
 
 /* ── Subtle grid pattern ── */
 .grid-pattern {
-  background-image:
-    linear-gradient(rgba(99, 102, 241, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(99, 102, 241, 0.04) 1px, transparent 1px);
-  background-size: 40px 40px;
+  background-image: none;
 }
 
 /* ── AdSense placeholders ── */
@@ -105,6 +112,14 @@ body {
   text-transform: uppercase;
 }
 
+/* Ad space takes no room until Google actually fills it. */
+.ad-wrap:not(:has(ins[data-ad-status="filled"])) {
+  height: 0 !important;
+  overflow: hidden;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
 /* ── Form inputs ── */
 input, textarea, select {
   background: rgba(255,255,255,0.9) !important;
@@ -116,8 +131,8 @@ input, textarea, select {
 
 input:focus, textarea:focus, select:focus {
   outline: none;
-  border-color: #7c3aed;
-  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
+  border-color: #2f3cdb;
+  box-shadow: 0 0 0 3px rgba(47, 60, 219, 0.12);
 }
 
 input::placeholder, textarea::placeholder {

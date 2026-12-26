@@ -5,16 +5,6 @@ export default function PrivacyPage() {
   const lastUpdated = "June 2025";
   return (
     <div className="page-bg grid-pattern min-h-screen">
-      <nav className="navbar sticky top-0 z-50">
-        <div className="max-w-4xl mx-auto px-6 h-14 flex items-center gap-3">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-white text-base font-bold">✦</div>
-            <span className="text-lg font-bold text-gray-900">AI<span className="gradient-text">Hub</span></span>
-          </Link>
-          <span className="text-gray-300">/</span>
-          <span className="text-sm text-gray-500">Privacy Policy</span>
-        </div>
-      </nav>
 
       <div className="max-w-3xl mx-auto px-6 py-16">
         <div className="card rounded-2xl p-10">
@@ -25,7 +15,7 @@ export default function PrivacyPage() {
 
             <section>
               <h2 className="text-lg font-bold text-gray-900 mb-2">1. Introduction</h2>
-              <p>Welcome to AIHub ("we," "us," or "our"). We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and protect information when you use our website at aiusagetools.com and any associated services (collectively, the "Service").</p>
+              <p>Welcome to AIUsageTools ("we," "us," or "our"). We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and protect information when you use our website at aiusagetools.com and any associated services (collectively, the "Service").</p>
             </section>
 
             <section>

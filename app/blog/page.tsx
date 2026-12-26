@@ -3,7 +3,7 @@ import Link from "next/link";
 import Icon from "@/components/Icon";
 
 export const metadata: Metadata = {
-  title: "Blog — AI Tips & Guides for Every Industry | AIHub",
+  title: "Blog — AI Tips & Guides for Every Industry | AIUsageTools",
   description: "Learn how to use free AI tools to grow your business. Practical guides for real estate, restaurants, marketing, healthcare and more.",
 };
 
@@ -163,21 +163,6 @@ const posts = [
 export default function BlogPage() {
   return (
     <div className="page-bg grid-pattern min-h-screen">
-      {/* Navbar */}
-      <nav className="navbar sticky top-0 z-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-14 flex items-center gap-3">
-          <Link href="/" className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-white text-base font-bold shadow-md">
-              ✦
-            </div>
-            <span className="text-lg font-bold text-gray-900 tracking-tight">
-              AI<span className="gradient-text">Hub</span>
-            </span>
-          </Link>
-          <span className="text-gray-300">/</span>
-          <span className="text-sm font-semibold text-violet-700">Blog</span>
-        </div>
-      </nav>
 
       {/* Hero */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-12 pb-8 text-center">
@@ -223,12 +208,6 @@ export default function BlogPage() {
         </div>
       </div>
 
-      {/* Footer */}
-      <footer className="border-t border-gray-200/80 bg-white/50 py-6 text-center">
-        <p className="text-gray-400 text-xs">
-          AIHub · <Link href="/" className="hover:text-violet-600">Back to Tools</Link>
-        </p>
-      </footer>
     </div>
   );
 }

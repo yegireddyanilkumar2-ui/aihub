@@ -4,26 +4,16 @@ import Link from "next/link";
 export default function AboutPage() {
   return (
     <div className="page-bg grid-pattern min-h-screen">
-      <nav className="navbar sticky top-0 z-50">
-        <div className="max-w-4xl mx-auto px-6 h-14 flex items-center gap-3">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-600 to-blue-600 flex items-center justify-center text-white text-base font-bold">✦</div>
-            <span className="text-lg font-bold text-gray-900">AI<span className="gradient-text">Hub</span></span>
-          </Link>
-          <span className="text-gray-300">/</span>
-          <span className="text-sm text-gray-500">About</span>
-        </div>
-      </nav>
 
       <div className="max-w-3xl mx-auto px-6 py-16">
         <div className="card rounded-2xl p-10">
           <div className="text-5xl mb-4">✦</div>
-          <h1 className="text-3xl font-extrabold text-gray-900 mb-3">About AIHub</h1>
+          <h1 className="text-3xl font-extrabold text-gray-900 mb-3">About AIUsageTools</h1>
           <p className="text-violet-600 font-semibold mb-8">Free AI Tools for Every Industry</p>
 
           <div className="space-y-6 text-gray-700 leading-relaxed">
             <p>
-              <strong>AIHub</strong> is a free, open-source platform that brings the power of artificial intelligence to everyday people — regardless of their technical background or budget.
+              <strong>AIUsageTools</strong> is a free, open-source platform that brings the power of artificial intelligence to everyday people — regardless of their technical background or budget.
             </p>
             <p>
               We believe that AI should not be locked behind expensive subscriptions. Every professional — from a real estate agent closing deals to a student cramming for exams, from a restaurant owner managing reviews to a freelancer negotiating rates — deserves access to smart tools that save time and improve results.
@@ -31,7 +21,7 @@ export default function AboutPage() {
 
             <h2 className="text-xl font-bold text-gray-900 pt-2">Our Mission</h2>
             <p>
-              To make AI practical, accessible, and organized by the way people actually work. Instead of a one-size-fits-all chatbot, AIHub offers purpose-built tools organized by industry, so you get exactly the right AI assistance for your specific daily tasks.
+              To make AI practical, accessible, and organized by the way people actually work. Instead of a one-size-fits-all chatbot, AIUsageTools offers purpose-built tools organized by industry, so you get exactly the right AI assistance for your specific daily tasks.
             </p>
 
             <h2 className="text-xl font-bold text-gray-900 pt-2">What We Offer</h2>
@@ -52,7 +42,7 @@ export default function AboutPage() {
 
             <h2 className="text-xl font-bold text-gray-900 pt-2">Powered by Open-Source AI</h2>
             <p>
-              AIHub runs on open-weight AI models served through Groq — the same class of model used in current research, made available here for free.
+              AIUsageTools runs on open-weight AI models served through Groq — the same class of model used in current research, made available here for free.
             </p>
 
             <h2 className="text-xl font-bold text-gray-900 pt-2">Important Disclaimer</h2>
